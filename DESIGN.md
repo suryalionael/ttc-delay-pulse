@@ -26,7 +26,7 @@
 
 ## Typography
 
-- Display: Fraunces (Google Fonts, OFL) | Body: IBM Plex Sans (Google Fonts, OFL) | Mono: IBM Plex Mono (Google Fonts, OFL)
+- Display: Fraunces (OFL) | Body: IBM Plex Sans (OFL) | Mono: IBM Plex Mono (OFL). Self-host the font files at build time (Astro local fonts or @fontsource packages); no runtime CDN or network calls.
 - Scale: base 16px, ratio ~1.25, display stepped fluidly
   | step | size | line-height | use |
   |------|------|-------------|-----|
