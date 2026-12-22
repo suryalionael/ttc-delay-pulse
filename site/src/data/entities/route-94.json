@@ -394,5 +394,9 @@
     }
   ],
   "name": "94 Wellesley",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0462
+  },
   "worst_hour": 13
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "109 Ranee",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0202
+  },
   "worst_hour": 14
 }

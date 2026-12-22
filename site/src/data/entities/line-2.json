@@ -394,5 +394,9 @@
     }
   ],
   "name": "Line 2 Bloor-Danforth",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0821
+  },
   "worst_hour": 22
 }

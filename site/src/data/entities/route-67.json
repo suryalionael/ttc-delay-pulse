@@ -394,5 +394,9 @@
     }
   ],
   "name": "67 Pharmacy",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0261
+  },
   "worst_hour": 18
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "124 Sunnybrook",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0101
+  },
   "worst_hour": 6
 }

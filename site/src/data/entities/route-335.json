@@ -394,5 +394,9 @@
     }
   ],
   "name": "335 Jane",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0136
+  },
   "worst_hour": 3
 }

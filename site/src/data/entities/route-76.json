@@ -394,5 +394,9 @@
     }
   ],
   "name": "76 Royal York South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0231
+  },
   "worst_hour": 11
 }

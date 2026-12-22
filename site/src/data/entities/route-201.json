@@ -394,5 +394,9 @@
     }
   ],
   "name": "201 Bluffer'S Park",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.005
+  },
   "worst_hour": 18
 }

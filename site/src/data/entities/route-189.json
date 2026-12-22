@@ -394,5 +394,9 @@
     }
   ],
   "name": "189 Stockyards",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0058
+  },
   "worst_hour": 5
 }

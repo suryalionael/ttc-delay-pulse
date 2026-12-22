@@ -394,5 +394,9 @@
     }
   ],
   "name": "162 Lawrence-Donway",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0174
+  },
   "worst_hour": 6
 }

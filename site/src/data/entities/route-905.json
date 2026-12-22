@@ -394,5 +394,9 @@
     }
   ],
   "name": "905 Eglinton East Expr",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0337
+  },
   "worst_hour": 16
 }

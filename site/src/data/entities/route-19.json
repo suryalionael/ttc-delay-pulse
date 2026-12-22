@@ -394,5 +394,9 @@
     }
   ],
   "name": "19 Bay",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0214
+  },
   "worst_hour": 14
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "Line 1 Yonge-University",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0975
+  },
   "worst_hour": 6
 }

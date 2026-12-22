@@ -394,5 +394,9 @@
     }
   ],
   "name": "50 Burnhamthorpe",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0128
+  },
   "worst_hour": 17
 }

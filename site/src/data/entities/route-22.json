@@ -394,5 +394,9 @@
     }
   ],
   "name": "22 Coxwell",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0165
+  },
   "worst_hour": 18
 }

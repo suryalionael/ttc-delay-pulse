@@ -394,5 +394,9 @@
     }
   ],
   "name": "25 Don Mills",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0343
+  },
   "worst_hour": 22
 }

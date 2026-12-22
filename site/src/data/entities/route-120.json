@@ -394,5 +394,9 @@
     }
   ],
   "name": "120 Calvington",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0131
+  },
   "worst_hour": 15
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "939 Finch Express",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.093
+  },
   "worst_hour": 17
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "40 Junction-Dundas Wes",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0329
+  },
   "worst_hour": 10
 }

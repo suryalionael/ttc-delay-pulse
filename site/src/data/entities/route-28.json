@@ -394,5 +394,9 @@
     }
   ],
   "name": "28 Bayview South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0045
+  },
   "worst_hour": 6
 }

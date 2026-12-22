@@ -394,5 +394,9 @@
     }
   ],
   "name": "11 Bayview",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0315
+  },
   "worst_hour": 9
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "941 Keele Express",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0251
+  },
   "worst_hour": 6
 }

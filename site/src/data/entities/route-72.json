@@ -394,5 +394,9 @@
     }
   ],
   "name": "72 Pape",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0184
+  },
   "worst_hour": 20
 }

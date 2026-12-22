@@ -394,5 +394,9 @@
     }
   ],
   "name": "164 Castlefield",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0097
+  },
   "worst_hour": 17
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "111 East Mall",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0221
+  },
   "worst_hour": 17
 }

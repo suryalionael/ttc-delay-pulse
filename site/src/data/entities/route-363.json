@@ -394,5 +394,9 @@
     }
   ],
   "name": "363 Ossington",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0119
+  },
   "worst_hour": 2
 }

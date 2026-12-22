@@ -394,5 +394,9 @@
     }
   ],
   "name": "66 Prince Edward",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0177
+  },
   "worst_hour": 17
 }

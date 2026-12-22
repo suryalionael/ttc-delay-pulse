@@ -394,5 +394,9 @@
     }
   ],
   "name": "160 Bathurst North",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0235
+  },
   "worst_hour": 8
 }

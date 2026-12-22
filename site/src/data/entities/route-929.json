@@ -394,5 +394,9 @@
     }
   ],
   "name": "929 Dufferin Express",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0225
+  },
   "worst_hour": 16
 }

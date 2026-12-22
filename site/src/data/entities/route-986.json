@@ -394,5 +394,9 @@
     }
   ],
   "name": "986 Scarborough Expres",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0186
+  },
   "worst_hour": 15
 }

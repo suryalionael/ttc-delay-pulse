@@ -394,5 +394,9 @@
     }
   ],
   "name": "924 Victoria Park Expr",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0352
+  },
   "worst_hour": 6
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "503 Kingston Road",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0038
+  },
   "worst_hour": 14
 }

@@ -162,5 +162,9 @@
     }
   ],
   "name": "200 Toronto Zoo",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0047
+  },
   "worst_hour": null
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "101 Downsview Park",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.018
+  },
   "worst_hour": 17
 }

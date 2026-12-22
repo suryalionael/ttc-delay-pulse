@@ -394,5 +394,9 @@
     }
   ],
   "name": "44 Kipling South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0123
+  },
   "worst_hour": 17
 }

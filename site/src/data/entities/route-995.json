@@ -394,5 +394,9 @@
     }
   ],
   "name": "995 York Mills Express",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0493
+  },
   "worst_hour": 11
 }

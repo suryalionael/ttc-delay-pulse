@@ -394,5 +394,9 @@
     }
   ],
   "name": "88 South Leaside",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0222
+  },
   "worst_hour": 16
 }

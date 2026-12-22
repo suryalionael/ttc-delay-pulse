@@ -394,5 +394,9 @@
     }
   ],
   "name": "46 Martin Grove",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0231
+  },
   "worst_hour": 17
 }

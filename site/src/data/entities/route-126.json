@@ -394,5 +394,9 @@
     }
   ],
   "name": "126 Christie",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0114
+  },
   "worst_hour": 17
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "332 Eglinton West",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0111
+  },
   "worst_hour": 2
 }

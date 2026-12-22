@@ -394,5 +394,9 @@
     }
   ],
   "name": "41 Keele",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0605
+  },
   "worst_hour": 17
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "114 Queens Quay East",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0252
+  },
   "worst_hour": 17
 }

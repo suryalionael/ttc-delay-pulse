@@ -394,5 +394,9 @@
     }
   ],
   "name": "26 Dupont",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0239
+  },
   "worst_hour": 17
 }

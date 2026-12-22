@@ -394,5 +394,9 @@
     }
   ],
   "name": "43 Kennedy",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0706
+  },
   "worst_hour": 19
 }

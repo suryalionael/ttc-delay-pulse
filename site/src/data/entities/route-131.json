@@ -394,5 +394,9 @@
     }
   ],
   "name": "131 Nugget",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0463
+  },
   "worst_hour": 17
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "52 Lawrence West",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.1223
+  },
   "worst_hour": 17
 }

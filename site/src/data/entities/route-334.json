@@ -394,5 +394,9 @@
     }
   ],
   "name": "334 Eglinton East",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0364
+  },
   "worst_hour": 2
 }

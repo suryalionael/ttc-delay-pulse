@@ -394,5 +394,9 @@
     }
   ],
   "name": "118 Thistle Down",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0205
+  },
   "worst_hour": 6
 }

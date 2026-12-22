@@ -394,5 +394,9 @@
     }
   ],
   "name": "82 Rosedale",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.008
+  },
   "worst_hour": 13
 }

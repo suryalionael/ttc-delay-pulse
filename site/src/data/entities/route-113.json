@@ -394,5 +394,9 @@
     }
   ],
   "name": "113 Danforth",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0206
+  },
   "worst_hour": 17
 }

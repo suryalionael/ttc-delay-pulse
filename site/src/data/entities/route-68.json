@@ -394,5 +394,9 @@
     }
   ],
   "name": "68 Warden",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0425
+  },
   "worst_hour": 14
 }

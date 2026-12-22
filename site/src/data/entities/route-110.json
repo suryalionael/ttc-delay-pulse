@@ -394,5 +394,9 @@
     }
   ],
   "name": "110 Islington South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0363
+  },
   "worst_hour": 6
 }

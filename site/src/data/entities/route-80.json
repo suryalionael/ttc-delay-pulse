@@ -394,5 +394,9 @@
     }
   ],
   "name": "80 Queensway",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0248
+  },
   "worst_hour": 16
 }

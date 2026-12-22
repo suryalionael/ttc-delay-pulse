@@ -394,5 +394,9 @@
     }
   ],
   "name": "119 Torbarrie",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0164
+  },
   "worst_hour": 15
 }

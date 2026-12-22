@@ -394,5 +394,9 @@
     }
   ],
   "name": "90 Vaughan",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0199
+  },
   "worst_hour": 16
 }

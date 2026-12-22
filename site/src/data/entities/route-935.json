@@ -394,5 +394,9 @@
     }
   ],
   "name": "935 Jane Express",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0363
+  },
   "worst_hour": 10
 }

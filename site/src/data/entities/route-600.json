@@ -394,5 +394,9 @@
     }
   ],
   "name": "600",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0021
+  },
   "worst_hour": 17
 }

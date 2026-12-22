@@ -394,5 +394,9 @@
     }
   ],
   "name": "132 Milner",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0093
+  },
   "worst_hour": 16
 }

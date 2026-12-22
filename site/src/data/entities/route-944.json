@@ -162,5 +162,9 @@
     }
   ],
   "name": "944 Kipling South Expr",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0032
+  },
   "worst_hour": null
 }

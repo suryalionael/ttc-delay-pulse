@@ -394,5 +394,9 @@
     }
   ],
   "name": "107 York University He",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0119
+  },
   "worst_hour": 15
 }

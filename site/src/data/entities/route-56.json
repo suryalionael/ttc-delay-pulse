@@ -394,5 +394,9 @@
     }
   ],
   "name": "56 Leaside",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0147
+  },
   "worst_hour": 14
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "15 Evans",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0132
+  },
   "worst_hour": 13
 }

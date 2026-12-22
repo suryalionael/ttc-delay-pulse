@@ -394,5 +394,9 @@
     }
   ],
   "name": "13 Avenue Road",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0194
+  },
   "worst_hour": 7
 }

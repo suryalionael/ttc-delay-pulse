@@ -394,5 +394,9 @@
     }
   ],
   "name": "100 Flemingdon Park",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0267
+  },
   "worst_hour": 21
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "115 Silver Hills",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0048
+  },
   "worst_hour": 15
 }

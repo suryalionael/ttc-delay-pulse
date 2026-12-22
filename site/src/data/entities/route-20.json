@@ -394,5 +394,9 @@
     }
   ],
   "name": "20 Cliffside",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0264
+  },
   "worst_hour": 14
 }

@@ -394,5 +394,9 @@
     }
   ],
   "name": "24 Victoria Park",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0551
+  },
   "worst_hour": 13
 }

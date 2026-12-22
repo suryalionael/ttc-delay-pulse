@@ -394,5 +394,9 @@
     }
   ],
   "name": "69 Warden South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0289
+  },
   "worst_hour": 18
 }

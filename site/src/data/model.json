@@ -1,0 +1,176 @@
+{
+  "bus": {
+    "brier": {
+      "average": 0.027,
+      "logistic": 0.0269,
+      "overall": 0.027
+    },
+    "calibration": [
+      {
+        "hours": 65518,
+        "observed": 0.0071,
+        "predicted": 0.0046
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0105,
+        "predicted": 0.011
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0119,
+        "predicted": 0.0154
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0178,
+        "predicted": 0.0192
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0182,
+        "predicted": 0.0231
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0264,
+        "predicted": 0.027
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0316,
+        "predicted": 0.0331
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0353,
+        "predicted": 0.0415
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0505,
+        "predicted": 0.0559
+      },
+      {
+        "hours": 65519,
+        "observed": 0.0724,
+        "predicted": 0.0822
+      }
+    ],
+    "test_months": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "train_months": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+    ],
+    "winner": "overall"
+  },
+  "subway": {
+    "brier": {
+      "average": 0.047,
+      "logistic": 0.0466,
+      "overall": 0.0467
+    },
+    "calibration": [
+      {
+        "hours": 1129,
+        "observed": 0.0053,
+        "predicted": 0.0064
+      },
+      {
+        "hours": 1130,
+        "observed": 0.0053,
+        "predicted": 0.0064
+      },
+      {
+        "hours": 1129,
+        "observed": 0.0071,
+        "predicted": 0.0064
+      },
+      {
+        "hours": 1130,
+        "observed": 0.0593,
+        "predicted": 0.0591
+      },
+      {
+        "hours": 1129,
+        "observed": 0.0593,
+        "predicted": 0.0855
+      },
+      {
+        "hours": 1130,
+        "observed": 0.0628,
+        "predicted": 0.0855
+      },
+      {
+        "hours": 1129,
+        "observed": 0.0877,
+        "predicted": 0.0927
+      },
+      {
+        "hours": 1130,
+        "observed": 0.0655,
+        "predicted": 0.1071
+      },
+      {
+        "hours": 1129,
+        "observed": 0.0682,
+        "predicted": 0.1071
+      },
+      {
+        "hours": 1130,
+        "observed": 0.0752,
+        "predicted": 0.1071
+      }
+    ],
+    "test_months": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "train_months": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+    ],
+    "winner": "overall"
+  }
+}

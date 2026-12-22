@@ -162,5 +162,9 @@
     }
   ],
   "name": "302 Kingston Road-Mcco",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0079
+  },
   "worst_hour": null
 }

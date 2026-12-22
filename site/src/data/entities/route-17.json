@@ -394,5 +394,9 @@
     }
   ],
   "name": "17 Birchmount",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0324
+  },
   "worst_hour": 18
 }

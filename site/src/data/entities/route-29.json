@@ -394,5 +394,9 @@
     }
   ],
   "name": "29 Dufferin",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0575
+  },
   "worst_hour": 17
 }

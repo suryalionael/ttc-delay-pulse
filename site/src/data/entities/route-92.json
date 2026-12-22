@@ -394,5 +394,9 @@
     }
   ],
   "name": "92 Woodbine South",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.013
+  },
   "worst_hour": 15
 }

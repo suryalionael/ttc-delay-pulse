@@ -394,5 +394,9 @@
     }
   ],
   "name": "18 Caledonia",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0089
+  },
   "worst_hour": 8
 }

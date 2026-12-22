@@ -394,5 +394,9 @@
     }
   ],
   "name": "202 Cherry Beach",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0103
+  },
   "worst_hour": 21
 }

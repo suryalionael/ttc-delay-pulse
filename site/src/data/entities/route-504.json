@@ -394,5 +394,9 @@
     }
   ],
   "name": "504 King",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0028
+  },
   "worst_hour": 13
 }

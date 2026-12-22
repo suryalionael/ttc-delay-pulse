@@ -394,5 +394,9 @@
     }
   ],
   "name": "89 Weston",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0584
+  },
   "worst_hour": 16
 }

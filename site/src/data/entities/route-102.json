@@ -394,5 +394,9 @@
     }
   ],
   "name": "102 Markham Road",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0939
+  },
   "worst_hour": 18
 }

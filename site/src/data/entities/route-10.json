@@ -162,5 +162,9 @@
     }
   ],
   "name": "10 Van Horne",
+  "odds": {
+    "by_weekday_hour": null,
+    "overall": 0.0045
+  },
   "worst_hour": null
 }
