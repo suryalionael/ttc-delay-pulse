@@ -5,13 +5,13 @@ How the site stays up to date. This becomes active after plan task T07.
 ## Normal month
 
 1. GitHub Actions checks the City's `last_refreshed` dates once a day.
-2. If nothing changed, it stops.
+2. If nothing changed, it commits only today's check date to `site/src/data/status.json`, and the site shows it.
 3. If something changed, it downloads, cleans, checks, summarises and tests.
 4. If everything passes, it commits the new JSON to `main` and Vercel rebuilds the site.
 
 ## When a run fails
 
-The live site stays as it was, and a GitHub issue titled "Data refresh failed" opens with a link to the log.
+The live site stays as it was, including its last check date, and a GitHub issue titled "Data refresh failed" opens with a link to the log.
 
 | Message | Likely cause | What to do |
 |---|---|---|
@@ -40,4 +40,4 @@ Revert the data commit on `main`. Vercel rebuilds from the earlier data. If the 
 
 ## Worth knowing
 
-GitHub pauses scheduled workflows in public repositories after 60 days without activity. Monthly data commits normally prevent this. If the site falls more than 60 days behind, check whether the workflow is paused.
+GitHub pauses scheduled workflows in public repositories after 60 days without activity. The daily check commit prevents this. If the check date on the site is more than two days old, look at the latest workflow run.

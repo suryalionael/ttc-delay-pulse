@@ -29,7 +29,7 @@ Small JSON files in this repository
 Astro site on Vercel
 ```
 
-If a check fails, nothing is published and the last good version stays online. There is no server or database, and it is designed to cost $0 to run.
+The site shows when the data was last updated and last checked. If a check fails, nothing is published and the last good version stays online. There is no server or database, and it is designed to cost $0 to run.
 
 ## The data
 

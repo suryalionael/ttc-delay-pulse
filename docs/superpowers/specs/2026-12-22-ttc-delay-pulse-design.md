@@ -55,14 +55,14 @@ A free public site that tells TTC riders when their own line, station or route t
 
 ```
 City Open Data portal
-   -> GitHub Action (daily check, does nothing if no new data)
+   -> GitHub Action (daily check; records the check even if there is no new data)
    -> Python + DuckDB: download, clean, test, summarise, predict
    -> small JSON files committed to the repo
    -> Vercel rebuilds the site
 ```
 
 - If any test fails, nothing is published, the old site stays up, and the Action opens a GitHub issue.
-- The site always shows the last month covered and the date of the last data update, with a link to the refresh history on GitHub.
+- The site always shows the last month covered, the date of the last data update and the date of the last successful check. The check date is committed automatically each day.
 - Raw files are not committed. Each run records source file, row count, checksum and time.
 
 ## New repository
@@ -169,6 +169,6 @@ A task counts as done when Claude has run it and checked its numbers against the
 
 ## Changes after approval
 
-1. **"Last successful check" became "last data update".** A static site cannot show each daily check without a new commit every day. The site links to the public refresh history instead.
+1. **Daily check date.** The site shows both the last data update and the last successful check. The owner approved one automatic commit a day for this.
 2. **The line's overall rate was added as a third prediction method**, so hourly odds are only shown if the hour actually helps.
 3. **Station renames.** The data renames Dundas to TMU and Eglinton West to Cedarvale in early December 2025. Each is one station under its current name.

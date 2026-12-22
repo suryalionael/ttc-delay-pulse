@@ -27,7 +27,7 @@
 1. **A partial month arrives.** It must not be shown as a sudden improvement. (T03)
 2. **A visitor searches by an old name, such as "Dundas" or "Eglinton West".** They must find TMU or Cedarvale. (T05)
 3. **A route or station has very few delays.** The page still loads and says there is not enough data. (T06)
-4. **The City reposts the same data with a new date.** No new commit is made. (T07)
+4. **The City reposts the same data with a new date.** Only the check date changes; the site does not claim new data. (T07)
 5. **The portal returns an error page with status 200.** The run fails and the site keeps its old data. (T01)
 
 ## File map
@@ -296,7 +296,7 @@ expect(formatOdds(0.004)).toBe("less than 1 in 100");
 ```
 
 - [ ] **Step 2: Run `npm test`.** Expected: FAIL.
-- [ ] **Step 3: Implement the site foundation, search and home page.** The home page has the search, popular picks, separate subway and bus rankings, causes and monthly trend, with the data month in the header. Search works with arrow keys, Enter and Escape and announces the result count. With JavaScript off, a plain list of all pages still works. The footer has the licence credit and "not affiliated" text from `docs/DATA.md`.
+- [ ] **Step 3: Implement the site foundation, search and home page.** The home page has the search, popular picks, separate subway and bus rankings, causes and monthly trend, with the data month in the header. The footer shows "Data updated" from `meta.json` and "Last checked" from `status.json`; create `status.json` with the build date for now. Search works with arrow keys, Enter and Escape and announces the result count. With JavaScript off, a plain list of all pages still works. The footer has the licence credit and "not affiliated" text from `docs/DATA.md`.
 - [ ] **Step 4: Run `npm test && npm run typecheck && npm run build`.** Expected: PASS. Add these to `test.yml`. Commit.
 
 ---
@@ -338,11 +338,12 @@ expect(summarySentence(quietRoute)).toBe("There are not enough reported delays o
 - Consumes: `fetch.last_refreshed`, `fetch.download_all`, `pipeline.build`
 - Produces: `refresh.needs_update(remote: dict[str, str], meta: dict) -> bool`
 - Produces: `refresh.content_changed(old: Path, new: Path) -> bool`, ignoring `updated_on` and `last_refreshed` in `meta.json`
+- Produces: `refresh.write_status(path: Path, checked_on: date) -> None`, writing `site/src/data/status.json` as `{"last_checked": "YYYY-MM-DD"}`
 
-- [ ] **Step 1: Write the failing tests.** Same dates: no update. Either date newer: update. New dates with identical content: `content_changed` is false. One changed count: true.
+- [ ] **Step 1: Write the failing tests.** `write_status` writes that exact content and touches no other file. Same dates: no update. Either date newer: update. New dates with identical content: `content_changed` is false. One changed count: true.
 - [ ] **Step 2: Implement, then run the tests.** Expected: PASS.
-- [ ] **Step 3: Write `refresh.yml`.** Daily at 14:17 UTC, plus manual start with a `force` option. Permissions `contents: write` and `issues: write` only. One run at a time. Order: check dates, download, build, Python tests, site tests and build, commit `data: update to YYYY-MM`, push. On failure, open an issue titled "Data refresh failed", or comment on the open one.
-- [ ] **Step 4: Claude tests it on GitHub:** a run with no new data makes no commit; a forced run with a simulated new month on a test branch commits; a broken file fails, changes nothing and opens an issue.
+- [ ] **Step 3: Write `refresh.yml`.** Daily at 14:17 UTC, plus manual start with a `force` option. Permissions `contents: write` and `issues: write` only. One run at a time. Order: check dates, download, build, Python tests, site tests and build, write the check date, commit, push. The commit reads `data: update to YYYY-MM` when the data changed and `chore: checked YYYY-MM-DD` when it did not. A failed run never changes the check date. On failure, open an issue titled "Data refresh failed", or comment on the open one.
+- [ ] **Step 4: Claude tests it on GitHub:** a run with no new data commits only `status.json`; a forced run with a simulated new month on a test branch commits; a broken file fails, changes nothing and opens an issue.
 - [ ] **Step 5: Claude connects Vercel** with root folder `site`, and checks a private preview.
 - [ ] **Step 6: Owner approves the preview.** Only then does the public address go live. Confirm that a commit made by the workflow triggers a Vercel build.
 

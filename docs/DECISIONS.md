@@ -14,5 +14,5 @@ Newest last. Add a line whenever scope, a method or a limit changes.
 | 8 | 2026-12-22 | Odds count every service hour, not only incidents | Otherwise it is not the chance of a delay |
 | 9 | 2026-12-22 | Use the simplest prediction method that holds up on later months | Accuracy matters more than complexity |
 | 10 | 2026-12-22 | Astro and TypeScript for the site | Static, fast, already used in `student-cost-map-canada` |
-| 11 | 2026-12-22 | Show "last data update", not "last check" | A static site would need a commit every day |
+| 11 | 2026-12-22 | Show both "data updated" and "last checked", with one automatic commit a day | Visitors can see the site is still being maintained; it also stops GitHub pausing the schedule |
 | 12 | 2026-12-22 | Leave out streetcars and LRT for now | Separate files; keeps the first version focused |
