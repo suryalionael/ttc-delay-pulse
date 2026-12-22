@@ -38,4 +38,6 @@ OpenCode loads `AGENTS.md` automatically and this file through `opencode.json`. 
 ## Questions for the architect
 ```
 
+Replace local folder paths with `<repo>`, since this repository is public.
+
 Say plainly when something failed or was not run. An honest gap is fine. A false "all passing" is not.
