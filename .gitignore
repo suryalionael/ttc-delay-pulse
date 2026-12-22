@@ -1,0 +1,21 @@
+# data: never commit raw downloads or the working database
+/data/
+*.duckdb
+*.duckdb.wal
+
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# site
+node_modules/
+site/dist/
+site/.astro/
+.vercel/
+
+# local
+.env*
+.DS_Store
+.claude/settings.local.json

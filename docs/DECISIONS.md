@@ -1,0 +1,18 @@
+# Decisions
+
+Newest last. Add a line whenever scope, a method or a limit changes.
+
+| # | Date | Decision | Why |
+|---|---|---|---|
+| 1 | 2026-12-22 | Start from the visitor's own line, station or route | More useful to riders, and different from `ttc-delay-analysis` |
+| 2 | 2026-12-22 | New repository, separate from `ttc-delay-analysis` | That one is a finished study; this one keeps running |
+| 3 | 2026-12-22 | Prepare JSON in advance; no database or API | Data changes monthly, and it is free and fast |
+| 4 | 2026-12-22 | Data from January 2025 onward | The City changed the format then |
+| 5 | 2026-12-22 | Subway by line and station; bus by route only | Bus locations have 18,313 spellings |
+| 6 | 2026-12-22 | Keep subway and bus separate everywhere | Their delay patterns are not comparable |
+| 7 | 2026-12-22 | Cap each incident at 300 minutes in rankings | A few storm days would decide the order |
+| 8 | 2026-12-22 | Odds count every service hour, not only incidents | Otherwise it is not the chance of a delay |
+| 9 | 2026-12-22 | Use the simplest prediction method that holds up on later months | Accuracy matters more than complexity |
+| 10 | 2026-12-22 | Astro and TypeScript for the site | Static, fast, already used in `student-cost-map-canada` |
+| 11 | 2026-12-22 | Show "last data update", not "last check" | A static site would need a commit every day |
+| 12 | 2026-12-22 | Leave out streetcars and LRT for now | Separate files; keeps the first version focused |
