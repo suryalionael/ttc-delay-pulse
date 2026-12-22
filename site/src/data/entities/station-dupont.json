@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 130
+    },
+    {
+      "delays": 0,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 105
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 104
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 87
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 84
+    },
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 70
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Assault \u2013 patron involved",
+      "minutes": 64
+    },
+    {
+      "delays": 1,
+      "group": "Track and signals",
+      "label": "Signals \u2013 train stops",
+      "minutes": 43
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -65,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 10,
+      "percent": null
+    }
+  },
+  "delays": 34,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "id": "dupont",
+  "incidents": 316,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 988,
+  "minutes_raw": 988,
+  "monthly": [
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 102,
+      "month": "2025-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 73,
+      "month": "2025-02"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 61,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 40,
+      "month": "2025-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 15,
+      "month": "2025-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 52,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 26,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 30,
+      "month": "2025-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 60,
+      "month": "2025-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 89,
+      "month": "2025-11"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 29,
+      "month": "2026-01"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 82,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 35,
+      "month": "2026-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 7,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 41,
+      "month": "2026-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 32,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 46,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 24,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 18,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 14,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 24,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Dupont",
+  "worst_hour": 8
+}

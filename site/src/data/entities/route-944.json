@@ -1,0 +1,166 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 4,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -3,
+      "percent": null
+    }
+  },
+  "delays": 26,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "944",
+  "incidents": 73,
+  "kind": "route",
+  "lines": [],
+  "minutes": 763,
+  "minutes_raw": 763,
+  "monthly": [
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 58,
+      "month": "2025-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 53,
+      "month": "2025-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 100,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 123,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 114,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 19,
+      "month": "2025-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 40,
+      "month": "2025-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 16,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 23,
+      "month": "2025-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 7,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 21,
+      "month": "2025-11"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 37,
+      "month": "2025-12"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 15,
+      "month": "2026-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 8,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-08"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 76,
+      "month": "2026-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 25,
+      "month": "2026-11"
+    }
+  ],
+  "name": "944 Kipling South Expr",
+  "worst_hour": null
+}

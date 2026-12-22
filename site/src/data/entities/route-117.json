@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 10,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 1783
+    },
+    {
+      "delays": 14,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 285
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Collision or personal injury \u2013 TTC not involved",
+      "minutes": 250
+    },
+    {
+      "delays": 2,
+      "group": "Weather and outside events",
+      "label": "Weather related",
+      "minutes": 211
+    },
+    {
+      "delays": 9,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 198
+    },
+    {
+      "delays": 8,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 190
+    },
+    {
+      "delays": 7,
+      "group": "Operations",
+      "label": "Unsatisfactory cleanliness",
+      "minutes": 158
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "TTC collision \u2013 property damage",
+      "minutes": 102
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 268,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -417,
+      "percent": -57.1233
+    }
+  },
+  "delays": 84,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2,
+      1,
+      0,
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0
+    ]
+  ],
+  "id": "117",
+  "incidents": 95,
+  "kind": "route",
+  "lines": [],
+  "minutes": 3739,
+  "minutes_raw": 4407,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-01"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 247,
+      "month": "2025-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 108,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 56,
+      "month": "2025-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 205,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 25,
+      "month": "2025-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 22,
+      "month": "2025-07"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 303,
+      "month": "2025-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 36,
+      "month": "2025-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 894,
+      "month": "2025-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 45,
+      "month": "2025-11"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 58,
+      "month": "2025-12"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 207,
+      "month": "2026-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 18,
+      "month": "2026-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 34,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 41,
+      "month": "2026-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 40,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-08"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 128,
+      "month": "2026-09"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 730,
+      "month": "2026-10"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 313,
+      "month": "2026-11"
+    }
+  ],
+  "name": "117 Birchmount South",
+  "worst_hour": 17
+}

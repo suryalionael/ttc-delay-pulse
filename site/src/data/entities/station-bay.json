@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 218
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 151
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 141
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 124
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Priority one \u2013 train in contact with a person",
+      "minutes": 65
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 64
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Emergency alarm system activated \u2013 no trouble found",
+      "minutes": 62
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Door problem \u2013 debris related",
+      "minutes": 62
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -36,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -19,
+      "percent": null
+    }
+  },
+  "delays": 36,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "id": "bay",
+  "incidents": 442,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 1230,
+  "minutes_raw": 1230,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 58,
+      "month": "2025-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 18,
+      "month": "2025-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 84,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 21,
+      "month": "2025-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 40,
+      "month": "2025-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 52,
+      "month": "2025-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 26,
+      "month": "2025-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 59,
+      "month": "2025-11"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 107,
+      "month": "2025-12"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 85,
+      "month": "2026-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 153,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 52,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 72,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 25,
+      "month": "2026-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 54,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 49,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 23,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 42,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 23,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Bay",
+  "worst_hour": 17
+}

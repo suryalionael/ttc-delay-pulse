@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 193
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 146
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 143
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 141
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 135
+    },
+    {
+      "delays": 1,
+      "group": "Track and signals",
+      "label": "Debris at track level \u2013 controllable",
+      "minutes": 64
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Emergency alarm system activated \u2013 no trouble found",
+      "minutes": 63
+    },
+    {
+      "delays": 0,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 61
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -117,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -102,
+      "percent": null
+    }
+  },
+  "delays": 38,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      3,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "queen",
+  "incidents": 648,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 1394,
+  "minutes_raw": 1394,
+  "monthly": [
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 100,
+      "month": "2025-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 69,
+      "month": "2025-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 72,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 78,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 23,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 124,
+      "month": "2025-11"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 64,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 35,
+      "month": "2026-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 34,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 33,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 81,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 91,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 65,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 67,
+      "month": "2026-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 109,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 7,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Queen",
+  "worst_hour": 18
+}

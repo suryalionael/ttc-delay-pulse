@@ -1,0 +1,166 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 82,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 37,
+      "percent": null
+    }
+  },
+  "delays": 17,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "386",
+  "incidents": 34,
+  "kind": "route",
+  "lines": [],
+  "minutes": 799,
+  "minutes_raw": 799,
+  "monthly": [
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 150,
+      "month": "2025-12"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 108,
+      "month": "2026-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 20,
+      "month": "2026-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 115,
+      "month": "2026-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 122,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 7,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 79,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 71,
+      "month": "2026-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 45,
+      "month": "2026-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 82,
+      "month": "2026-11"
+    }
+  ],
+  "name": "386 Scarborough",
+  "worst_hour": null
+}

@@ -1,0 +1,401 @@
+{
+  "causes": [
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 495
+    },
+    {
+      "delays": 10,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 333
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 318
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 277
+    },
+    {
+      "delays": 11,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 270
+    },
+    {
+      "delays": 8,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 221
+    },
+    {
+      "delays": 5,
+      "group": "Equipment",
+      "label": "Door problem \u2013 debris related",
+      "minutes": 169
+    },
+    {
+      "delays": 1,
+      "group": "Operations",
+      "label": "Unsatisfactory vehicle cleanliness",
+      "minutes": 137
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -18,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -72,
+      "percent": null
+    }
+  },
+  "delays": 98,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      1,
+      3,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "id": "st-george",
+  "incidents": 1606,
+  "kind": "station",
+  "lines": [
+    "1",
+    "2"
+  ],
+  "minutes": 4211,
+  "minutes_raw": 4211,
+  "monthly": [
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 259,
+      "month": "2025-01"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 221,
+      "month": "2025-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-03"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 202,
+      "month": "2025-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 263,
+      "month": "2025-05"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 164,
+      "month": "2025-06"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 160,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 98,
+      "month": "2025-08"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 176,
+      "month": "2025-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 113,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 116,
+      "month": "2025-11"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 199,
+      "month": "2025-12"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 191,
+      "month": "2026-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 190,
+      "month": "2026-02"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 165,
+      "month": "2026-03"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 297,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 136,
+      "month": "2026-05"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 313,
+      "month": "2026-06"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 244,
+      "month": "2026-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 157,
+      "month": "2026-08"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 189,
+      "month": "2026-09"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 170,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 98,
+      "month": "2026-11"
+    }
+  ],
+  "name": "St George",
+  "worst_hour": 15
+}

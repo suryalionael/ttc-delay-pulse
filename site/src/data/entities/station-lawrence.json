@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 11,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 396
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 322
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 275
+    },
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 247
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Fire or smoke, Plan B \u2013 source inside TTC (track level)",
+      "minutes": 206
+    },
+    {
+      "delays": 8,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 198
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 175
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 166
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -62,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -43,
+      "percent": null
+    }
+  },
+  "delays": 71,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "id": "lawrence",
+  "incidents": 578,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 2614,
+  "minutes_raw": 2614,
+  "monthly": [
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 231,
+      "month": "2025-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 185,
+      "month": "2025-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 112,
+      "month": "2025-03"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 159,
+      "month": "2025-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 113,
+      "month": "2025-05"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 327,
+      "month": "2025-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 123,
+      "month": "2025-07"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 119,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 4,
+      "month": "2025-09"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 109,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-11"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 267,
+      "month": "2025-12"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 132,
+      "month": "2026-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 129,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 72,
+      "month": "2026-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 67,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 100,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 45,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 50,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 44,
+      "month": "2026-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 74,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 31,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Lawrence",
+  "worst_hour": 17
+}

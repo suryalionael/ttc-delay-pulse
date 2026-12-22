@@ -1,0 +1,1948 @@
+[
+  {
+    "delays": 1574,
+    "former_name": null,
+    "id": "1",
+    "kind": "line",
+    "name": "Line 1 Yonge-University"
+  },
+  {
+    "delays": 1284,
+    "former_name": null,
+    "id": "2",
+    "kind": "line",
+    "name": "Line 2 Bloor-Danforth"
+  },
+  {
+    "delays": 102,
+    "former_name": null,
+    "id": "4",
+    "kind": "line",
+    "name": "Line 4 Sheppard"
+  },
+  {
+    "delays": 27,
+    "former_name": null,
+    "id": "10",
+    "kind": "route",
+    "name": "10 Van Horne"
+  },
+  {
+    "delays": 423,
+    "former_name": null,
+    "id": "100",
+    "kind": "route",
+    "name": "100 Flemingdon Park"
+  },
+  {
+    "delays": 243,
+    "former_name": null,
+    "id": "101",
+    "kind": "route",
+    "name": "101 Downsview Park"
+  },
+  {
+    "delays": 1755,
+    "former_name": null,
+    "id": "102",
+    "kind": "route",
+    "name": "102 Markham Road"
+  },
+  {
+    "delays": 64,
+    "former_name": null,
+    "id": "103",
+    "kind": "route",
+    "name": "103 Mt. Pleasant North"
+  },
+  {
+    "delays": 250,
+    "former_name": null,
+    "id": "104",
+    "kind": "route",
+    "name": "104 Faywood"
+  },
+  {
+    "delays": 199,
+    "former_name": null,
+    "id": "105",
+    "kind": "route",
+    "name": "105 Dufferin North"
+  },
+  {
+    "delays": 277,
+    "former_name": null,
+    "id": "106",
+    "kind": "route",
+    "name": "106 Sentinel"
+  },
+  {
+    "delays": 157,
+    "former_name": null,
+    "id": "107",
+    "kind": "route",
+    "name": "107 York University He"
+  },
+  {
+    "delays": 559,
+    "former_name": null,
+    "id": "108",
+    "kind": "route",
+    "name": "108 Driftwood"
+  },
+  {
+    "delays": 266,
+    "former_name": null,
+    "id": "109",
+    "kind": "route",
+    "name": "109 Ranee"
+  },
+  {
+    "delays": 527,
+    "former_name": null,
+    "id": "11",
+    "kind": "route",
+    "name": "11 Bayview"
+  },
+  {
+    "delays": 571,
+    "former_name": null,
+    "id": "110",
+    "kind": "route",
+    "name": "110 Islington South"
+  },
+  {
+    "delays": 312,
+    "former_name": null,
+    "id": "111",
+    "kind": "route",
+    "name": "111 East Mall"
+  },
+  {
+    "delays": 626,
+    "former_name": null,
+    "id": "112",
+    "kind": "route",
+    "name": "112 West Mall"
+  },
+  {
+    "delays": 333,
+    "former_name": null,
+    "id": "113",
+    "kind": "route",
+    "name": "113 Danforth"
+  },
+  {
+    "delays": 403,
+    "former_name": null,
+    "id": "114",
+    "kind": "route",
+    "name": "114 Queens Quay East"
+  },
+  {
+    "delays": 30,
+    "former_name": null,
+    "id": "115",
+    "kind": "route",
+    "name": "115 Silver Hills"
+  },
+  {
+    "delays": 545,
+    "former_name": null,
+    "id": "116",
+    "kind": "route",
+    "name": "116 Morningside"
+  },
+  {
+    "delays": 84,
+    "former_name": null,
+    "id": "117",
+    "kind": "route",
+    "name": "117 Birchmount South"
+  },
+  {
+    "delays": 294,
+    "former_name": null,
+    "id": "118",
+    "kind": "route",
+    "name": "118 Thistle Down"
+  },
+  {
+    "delays": 146,
+    "former_name": null,
+    "id": "119",
+    "kind": "route",
+    "name": "119 Torbarrie"
+  },
+  {
+    "delays": 737,
+    "former_name": null,
+    "id": "12",
+    "kind": "route",
+    "name": "12 Kingston Road"
+  },
+  {
+    "delays": 168,
+    "former_name": null,
+    "id": "120",
+    "kind": "route",
+    "name": "120 Calvington"
+  },
+  {
+    "delays": 340,
+    "former_name": null,
+    "id": "121",
+    "kind": "route",
+    "name": "121 Esplanade-River"
+  },
+  {
+    "delays": 410,
+    "former_name": null,
+    "id": "122",
+    "kind": "route",
+    "name": "122 Graydon Hall"
+  },
+  {
+    "delays": 680,
+    "former_name": null,
+    "id": "123",
+    "kind": "route",
+    "name": "123 Sherway"
+  },
+  {
+    "delays": 147,
+    "former_name": null,
+    "id": "124",
+    "kind": "route",
+    "name": "124 Sunnybrook"
+  },
+  {
+    "delays": 138,
+    "former_name": null,
+    "id": "125",
+    "kind": "route",
+    "name": "125 Drewry"
+  },
+  {
+    "delays": 153,
+    "former_name": null,
+    "id": "126",
+    "kind": "route",
+    "name": "126 Christie"
+  },
+  {
+    "delays": 232,
+    "former_name": null,
+    "id": "127",
+    "kind": "route",
+    "name": "127 Davenport"
+  },
+  {
+    "delays": 39,
+    "former_name": null,
+    "id": "128",
+    "kind": "route",
+    "name": "128 Stanley Greene"
+  },
+  {
+    "delays": 892,
+    "former_name": null,
+    "id": "129",
+    "kind": "route",
+    "name": "129 Mccowan North"
+  },
+  {
+    "delays": 273,
+    "former_name": null,
+    "id": "13",
+    "kind": "route",
+    "name": "13 Avenue Road"
+  },
+  {
+    "delays": 452,
+    "former_name": null,
+    "id": "130",
+    "kind": "route",
+    "name": "130 Middlefield"
+  },
+  {
+    "delays": 703,
+    "former_name": null,
+    "id": "131",
+    "kind": "route",
+    "name": "131 Nugget"
+  },
+  {
+    "delays": 103,
+    "former_name": null,
+    "id": "132",
+    "kind": "route",
+    "name": "132 Milner"
+  },
+  {
+    "delays": 1089,
+    "former_name": null,
+    "id": "133",
+    "kind": "route",
+    "name": "133 Neilson"
+  },
+  {
+    "delays": 439,
+    "former_name": null,
+    "id": "134",
+    "kind": "route",
+    "name": "134 Progress"
+  },
+  {
+    "delays": 168,
+    "former_name": null,
+    "id": "135",
+    "kind": "route",
+    "name": "135 Gerrard"
+  },
+  {
+    "delays": 363,
+    "former_name": null,
+    "id": "14",
+    "kind": "route",
+    "name": "14 Glencairn"
+  },
+  {
+    "delays": 224,
+    "former_name": null,
+    "id": "149",
+    "kind": "route",
+    "name": "149 Etobicoke-Bloor"
+  },
+  {
+    "delays": 167,
+    "former_name": null,
+    "id": "15",
+    "kind": "route",
+    "name": "15 Evans"
+  },
+  {
+    "delays": 66,
+    "former_name": null,
+    "id": "151",
+    "kind": "route",
+    "name": "151 Leslie North"
+  },
+  {
+    "delays": 383,
+    "former_name": null,
+    "id": "154",
+    "kind": "route",
+    "name": "154 Curran Hall"
+  },
+  {
+    "delays": 31,
+    "former_name": null,
+    "id": "156",
+    "kind": "route",
+    "name": "156 Millwood"
+  },
+  {
+    "delays": 152,
+    "former_name": null,
+    "id": "158",
+    "kind": "route",
+    "name": "158 Trethewey"
+  },
+  {
+    "delays": 585,
+    "former_name": null,
+    "id": "16",
+    "kind": "route",
+    "name": "16 Mccowan"
+  },
+  {
+    "delays": 285,
+    "former_name": null,
+    "id": "160",
+    "kind": "route",
+    "name": "160 Bathurst North"
+  },
+  {
+    "delays": 549,
+    "former_name": null,
+    "id": "161",
+    "kind": "route",
+    "name": "161 Rogers Road"
+  },
+  {
+    "delays": 200,
+    "former_name": null,
+    "id": "162",
+    "kind": "route",
+    "name": "162 Lawrence-Donway"
+  },
+  {
+    "delays": 122,
+    "former_name": null,
+    "id": "164",
+    "kind": "route",
+    "name": "164 Castlefield"
+  },
+  {
+    "delays": 706,
+    "former_name": null,
+    "id": "165",
+    "kind": "route",
+    "name": "165 Weston Road North"
+  },
+  {
+    "delays": 62,
+    "former_name": null,
+    "id": "166",
+    "kind": "route",
+    "name": "166 Toryork"
+  },
+  {
+    "delays": 155,
+    "former_name": null,
+    "id": "167",
+    "kind": "route",
+    "name": "167 Pharmacy North"
+  },
+  {
+    "delays": 485,
+    "former_name": null,
+    "id": "168",
+    "kind": "route",
+    "name": "168 Symington"
+  },
+  {
+    "delays": 296,
+    "former_name": null,
+    "id": "169",
+    "kind": "route",
+    "name": "169 Huntingwood"
+  },
+  {
+    "delays": 520,
+    "former_name": null,
+    "id": "17",
+    "kind": "route",
+    "name": "17 Birchmount"
+  },
+  {
+    "delays": 106,
+    "former_name": null,
+    "id": "171",
+    "kind": "route",
+    "name": "171 Mt. Dennis"
+  },
+  {
+    "delays": 95,
+    "former_name": null,
+    "id": "18",
+    "kind": "route",
+    "name": "18 Caledonia"
+  },
+  {
+    "delays": 221,
+    "former_name": null,
+    "id": "185",
+    "kind": "route",
+    "name": "185 Sheppard Central"
+  },
+  {
+    "delays": 59,
+    "former_name": null,
+    "id": "189",
+    "kind": "route",
+    "name": "189 Stockyards"
+  },
+  {
+    "delays": 337,
+    "former_name": null,
+    "id": "19",
+    "kind": "route",
+    "name": "19 Bay"
+  },
+  {
+    "delays": 101,
+    "former_name": null,
+    "id": "191",
+    "kind": "route",
+    "name": "191 Underhill"
+  },
+  {
+    "delays": 412,
+    "former_name": null,
+    "id": "20",
+    "kind": "route",
+    "name": "20 Cliffside"
+  },
+  {
+    "delays": 28,
+    "former_name": null,
+    "id": "200",
+    "kind": "route",
+    "name": "200 Toronto Zoo"
+  },
+  {
+    "delays": 44,
+    "former_name": null,
+    "id": "201",
+    "kind": "route",
+    "name": "201 Bluffer'S Park"
+  },
+  {
+    "delays": 117,
+    "former_name": null,
+    "id": "202",
+    "kind": "route",
+    "name": "202 Cherry Beach"
+  },
+  {
+    "delays": 522,
+    "former_name": null,
+    "id": "21",
+    "kind": "route",
+    "name": "21 Brimley"
+  },
+  {
+    "delays": 273,
+    "former_name": null,
+    "id": "22",
+    "kind": "route",
+    "name": "22 Coxwell"
+  },
+  {
+    "delays": 279,
+    "former_name": null,
+    "id": "23",
+    "kind": "route",
+    "name": "23 Dawes"
+  },
+  {
+    "delays": 983,
+    "former_name": null,
+    "id": "24",
+    "kind": "route",
+    "name": "24 Victoria Park"
+  },
+  {
+    "delays": 602,
+    "former_name": null,
+    "id": "25",
+    "kind": "route",
+    "name": "25 Don Mills"
+  },
+  {
+    "delays": 385,
+    "former_name": null,
+    "id": "26",
+    "kind": "route",
+    "name": "26 Dupont"
+  },
+  {
+    "delays": 211,
+    "former_name": null,
+    "id": "27",
+    "kind": "route",
+    "name": "27 Jane South"
+  },
+  {
+    "delays": 48,
+    "former_name": null,
+    "id": "28",
+    "kind": "route",
+    "name": "28 Bayview South"
+  },
+  {
+    "delays": 1047,
+    "former_name": null,
+    "id": "29",
+    "kind": "route",
+    "name": "29 Dufferin"
+  },
+  {
+    "delays": 185,
+    "former_name": null,
+    "id": "30",
+    "kind": "route",
+    "name": "30 High Park North"
+  },
+  {
+    "delays": 441,
+    "former_name": null,
+    "id": "300",
+    "kind": "route",
+    "name": "300 Bloor-Danforth"
+  },
+  {
+    "delays": 22,
+    "former_name": null,
+    "id": "302",
+    "kind": "route",
+    "name": "302 Kingston Road-Mcco"
+  },
+  {
+    "delays": 89,
+    "former_name": null,
+    "id": "307",
+    "kind": "route",
+    "name": "307 Bathurst"
+  },
+  {
+    "delays": 313,
+    "former_name": null,
+    "id": "31",
+    "kind": "route",
+    "name": "31 Greenwood"
+  },
+  {
+    "delays": 1611,
+    "former_name": null,
+    "id": "32",
+    "kind": "route",
+    "name": "32 Eglinton West"
+  },
+  {
+    "delays": 195,
+    "former_name": null,
+    "id": "320",
+    "kind": "route",
+    "name": "320 Yonge"
+  },
+  {
+    "delays": 40,
+    "former_name": null,
+    "id": "322",
+    "kind": "route",
+    "name": "322 Coxwell"
+  },
+  {
+    "delays": 26,
+    "former_name": null,
+    "id": "324",
+    "kind": "route",
+    "name": "324 Victoria Park"
+  },
+  {
+    "delays": 61,
+    "former_name": null,
+    "id": "325",
+    "kind": "route",
+    "name": "325 Don Mills"
+  },
+  {
+    "delays": 71,
+    "former_name": null,
+    "id": "329",
+    "kind": "route",
+    "name": "329 Dufferin"
+  },
+  {
+    "delays": 190,
+    "former_name": null,
+    "id": "33",
+    "kind": "route",
+    "name": "33 Forest Hill"
+  },
+  {
+    "delays": 32,
+    "former_name": null,
+    "id": "332",
+    "kind": "route",
+    "name": "332 Eglinton West"
+  },
+  {
+    "delays": 166,
+    "former_name": null,
+    "id": "334",
+    "kind": "route",
+    "name": "334 Eglinton East"
+  },
+  {
+    "delays": 53,
+    "former_name": null,
+    "id": "335",
+    "kind": "route",
+    "name": "335 Jane"
+  },
+  {
+    "delays": 69,
+    "former_name": null,
+    "id": "336",
+    "kind": "route",
+    "name": "336 Finch West"
+  },
+  {
+    "delays": 33,
+    "former_name": null,
+    "id": "337",
+    "kind": "route",
+    "name": "337 Islington"
+  },
+  {
+    "delays": 45,
+    "former_name": null,
+    "id": "339",
+    "kind": "route",
+    "name": "339 Finch East"
+  },
+  {
+    "delays": 1037,
+    "former_name": null,
+    "id": "34",
+    "kind": "route",
+    "name": "34 Eglinton East"
+  },
+  {
+    "delays": 33,
+    "former_name": null,
+    "id": "341",
+    "kind": "route",
+    "name": "341 Keele"
+  },
+  {
+    "delays": 36,
+    "former_name": null,
+    "id": "343",
+    "kind": "route",
+    "name": "343 Kennedy"
+  },
+  {
+    "delays": 1260,
+    "former_name": null,
+    "id": "35",
+    "kind": "route",
+    "name": "35 Jane"
+  },
+  {
+    "delays": 45,
+    "former_name": null,
+    "id": "352",
+    "kind": "route",
+    "name": "352 Lawrence West"
+  },
+  {
+    "delays": 61,
+    "former_name": null,
+    "id": "353",
+    "kind": "route",
+    "name": "353 Steeles"
+  },
+  {
+    "delays": 52,
+    "former_name": null,
+    "id": "354",
+    "kind": "route",
+    "name": "354 Lawrence East"
+  },
+  {
+    "delays": 315,
+    "former_name": null,
+    "id": "36",
+    "kind": "route",
+    "name": "36 Finch West"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "363",
+    "kind": "route",
+    "name": "363 Ossington"
+  },
+  {
+    "delays": 1107,
+    "former_name": null,
+    "id": "37",
+    "kind": "route",
+    "name": "37 Islington"
+  },
+  {
+    "delays": 1072,
+    "former_name": null,
+    "id": "38",
+    "kind": "route",
+    "name": "38 Highland Creek"
+  },
+  {
+    "delays": 38,
+    "former_name": null,
+    "id": "385",
+    "kind": "route",
+    "name": "385 Sheppard East"
+  },
+  {
+    "delays": 17,
+    "former_name": null,
+    "id": "386",
+    "kind": "route",
+    "name": "386 Scarborough"
+  },
+  {
+    "delays": 998,
+    "former_name": null,
+    "id": "39",
+    "kind": "route",
+    "name": "39 Finch East"
+  },
+  {
+    "delays": 35,
+    "former_name": null,
+    "id": "395",
+    "kind": "route",
+    "name": "395 York Mills"
+  },
+  {
+    "delays": 51,
+    "former_name": null,
+    "id": "396",
+    "kind": "route",
+    "name": "396 Wilson"
+  },
+  {
+    "delays": 549,
+    "former_name": null,
+    "id": "40",
+    "kind": "route",
+    "name": "40 Junction-Dundas Wes"
+  },
+  {
+    "delays": 1059,
+    "former_name": null,
+    "id": "41",
+    "kind": "route",
+    "name": "41 Keele"
+  },
+  {
+    "delays": 469,
+    "former_name": null,
+    "id": "42",
+    "kind": "route",
+    "name": "42 Cummer"
+  },
+  {
+    "delays": 1208,
+    "former_name": null,
+    "id": "43",
+    "kind": "route",
+    "name": "43 Kennedy"
+  },
+  {
+    "delays": 210,
+    "former_name": null,
+    "id": "44",
+    "kind": "route",
+    "name": "44 Kipling South"
+  },
+  {
+    "delays": 698,
+    "former_name": null,
+    "id": "45",
+    "kind": "route",
+    "name": "45 Kipling"
+  },
+  {
+    "delays": 359,
+    "former_name": null,
+    "id": "46",
+    "kind": "route",
+    "name": "46 Martin Grove"
+  },
+  {
+    "delays": 729,
+    "former_name": null,
+    "id": "47",
+    "kind": "route",
+    "name": "47 Lansdowne"
+  },
+  {
+    "delays": 129,
+    "former_name": null,
+    "id": "48",
+    "kind": "route",
+    "name": "48 Rathburn"
+  },
+  {
+    "delays": 92,
+    "former_name": null,
+    "id": "49",
+    "kind": "route",
+    "name": "49 Bloor West"
+  },
+  {
+    "delays": 184,
+    "former_name": null,
+    "id": "50",
+    "kind": "route",
+    "name": "50 Burnhamthorpe"
+  },
+  {
+    "delays": 38,
+    "former_name": null,
+    "id": "503",
+    "kind": "route",
+    "name": "503 Kingston Road"
+  },
+  {
+    "delays": 32,
+    "former_name": null,
+    "id": "504",
+    "kind": "route",
+    "name": "504 King"
+  },
+  {
+    "delays": 30,
+    "former_name": null,
+    "id": "506",
+    "kind": "route",
+    "name": "506 Carlton"
+  },
+  {
+    "delays": 17,
+    "former_name": null,
+    "id": "507",
+    "kind": "route",
+    "name": "507 Long Branch"
+  },
+  {
+    "delays": 479,
+    "former_name": null,
+    "id": "51",
+    "kind": "route",
+    "name": "51 Leslie"
+  },
+  {
+    "delays": 2328,
+    "former_name": null,
+    "id": "52",
+    "kind": "route",
+    "name": "52 Lawrence West"
+  },
+  {
+    "delays": 793,
+    "former_name": null,
+    "id": "53",
+    "kind": "route",
+    "name": "53 Steeles East"
+  },
+  {
+    "delays": 1462,
+    "former_name": null,
+    "id": "54",
+    "kind": "route",
+    "name": "54 Lawrence East"
+  },
+  {
+    "delays": 126,
+    "former_name": null,
+    "id": "55",
+    "kind": "route",
+    "name": "55 Warren Park"
+  },
+  {
+    "delays": 0,
+    "former_name": null,
+    "id": "555",
+    "kind": "route",
+    "name": "555"
+  },
+  {
+    "delays": 208,
+    "former_name": null,
+    "id": "56",
+    "kind": "route",
+    "name": "56 Leaside"
+  },
+  {
+    "delays": 473,
+    "former_name": null,
+    "id": "57",
+    "kind": "route",
+    "name": "57 Midland"
+  },
+  {
+    "delays": 348,
+    "former_name": null,
+    "id": "59",
+    "kind": "route",
+    "name": "59 Maple Leaf"
+  },
+  {
+    "delays": 398,
+    "former_name": null,
+    "id": "60",
+    "kind": "route",
+    "name": "60 Steeles West"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "600",
+    "kind": "route",
+    "name": "600"
+  },
+  {
+    "delays": 215,
+    "former_name": null,
+    "id": "61",
+    "kind": "route",
+    "name": "61 Avenue Road North"
+  },
+  {
+    "delays": 318,
+    "former_name": null,
+    "id": "62",
+    "kind": "route",
+    "name": "62 Mortimer"
+  },
+  {
+    "delays": 957,
+    "former_name": null,
+    "id": "63",
+    "kind": "route",
+    "name": "63 Ossington"
+  },
+  {
+    "delays": 818,
+    "former_name": null,
+    "id": "64",
+    "kind": "route",
+    "name": "64 Main"
+  },
+  {
+    "delays": 406,
+    "former_name": null,
+    "id": "65",
+    "kind": "route",
+    "name": "65 Parliament"
+  },
+  {
+    "delays": 247,
+    "former_name": null,
+    "id": "66",
+    "kind": "route",
+    "name": "66 Prince Edward"
+  },
+  {
+    "delays": 386,
+    "former_name": null,
+    "id": "67",
+    "kind": "route",
+    "name": "67 Pharmacy"
+  },
+  {
+    "delays": 744,
+    "former_name": null,
+    "id": "68",
+    "kind": "route",
+    "name": "68 Warden"
+  },
+  {
+    "delays": 458,
+    "former_name": null,
+    "id": "69",
+    "kind": "route",
+    "name": "69 Warden South"
+  },
+  {
+    "delays": 1684,
+    "former_name": null,
+    "id": "7",
+    "kind": "route",
+    "name": "7 Bathurst"
+  },
+  {
+    "delays": 428,
+    "former_name": null,
+    "id": "70",
+    "kind": "route",
+    "name": "70 O'Connor"
+  },
+  {
+    "delays": 404,
+    "former_name": null,
+    "id": "71",
+    "kind": "route",
+    "name": "71 Runnymede"
+  },
+  {
+    "delays": 309,
+    "former_name": null,
+    "id": "72",
+    "kind": "route",
+    "name": "72 Pape"
+  },
+  {
+    "delays": 630,
+    "former_name": null,
+    "id": "73",
+    "kind": "route",
+    "name": "73 Royal York"
+  },
+  {
+    "delays": 151,
+    "former_name": null,
+    "id": "74",
+    "kind": "route",
+    "name": "74 Mount Pleasant"
+  },
+  {
+    "delays": 346,
+    "former_name": null,
+    "id": "75",
+    "kind": "route",
+    "name": "75 Sherbourne"
+  },
+  {
+    "delays": 369,
+    "former_name": null,
+    "id": "76",
+    "kind": "route",
+    "name": "76 Royal York South"
+  },
+  {
+    "delays": 150,
+    "former_name": null,
+    "id": "77",
+    "kind": "route",
+    "name": "77 Swansea"
+  },
+  {
+    "delays": 243,
+    "former_name": null,
+    "id": "78",
+    "kind": "route",
+    "name": "78 St. Andrews"
+  },
+  {
+    "delays": 464,
+    "former_name": null,
+    "id": "79",
+    "kind": "route",
+    "name": "79 Scarlett Road"
+  },
+  {
+    "delays": 316,
+    "former_name": null,
+    "id": "8",
+    "kind": "route",
+    "name": "8 Broadview"
+  },
+  {
+    "delays": 402,
+    "former_name": null,
+    "id": "80",
+    "kind": "route",
+    "name": "80 Queensway"
+  },
+  {
+    "delays": 99,
+    "former_name": null,
+    "id": "82",
+    "kind": "route",
+    "name": "82 Rosedale"
+  },
+  {
+    "delays": 208,
+    "former_name": null,
+    "id": "83",
+    "kind": "route",
+    "name": "83 Jones"
+  },
+  {
+    "delays": 558,
+    "former_name": null,
+    "id": "84",
+    "kind": "route",
+    "name": "84 Sheppard West"
+  },
+  {
+    "delays": 1327,
+    "former_name": null,
+    "id": "85",
+    "kind": "route",
+    "name": "85 Sheppard East"
+  },
+  {
+    "delays": 1254,
+    "former_name": null,
+    "id": "86",
+    "kind": "route",
+    "name": "86 Scarborough"
+  },
+  {
+    "delays": 187,
+    "former_name": null,
+    "id": "87",
+    "kind": "route",
+    "name": "87 Cosburn"
+  },
+  {
+    "delays": 335,
+    "former_name": null,
+    "id": "88",
+    "kind": "route",
+    "name": "88 South Leaside"
+  },
+  {
+    "delays": 1054,
+    "former_name": null,
+    "id": "89",
+    "kind": "route",
+    "name": "89 Weston"
+  },
+  {
+    "delays": 430,
+    "former_name": null,
+    "id": "9",
+    "kind": "route",
+    "name": "9 Bellamy"
+  },
+  {
+    "delays": 311,
+    "former_name": null,
+    "id": "90",
+    "kind": "route",
+    "name": "90 Vaughan"
+  },
+  {
+    "delays": 328,
+    "former_name": null,
+    "id": "900",
+    "kind": "route",
+    "name": "900 Airport Express"
+  },
+  {
+    "delays": 602,
+    "former_name": null,
+    "id": "902",
+    "kind": "route",
+    "name": "902 Markham Rd Express"
+  },
+  {
+    "delays": 502,
+    "former_name": null,
+    "id": "903",
+    "kind": "route",
+    "name": "903 Kennedy Scarboroug"
+  },
+  {
+    "delays": 840,
+    "former_name": null,
+    "id": "904",
+    "kind": "route",
+    "name": "904 Sheppard-Kennedy E"
+  },
+  {
+    "delays": 414,
+    "former_name": null,
+    "id": "905",
+    "kind": "route",
+    "name": "905 Eglinton East Expr"
+  },
+  {
+    "delays": 115,
+    "former_name": null,
+    "id": "906",
+    "kind": "route",
+    "name": "906 Airport-Humber Col"
+  },
+  {
+    "delays": 276,
+    "former_name": null,
+    "id": "91",
+    "kind": "route",
+    "name": "91 Woodbine"
+  },
+  {
+    "delays": 194,
+    "former_name": null,
+    "id": "92",
+    "kind": "route",
+    "name": "92 Woodbine South"
+  },
+  {
+    "delays": 375,
+    "former_name": null,
+    "id": "924",
+    "kind": "route",
+    "name": "924 Victoria Park Expr"
+  },
+  {
+    "delays": 561,
+    "former_name": null,
+    "id": "925",
+    "kind": "route",
+    "name": "925 Don Mills Express"
+  },
+  {
+    "delays": 786,
+    "former_name": null,
+    "id": "927",
+    "kind": "route",
+    "name": "927 Highway 27 Express"
+  },
+  {
+    "delays": 358,
+    "former_name": null,
+    "id": "929",
+    "kind": "route",
+    "name": "929 Dufferin Express"
+  },
+  {
+    "delays": 71,
+    "former_name": null,
+    "id": "93",
+    "kind": "route",
+    "name": "93 Parkview Hills"
+  },
+  {
+    "delays": 499,
+    "former_name": null,
+    "id": "935",
+    "kind": "route",
+    "name": "935 Jane Express"
+  },
+  {
+    "delays": 198,
+    "former_name": null,
+    "id": "937",
+    "kind": "route",
+    "name": "937 Islington Express"
+  },
+  {
+    "delays": 1587,
+    "former_name": null,
+    "id": "939",
+    "kind": "route",
+    "name": "939 Finch Express"
+  },
+  {
+    "delays": 740,
+    "former_name": null,
+    "id": "94",
+    "kind": "route",
+    "name": "94 Wellesley"
+  },
+  {
+    "delays": 268,
+    "former_name": null,
+    "id": "941",
+    "kind": "route",
+    "name": "941 Keele Express"
+  },
+  {
+    "delays": 26,
+    "former_name": null,
+    "id": "944",
+    "kind": "route",
+    "name": "944 Kipling South Expr"
+  },
+  {
+    "delays": 194,
+    "former_name": null,
+    "id": "945",
+    "kind": "route",
+    "name": "945 Kipling Express"
+  },
+  {
+    "delays": 1466,
+    "former_name": null,
+    "id": "95",
+    "kind": "route",
+    "name": "95 York Mills"
+  },
+  {
+    "delays": 312,
+    "former_name": null,
+    "id": "952",
+    "kind": "route",
+    "name": "952 Lawrence West Expr"
+  },
+  {
+    "delays": 105,
+    "former_name": null,
+    "id": "953",
+    "kind": "route",
+    "name": "953 Steeles East Expre"
+  },
+  {
+    "delays": 193,
+    "former_name": null,
+    "id": "954",
+    "kind": "route",
+    "name": "954 Lawrence East Expr"
+  },
+  {
+    "delays": 1411,
+    "former_name": null,
+    "id": "96",
+    "kind": "route",
+    "name": "96 Wilson"
+  },
+  {
+    "delays": 449,
+    "former_name": null,
+    "id": "960",
+    "kind": "route",
+    "name": "960 Steeles West Expre"
+  },
+  {
+    "delays": 125,
+    "former_name": null,
+    "id": "968",
+    "kind": "route",
+    "name": "968 Warden Express"
+  },
+  {
+    "delays": 1002,
+    "former_name": null,
+    "id": "97",
+    "kind": "route",
+    "name": "97 Yonge"
+  },
+  {
+    "delays": 287,
+    "former_name": null,
+    "id": "98",
+    "kind": "route",
+    "name": "98 Willowdale-Senlac"
+  },
+  {
+    "delays": 206,
+    "former_name": null,
+    "id": "984",
+    "kind": "route",
+    "name": "984 Sheppard West Expr"
+  },
+  {
+    "delays": 271,
+    "former_name": null,
+    "id": "985",
+    "kind": "route",
+    "name": "985 Sheppard East Expr"
+  },
+  {
+    "delays": 147,
+    "former_name": null,
+    "id": "986",
+    "kind": "route",
+    "name": "986 Scarborough Expres"
+  },
+  {
+    "delays": 343,
+    "former_name": null,
+    "id": "989",
+    "kind": "route",
+    "name": "989 Weston Express"
+  },
+  {
+    "delays": 86,
+    "former_name": null,
+    "id": "99",
+    "kind": "route",
+    "name": "99 Arrow Road"
+  },
+  {
+    "delays": 676,
+    "former_name": null,
+    "id": "995",
+    "kind": "route",
+    "name": "995 York Mills Express"
+  },
+  {
+    "delays": 633,
+    "former_name": null,
+    "id": "996",
+    "kind": "route",
+    "name": "996 Wilson Express"
+  },
+  {
+    "delays": 25,
+    "former_name": null,
+    "id": "bathurst",
+    "kind": "station",
+    "name": "Bathurst"
+  },
+  {
+    "delays": 36,
+    "former_name": null,
+    "id": "bay",
+    "kind": "station",
+    "name": "Bay"
+  },
+  {
+    "delays": 9,
+    "former_name": null,
+    "id": "bayview",
+    "kind": "station",
+    "name": "Bayview"
+  },
+  {
+    "delays": 10,
+    "former_name": null,
+    "id": "bessarion",
+    "kind": "station",
+    "name": "Bessarion"
+  },
+  {
+    "delays": 94,
+    "former_name": null,
+    "id": "bloor-yonge",
+    "kind": "station",
+    "name": "Bloor-Yonge"
+  },
+  {
+    "delays": 61,
+    "former_name": null,
+    "id": "broadview",
+    "kind": "station",
+    "name": "Broadview"
+  },
+  {
+    "delays": 47,
+    "former_name": null,
+    "id": "castle-frank",
+    "kind": "station",
+    "name": "Castle Frank"
+  },
+  {
+    "delays": 41,
+    "former_name": "Eglinton West",
+    "id": "cedarvale",
+    "kind": "station",
+    "name": "Cedarvale"
+  },
+  {
+    "delays": 35,
+    "former_name": null,
+    "id": "chester",
+    "kind": "station",
+    "name": "Chester"
+  },
+  {
+    "delays": 40,
+    "former_name": null,
+    "id": "christie",
+    "kind": "station",
+    "name": "Christie"
+  },
+  {
+    "delays": 67,
+    "former_name": null,
+    "id": "college",
+    "kind": "station",
+    "name": "College"
+  },
+  {
+    "delays": 42,
+    "former_name": null,
+    "id": "coxwell",
+    "kind": "station",
+    "name": "Coxwell"
+  },
+  {
+    "delays": 65,
+    "former_name": null,
+    "id": "davisville",
+    "kind": "station",
+    "name": "Davisville"
+  },
+  {
+    "delays": 29,
+    "former_name": null,
+    "id": "don-mills",
+    "kind": "station",
+    "name": "Don Mills"
+  },
+  {
+    "delays": 41,
+    "former_name": null,
+    "id": "donlands",
+    "kind": "station",
+    "name": "Donlands"
+  },
+  {
+    "delays": 19,
+    "former_name": null,
+    "id": "downsview-park",
+    "kind": "station",
+    "name": "Downsview Park"
+  },
+  {
+    "delays": 26,
+    "former_name": null,
+    "id": "dufferin",
+    "kind": "station",
+    "name": "Dufferin"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "dundas-west",
+    "kind": "station",
+    "name": "Dundas West"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "dupont",
+    "kind": "station",
+    "name": "Dupont"
+  },
+  {
+    "delays": 90,
+    "former_name": null,
+    "id": "eglinton",
+    "kind": "station",
+    "name": "Eglinton"
+  },
+  {
+    "delays": 47,
+    "former_name": null,
+    "id": "finch",
+    "kind": "station",
+    "name": "Finch"
+  },
+  {
+    "delays": 15,
+    "former_name": null,
+    "id": "finch-west",
+    "kind": "station",
+    "name": "Finch West"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "glencairn",
+    "kind": "station",
+    "name": "Glencairn"
+  },
+  {
+    "delays": 60,
+    "former_name": null,
+    "id": "greenwood",
+    "kind": "station",
+    "name": "Greenwood"
+  },
+  {
+    "delays": 19,
+    "former_name": null,
+    "id": "high-park",
+    "kind": "station",
+    "name": "High Park"
+  },
+  {
+    "delays": 19,
+    "former_name": null,
+    "id": "highway-407",
+    "kind": "station",
+    "name": "Highway 407"
+  },
+  {
+    "delays": 51,
+    "former_name": null,
+    "id": "islington",
+    "kind": "station",
+    "name": "Islington"
+  },
+  {
+    "delays": 21,
+    "former_name": null,
+    "id": "jane",
+    "kind": "station",
+    "name": "Jane"
+  },
+  {
+    "delays": 31,
+    "former_name": null,
+    "id": "keele",
+    "kind": "station",
+    "name": "Keele"
+  },
+  {
+    "delays": 69,
+    "former_name": null,
+    "id": "kennedy",
+    "kind": "station",
+    "name": "Kennedy"
+  },
+  {
+    "delays": 45,
+    "former_name": null,
+    "id": "king",
+    "kind": "station",
+    "name": "King"
+  },
+  {
+    "delays": 64,
+    "former_name": null,
+    "id": "kipling",
+    "kind": "station",
+    "name": "Kipling"
+  },
+  {
+    "delays": 23,
+    "former_name": null,
+    "id": "lansdowne",
+    "kind": "station",
+    "name": "Lansdowne"
+  },
+  {
+    "delays": 71,
+    "former_name": null,
+    "id": "lawrence",
+    "kind": "station",
+    "name": "Lawrence"
+  },
+  {
+    "delays": 32,
+    "former_name": null,
+    "id": "lawrence-west",
+    "kind": "station",
+    "name": "Lawrence West"
+  },
+  {
+    "delays": 10,
+    "former_name": null,
+    "id": "leslie",
+    "kind": "station",
+    "name": "Leslie"
+  },
+  {
+    "delays": 35,
+    "former_name": null,
+    "id": "main-street",
+    "kind": "station",
+    "name": "Main Street"
+  },
+  {
+    "delays": 32,
+    "former_name": null,
+    "id": "museum",
+    "kind": "station",
+    "name": "Museum"
+  },
+  {
+    "delays": 28,
+    "former_name": null,
+    "id": "north-york-centre",
+    "kind": "station",
+    "name": "North York Centre"
+  },
+  {
+    "delays": 26,
+    "former_name": null,
+    "id": "old-mill",
+    "kind": "station",
+    "name": "Old Mill"
+  },
+  {
+    "delays": 27,
+    "former_name": null,
+    "id": "osgoode",
+    "kind": "station",
+    "name": "Osgoode"
+  },
+  {
+    "delays": 45,
+    "former_name": null,
+    "id": "ossington",
+    "kind": "station",
+    "name": "Ossington"
+  },
+  {
+    "delays": 39,
+    "former_name": null,
+    "id": "pape",
+    "kind": "station",
+    "name": "Pape"
+  },
+  {
+    "delays": 10,
+    "former_name": null,
+    "id": "pioneer-village",
+    "kind": "station",
+    "name": "Pioneer Village"
+  },
+  {
+    "delays": 38,
+    "former_name": null,
+    "id": "queen",
+    "kind": "station",
+    "name": "Queen"
+  },
+  {
+    "delays": 16,
+    "former_name": null,
+    "id": "queens-park",
+    "kind": "station",
+    "name": "Queen's Park"
+  },
+  {
+    "delays": 49,
+    "former_name": null,
+    "id": "rosedale",
+    "kind": "station",
+    "name": "Rosedale"
+  },
+  {
+    "delays": 23,
+    "former_name": null,
+    "id": "royal-york",
+    "kind": "station",
+    "name": "Royal York"
+  },
+  {
+    "delays": 19,
+    "former_name": null,
+    "id": "runnymede",
+    "kind": "station",
+    "name": "Runnymede"
+  },
+  {
+    "delays": 67,
+    "former_name": null,
+    "id": "sheppard-west",
+    "kind": "station",
+    "name": "Sheppard West"
+  },
+  {
+    "delays": 75,
+    "former_name": null,
+    "id": "sheppard-yonge",
+    "kind": "station",
+    "name": "Sheppard-Yonge"
+  },
+  {
+    "delays": 37,
+    "former_name": null,
+    "id": "sherbourne",
+    "kind": "station",
+    "name": "Sherbourne"
+  },
+  {
+    "delays": 67,
+    "former_name": null,
+    "id": "spadina",
+    "kind": "station",
+    "name": "Spadina"
+  },
+  {
+    "delays": 31,
+    "former_name": null,
+    "id": "st-andrew",
+    "kind": "station",
+    "name": "St Andrew"
+  },
+  {
+    "delays": 54,
+    "former_name": null,
+    "id": "st-clair",
+    "kind": "station",
+    "name": "St Clair"
+  },
+  {
+    "delays": 47,
+    "former_name": null,
+    "id": "st-clair-west",
+    "kind": "station",
+    "name": "St Clair West"
+  },
+  {
+    "delays": 98,
+    "former_name": null,
+    "id": "st-george",
+    "kind": "station",
+    "name": "St George"
+  },
+  {
+    "delays": 17,
+    "former_name": null,
+    "id": "st-patrick",
+    "kind": "station",
+    "name": "St Patrick"
+  },
+  {
+    "delays": 38,
+    "former_name": null,
+    "id": "summerhill",
+    "kind": "station",
+    "name": "Summerhill"
+  },
+  {
+    "delays": 37,
+    "former_name": "Dundas",
+    "id": "tmu",
+    "kind": "station",
+    "name": "TMU"
+  },
+  {
+    "delays": 45,
+    "former_name": null,
+    "id": "union",
+    "kind": "station",
+    "name": "Union"
+  },
+  {
+    "delays": 24,
+    "former_name": null,
+    "id": "vaughan-metropolitan-centre",
+    "kind": "station",
+    "name": "Vaughan Metropolitan Centre"
+  },
+  {
+    "delays": 65,
+    "former_name": null,
+    "id": "victoria-park",
+    "kind": "station",
+    "name": "Victoria Park"
+  },
+  {
+    "delays": 79,
+    "former_name": null,
+    "id": "warden",
+    "kind": "station",
+    "name": "Warden"
+  },
+  {
+    "delays": 34,
+    "former_name": null,
+    "id": "wellesley",
+    "kind": "station",
+    "name": "Wellesley"
+  },
+  {
+    "delays": 82,
+    "former_name": null,
+    "id": "wilson",
+    "kind": "station",
+    "name": "Wilson"
+  },
+  {
+    "delays": 43,
+    "former_name": null,
+    "id": "woodbine",
+    "kind": "station",
+    "name": "Woodbine"
+  },
+  {
+    "delays": 60,
+    "former_name": null,
+    "id": "york-mills",
+    "kind": "station",
+    "name": "York Mills"
+  },
+  {
+    "delays": 14,
+    "former_name": null,
+    "id": "york-university",
+    "kind": "station",
+    "name": "York University"
+  },
+  {
+    "delays": 38,
+    "former_name": null,
+    "id": "yorkdale",
+    "kind": "station",
+    "name": "Yorkdale"
+  }
+]

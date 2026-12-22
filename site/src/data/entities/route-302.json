@@ -1,0 +1,166 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -118,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 0,
+      "percent": null
+    }
+  },
+  "delays": 22,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "302",
+  "incidents": 30,
+  "kind": "route",
+  "lines": [],
+  "minutes": 1844,
+  "minutes_raw": 1844,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 465,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 30,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 134,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 210,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 52,
+      "month": "2025-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 60,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 30,
+      "month": "2025-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 374,
+      "month": "2025-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 118,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 191,
+      "month": "2025-12"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2026-11"
+    }
+  ],
+  "name": "302 Kingston Road-Mcco",
+  "worst_hour": null
+}

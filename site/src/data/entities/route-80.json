@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 42,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 3844
+    },
+    {
+      "delays": 74,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 1627
+    },
+    {
+      "delays": 36,
+      "group": "Operations",
+      "label": "Used as shuttle bus",
+      "minutes": 852
+    },
+    {
+      "delays": 30,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 719
+    },
+    {
+      "delays": 30,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 631
+    },
+    {
+      "delays": 26,
+      "group": "Equipment",
+      "label": "Doors",
+      "minutes": 559
+    },
+    {
+      "delays": 20,
+      "group": "People and safety",
+      "label": "TTC collision \u2013 property damage",
+      "minutes": 445
+    },
+    {
+      "delays": 14,
+      "group": "Operations",
+      "label": "Unsatisfactory cleanliness",
+      "minutes": 334
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -403,
+      "percent": -62.0955
+    },
+    "vs_previous": {
+      "minutes": -195,
+      "percent": -44.2177
+    }
+  },
+  "delays": 402,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      7,
+      2,
+      2,
+      1,
+      6,
+      1,
+      2,
+      3,
+      3,
+      2,
+      6,
+      8,
+      3,
+      4,
+      3,
+      5,
+      3,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      4,
+      0,
+      3,
+      7,
+      5,
+      3,
+      6,
+      1,
+      1,
+      4,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      6,
+      4,
+      6,
+      1,
+      3,
+      5,
+      4,
+      5,
+      5,
+      3,
+      5,
+      6,
+      3,
+      3,
+      1,
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      2,
+      3,
+      5,
+      1,
+      2,
+      1,
+      5,
+      4,
+      3,
+      4,
+      5,
+      4,
+      3,
+      8,
+      3,
+      1,
+      1,
+      2,
+      0,
+      4
+    ],
+    [
+      3,
+      1,
+      0,
+      0,
+      1,
+      3,
+      7,
+      2,
+      0,
+      0,
+      4,
+      1,
+      5,
+      6,
+      3,
+      0,
+      3,
+      3,
+      3,
+      5,
+      1,
+      2,
+      3,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      2,
+      4,
+      5,
+      1,
+      6,
+      6,
+      2,
+      5,
+      3,
+      1,
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      4,
+      1,
+      3,
+      1,
+      3,
+      1,
+      1,
+      3,
+      2,
+      6,
+      0,
+      1,
+      2,
+      0,
+      2
+    ]
+  ],
+  "id": "80",
+  "incidents": 455,
+  "kind": "route",
+  "lines": [],
+  "minutes": 12093,
+  "minutes_raw": 13464,
+  "monthly": [
+    {
+      "delays": 18,
+      "full": true,
+      "minutes": 671,
+      "month": "2025-01"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 953,
+      "month": "2025-02"
+    },
+    {
+      "delays": 18,
+      "full": true,
+      "minutes": 460,
+      "month": "2025-03"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 595,
+      "month": "2025-04"
+    },
+    {
+      "delays": 18,
+      "full": true,
+      "minutes": 497,
+      "month": "2025-05"
+    },
+    {
+      "delays": 20,
+      "full": true,
+      "minutes": 427,
+      "month": "2025-06"
+    },
+    {
+      "delays": 26,
+      "full": true,
+      "minutes": 806,
+      "month": "2025-07"
+    },
+    {
+      "delays": 24,
+      "full": true,
+      "minutes": 572,
+      "month": "2025-08"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 262,
+      "month": "2025-09"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 386,
+      "month": "2025-10"
+    },
+    {
+      "delays": 23,
+      "full": true,
+      "minutes": 649,
+      "month": "2025-11"
+    },
+    {
+      "delays": 36,
+      "full": true,
+      "minutes": 821,
+      "month": "2025-12"
+    },
+    {
+      "delays": 23,
+      "full": true,
+      "minutes": 512,
+      "month": "2026-01"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 375,
+      "month": "2026-02"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 884,
+      "month": "2026-03"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 334,
+      "month": "2026-04"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 325,
+      "month": "2026-05"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 308,
+      "month": "2026-06"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 439,
+      "month": "2026-07"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 633,
+      "month": "2026-08"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 497,
+      "month": "2026-09"
+    },
+    {
+      "delays": 16,
+      "full": true,
+      "minutes": 441,
+      "month": "2026-10"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 246,
+      "month": "2026-11"
+    }
+  ],
+  "name": "80 Queensway",
+  "worst_hour": 16
+}

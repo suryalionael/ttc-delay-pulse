@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Priority one \u2013 train in contact with a person",
+      "minutes": 230
+    },
+    {
+      "delays": 10,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 228
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 110
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Work vehicle",
+      "minutes": 103
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 94
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 56
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 54
+    },
+    {
+      "delays": 1,
+      "group": "Operations",
+      "label": "Unsatisfactory vehicle cleanliness",
+      "minutes": 46
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -26,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -9,
+      "percent": null
+    }
+  },
+  "delays": 40,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "id": "christie",
+  "incidents": 466,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 1458,
+  "minutes_raw": 1458,
+  "monthly": [
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 43,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 19,
+      "month": "2025-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 97,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 14,
+      "month": "2025-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 78,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 29,
+      "month": "2025-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 73,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 45,
+      "month": "2025-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 54,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 28,
+      "month": "2025-12"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 115,
+      "month": "2026-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 256,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 51,
+      "month": "2026-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 159,
+      "month": "2026-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 62,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 40,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 64,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 65,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 16,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 37,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Christie",
+  "worst_hour": 5
+}

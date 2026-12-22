@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 16,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 1949
+    },
+    {
+      "delays": 50,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 1466
+    },
+    {
+      "delays": 40,
+      "group": "Operations",
+      "label": "Used as shuttle bus",
+      "minutes": 1058
+    },
+    {
+      "delays": 12,
+      "group": "Equipment",
+      "label": "Doors",
+      "minutes": 387
+    },
+    {
+      "delays": 12,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 367
+    },
+    {
+      "delays": 8,
+      "group": "Equipment",
+      "label": "Car body",
+      "minutes": 275
+    },
+    {
+      "delays": 8,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 261
+    },
+    {
+      "delays": 6,
+      "group": "Other",
+      "label": "Vision issues",
+      "minutes": 234
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -155,
+      "percent": -48.4375
+    },
+    "vs_previous": {
+      "minutes": 33,
+      "percent": null
+    }
+  },
+  "delays": 210,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      0,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      3,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      1,
+      3,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      5
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      1,
+      3,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      5,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      0,
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      4,
+      4,
+      1,
+      5,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      7,
+      7,
+      7,
+      4,
+      4,
+      1,
+      3
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      3,
+      1,
+      0,
+      0
+    ]
+  ],
+  "id": "44",
+  "incidents": 717,
+  "kind": "route",
+  "lines": [],
+  "minutes": 7544,
+  "minutes_raw": 7921,
+  "monthly": [
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 315,
+      "month": "2025-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 257,
+      "month": "2025-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 230,
+      "month": "2025-03"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 880,
+      "month": "2025-04"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 466,
+      "month": "2025-05"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 379,
+      "month": "2025-06"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 294,
+      "month": "2025-07"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 391,
+      "month": "2025-08"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 386,
+      "month": "2025-09"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 863,
+      "month": "2025-10"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 320,
+      "month": "2025-11"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 594,
+      "month": "2025-12"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 222,
+      "month": "2026-01"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 211,
+      "month": "2026-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 209,
+      "month": "2026-03"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 242,
+      "month": "2026-04"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 165,
+      "month": "2026-05"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 200,
+      "month": "2026-06"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 138,
+      "month": "2026-07"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 272,
+      "month": "2026-08"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 213,
+      "month": "2026-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 132,
+      "month": "2026-10"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 165,
+      "month": "2026-11"
+    }
+  ],
+  "name": "44 Kipling South",
+  "worst_hour": 17
+}

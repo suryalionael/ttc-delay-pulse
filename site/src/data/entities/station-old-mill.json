@@ -1,0 +1,168 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -9,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -17,
+      "percent": null
+    }
+  },
+  "delays": 26,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "old-mill",
+  "incidents": 396,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 1148,
+  "minutes_raw": 1332,
+  "monthly": [
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 13,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 14,
+      "month": "2025-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 43,
+      "month": "2025-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 32,
+      "month": "2025-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 21,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 33,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 19,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 49,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 4,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 49,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 326,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 38,
+      "month": "2026-05"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 79,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 16,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 49,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 48,
+      "month": "2026-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 38,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Old Mill",
+  "worst_hour": null
+}

@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 190
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 172
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 118
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 92
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 76
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Assault \u2013 patron involved",
+      "minutes": 54
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 53
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Priority one \u2013 train in contact with a person",
+      "minutes": 37
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 46,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 74,
+      "percent": null
+    }
+  },
+  "delays": 37,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "id": "sherbourne",
+  "incidents": 561,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 1094,
+  "minutes_raw": 1094,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 46,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 51,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 48,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 33,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 26,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 29,
+      "month": "2025-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 51,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 15,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 26,
+      "month": "2025-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-11"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 77,
+      "month": "2025-12"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 57,
+      "month": "2026-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 22,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 60,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 73,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 29,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 77,
+      "month": "2026-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 19,
+      "month": "2026-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 93,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Sherbourne",
+  "worst_hour": 18
+}

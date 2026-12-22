@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 34,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 4136
+    },
+    {
+      "delays": 48,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 1175
+    },
+    {
+      "delays": 23,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 500
+    },
+    {
+      "delays": 13,
+      "group": "People and safety",
+      "label": "Ill customer \u2013 transported",
+      "minutes": 366
+    },
+    {
+      "delays": 12,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 255
+    },
+    {
+      "delays": 15,
+      "group": "Unlisted",
+      "label": "Unlisted code (SFL)",
+      "minutes": 250
+    },
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Ill customer \u2013 transport declined",
+      "minutes": 184
+    },
+    {
+      "delays": 5,
+      "group": "Operations",
+      "label": "Unsatisfactory cleanliness",
+      "minutes": 183
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -359,
+      "percent": -51.5805
+    },
+    "vs_previous": {
+      "minutes": 1,
+      "percent": null
+    }
+  },
+  "delays": 195,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      1,
+      6,
+      6,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      6,
+      7,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      5,
+      7,
+      6,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      6,
+      4,
+      4,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      5,
+      6,
+      10,
+      8,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      5,
+      8,
+      3,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      7,
+      5,
+      11,
+      14,
+      3,
+      8,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "320",
+  "incidents": 866,
+  "kind": "route",
+  "lines": [],
+  "minutes": 8026,
+  "minutes_raw": 8039,
+  "monthly": [
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 344,
+      "month": "2025-01"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 220,
+      "month": "2025-02"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 422,
+      "month": "2025-03"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 460,
+      "month": "2025-04"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 141,
+      "month": "2025-05"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 311,
+      "month": "2025-06"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 523,
+      "month": "2025-07"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 140,
+      "month": "2025-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 75,
+      "month": "2025-09"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 205,
+      "month": "2025-10"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 696,
+      "month": "2025-11"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 138,
+      "month": "2025-12"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 618,
+      "month": "2026-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 136,
+      "month": "2026-02"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 453,
+      "month": "2026-03"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 544,
+      "month": "2026-04"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 367,
+      "month": "2026-05"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 448,
+      "month": "2026-06"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 314,
+      "month": "2026-07"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 316,
+      "month": "2026-08"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 482,
+      "month": "2026-09"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 336,
+      "month": "2026-10"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 337,
+      "month": "2026-11"
+    }
+  ],
+  "name": "320 Yonge",
+  "worst_hour": 4
+}

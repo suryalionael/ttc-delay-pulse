@@ -1,0 +1,168 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 28,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 17,
+      "percent": null
+    }
+  },
+  "delays": 19,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "runnymede",
+  "incidents": 338,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 584,
+  "minutes_raw": 584,
+  "monthly": [
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 52,
+      "month": "2025-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 68,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 0,
+      "month": "2025-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 20,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 6,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 17,
+      "month": "2025-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 3,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 4,
+      "month": "2025-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 113,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 22,
+      "month": "2025-12"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 4,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 19,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 24,
+      "month": "2026-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 30,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 25,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 14,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 15,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 6,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 19,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 39,
+      "month": "2026-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 56,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Runnymede",
+  "worst_hour": null
+}

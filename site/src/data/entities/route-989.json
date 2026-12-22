@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 36,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 2706
+    },
+    {
+      "delays": 51,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 971
+    },
+    {
+      "delays": 56,
+      "group": "Operations",
+      "label": "Used as shuttle bus",
+      "minutes": 894
+    },
+    {
+      "delays": 32,
+      "group": "People and safety",
+      "label": "TTC collision \u2013 property damage",
+      "minutes": 473
+    },
+    {
+      "delays": 30,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 467
+    },
+    {
+      "delays": 17,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 294
+    },
+    {
+      "delays": 15,
+      "group": "Equipment",
+      "label": "Doors",
+      "minutes": 228
+    },
+    {
+      "delays": 11,
+      "group": "Equipment",
+      "label": "Car body",
+      "minutes": 160
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 122,
+      "percent": 62.8866
+    },
+    "vs_previous": {
+      "minutes": 31,
+      "percent": 10.8772
+    }
+  },
+  "delays": 343,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      4,
+      4,
+      2,
+      0,
+      0,
+      0,
+      2,
+      12,
+      6,
+      4,
+      5,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      10,
+      4,
+      10,
+      3,
+      2,
+      1,
+      0,
+      0,
+      11,
+      14,
+      4,
+      7,
+      6,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      5,
+      7,
+      3,
+      1,
+      0,
+      0,
+      6,
+      11,
+      14,
+      7,
+      5,
+      6,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      8,
+      4,
+      6,
+      4,
+      0,
+      0,
+      1,
+      4,
+      8,
+      8,
+      7,
+      6,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      8,
+      8,
+      1,
+      1,
+      1,
+      0,
+      1,
+      2,
+      9,
+      6,
+      9,
+      5,
+      10,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "989",
+  "incidents": 399,
+  "kind": "route",
+  "lines": [],
+  "minutes": 7716,
+  "minutes_raw": 8233,
+  "monthly": [
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 159,
+      "month": "2025-01"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 278,
+      "month": "2025-02"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 790,
+      "month": "2025-03"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 122,
+      "month": "2025-04"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 211,
+      "month": "2025-05"
+    },
+    {
+      "delays": 23,
+      "full": true,
+      "minutes": 509,
+      "month": "2025-06"
+    },
+    {
+      "delays": 23,
+      "full": true,
+      "minutes": 473,
+      "month": "2025-07"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 514,
+      "month": "2025-08"
+    },
+    {
+      "delays": 16,
+      "full": true,
+      "minutes": 273,
+      "month": "2025-09"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 274,
+      "month": "2025-10"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 194,
+      "month": "2025-11"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 221,
+      "month": "2025-12"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 282,
+      "month": "2026-01"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 165,
+      "month": "2026-02"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 327,
+      "month": "2026-03"
+    },
+    {
+      "delays": 22,
+      "full": true,
+      "minutes": 403,
+      "month": "2026-04"
+    },
+    {
+      "delays": 18,
+      "full": true,
+      "minutes": 260,
+      "month": "2026-05"
+    },
+    {
+      "delays": 12,
+      "full": true,
+      "minutes": 286,
+      "month": "2026-06"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 486,
+      "month": "2026-07"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 109,
+      "month": "2026-08"
+    },
+    {
+      "delays": 28,
+      "full": true,
+      "minutes": 779,
+      "month": "2026-09"
+    },
+    {
+      "delays": 19,
+      "full": true,
+      "minutes": 285,
+      "month": "2026-10"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 316,
+      "month": "2026-11"
+    }
+  ],
+  "name": "989 Weston Express",
+  "worst_hour": 14
+}

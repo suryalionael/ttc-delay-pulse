@@ -1,0 +1,168 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -11,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -63,
+      "percent": null
+    }
+  },
+  "delays": 29,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "don-mills",
+  "incidents": 627,
+  "kind": "station",
+  "lines": [
+    "4"
+  ],
+  "minutes": 1703,
+  "minutes_raw": 1703,
+  "monthly": [
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 50,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 64,
+      "month": "2025-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 25,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 45,
+      "month": "2025-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 98,
+      "month": "2025-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 266,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 84,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 171,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 77,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 39,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 46,
+      "month": "2025-12"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 60,
+      "month": "2026-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 76,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 87,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 51,
+      "month": "2026-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2026-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 52,
+      "month": "2026-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 46,
+      "month": "2026-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 56,
+      "month": "2026-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 91,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Don Mills",
+  "worst_hour": null
+}

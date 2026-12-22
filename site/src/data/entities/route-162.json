@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 48,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 10864
+    },
+    {
+      "delays": 43,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 1398
+    },
+    {
+      "delays": 29,
+      "group": "Operations",
+      "label": "Unable to maintain schedule",
+      "minutes": 885
+    },
+    {
+      "delays": 22,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 650
+    },
+    {
+      "delays": 6,
+      "group": "Weather and outside events",
+      "label": "Weather related",
+      "minutes": 540
+    },
+    {
+      "delays": 12,
+      "group": "People and safety",
+      "label": "TTC collision \u2013 property damage",
+      "minutes": 354
+    },
+    {
+      "delays": 11,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 322
+    },
+    {
+      "delays": 4,
+      "group": "Equipment",
+      "label": "Doors",
+      "minutes": 120
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -96,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -248,
+      "percent": null
+    }
+  },
+  "delays": 200,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      2,
+      1,
+      4,
+      6,
+      2,
+      1,
+      2,
+      2,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      3,
+      3,
+      4,
+      2,
+      4,
+      2,
+      3,
+      2,
+      1,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      1,
+      3,
+      3,
+      4,
+      3,
+      5,
+      2,
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      3,
+      4,
+      6,
+      4,
+      3,
+      2,
+      7,
+      1,
+      3,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      2,
+      3,
+      3,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      3,
+      3,
+      2,
+      1,
+      1,
+      3,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      3,
+      2,
+      4,
+      0,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "162",
+  "incidents": 252,
+  "kind": "route",
+  "lines": [],
+  "minutes": 15873,
+  "minutes_raw": 21688,
+  "monthly": [
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 85,
+      "month": "2025-01"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 537,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 57,
+      "month": "2025-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 60,
+      "month": "2025-04"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 356,
+      "month": "2025-05"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 427,
+      "month": "2025-06"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 684,
+      "month": "2025-07"
+    },
+    {
+      "delays": 25,
+      "full": true,
+      "minutes": 4375,
+      "month": "2025-08"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 740,
+      "month": "2025-09"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 208,
+      "month": "2025-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 120,
+      "month": "2025-11"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 530,
+      "month": "2025-12"
+    },
+    {
+      "delays": 19,
+      "full": true,
+      "minutes": 2522,
+      "month": "2026-01"
+    },
+    {
+      "delays": 22,
+      "full": true,
+      "minutes": 2703,
+      "month": "2026-02"
+    },
+    {
+      "delays": 18,
+      "full": true,
+      "minutes": 618,
+      "month": "2026-03"
+    },
+    {
+      "delays": 13,
+      "full": true,
+      "minutes": 390,
+      "month": "2026-04"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 538,
+      "month": "2026-05"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 240,
+      "month": "2026-06"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 150,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 118,
+      "month": "2026-08"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 119,
+      "month": "2026-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 272,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 24,
+      "month": "2026-11"
+    }
+  ],
+  "name": "162 Lawrence-Donway",
+  "worst_hour": 6
+}

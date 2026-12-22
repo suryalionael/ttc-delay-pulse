@@ -1,0 +1,168 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 8,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -32,
+      "percent": null
+    }
+  },
+  "delays": 15,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "finch-west",
+  "incidents": 376,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 880,
+  "minutes_raw": 880,
+  "monthly": [
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 28,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 21,
+      "month": "2025-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 140,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 29,
+      "month": "2025-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 35,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 5,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 9,
+      "month": "2025-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 66,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 33,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 29,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 22,
+      "month": "2025-11"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 29,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 52,
+      "month": "2026-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 42,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 40,
+      "month": "2026-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 26,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 43,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 34,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 30,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 62,
+      "month": "2026-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 30,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Finch West",
+  "worst_hour": null
+}

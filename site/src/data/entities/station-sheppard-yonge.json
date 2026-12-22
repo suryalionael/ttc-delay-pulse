@@ -1,0 +1,401 @@
+{
+  "causes": [
+    {
+      "delays": 10,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 374
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 303
+    },
+    {
+      "delays": 4,
+      "group": "Unlisted",
+      "label": "Unlisted code (PUTO)",
+      "minutes": 298
+    },
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 200
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 183
+    },
+    {
+      "delays": 2,
+      "group": "Track and signals",
+      "label": "Signals \u2013 train stops",
+      "minutes": 182
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 141
+    },
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Fire or smoke, Plan B \u2013 source inside TTC (track level)",
+      "minutes": 130
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -196,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 9,
+      "percent": null
+    }
+  },
+  "delays": 75,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      4,
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "sheppard-yonge",
+  "incidents": 1262,
+  "kind": "station",
+  "lines": [
+    "1",
+    "4"
+  ],
+  "minutes": 3728,
+  "minutes_raw": 3728,
+  "monthly": [
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 199,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 158,
+      "month": "2025-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 111,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 115,
+      "month": "2025-04"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 324,
+      "month": "2025-05"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 230,
+      "month": "2025-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 80,
+      "month": "2025-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 185,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 170,
+      "month": "2025-10"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 345,
+      "month": "2025-11"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 57,
+      "month": "2025-12"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 135,
+      "month": "2026-01"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 176,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 117,
+      "month": "2026-03"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 436,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 111,
+      "month": "2026-05"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 136,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 114,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 53,
+      "month": "2026-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 97,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 140,
+      "month": "2026-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 149,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Sheppard-Yonge",
+  "worst_hour": 2
+}

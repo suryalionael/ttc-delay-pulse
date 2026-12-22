@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 8,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 191
+    },
+    {
+      "delays": 0,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 123
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 120
+    },
+    {
+      "delays": 3,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 119
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Fire or smoke, Plan B \u2013 source inside TTC (track level)",
+      "minutes": 90
+    },
+    {
+      "delays": 0,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 90
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 64
+    },
+    {
+      "delays": 0,
+      "group": "Track and signals",
+      "label": "Rail problem",
+      "minutes": 59
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 53,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 15,
+      "percent": null
+    }
+  },
+  "delays": 32,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "museum",
+  "incidents": 346,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 1414,
+  "minutes_raw": 1414,
+  "monthly": [
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 51,
+      "month": "2025-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 81,
+      "month": "2025-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 126,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 69,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 9,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 6,
+      "month": "2025-07"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 109,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 15,
+      "month": "2025-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-10"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 31,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 35,
+      "month": "2025-12"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 141,
+      "month": "2026-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 96,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 77,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 45,
+      "month": "2026-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 54,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 67,
+      "month": "2026-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 56,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 69,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 84,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Museum",
+  "worst_hour": 8
+}

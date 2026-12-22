@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 236
+    },
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Fire or smoke, Plan B \u2013 source inside TTC (track level)",
+      "minutes": 172
+    },
+    {
+      "delays": 1,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 158
+    },
+    {
+      "delays": 4,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 144
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 132
+    },
+    {
+      "delays": 2,
+      "group": "Track and signals",
+      "label": "Rail problem",
+      "minutes": 124
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 123
+    },
+    {
+      "delays": 4,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 121
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -34,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -20,
+      "percent": null
+    }
+  },
+  "delays": 45,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "id": "union",
+  "incidents": 1195,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 2197,
+  "minutes_raw": 2197,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 72,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 79,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 105,
+      "month": "2025-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 100,
+      "month": "2025-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 87,
+      "month": "2025-06"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 238,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 74,
+      "month": "2025-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 71,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 84,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 174,
+      "month": "2026-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 122,
+      "month": "2026-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 73,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 50,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 186,
+      "month": "2026-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 119,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 67,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 71,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 79,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Union",
+  "worst_hour": 6
+}

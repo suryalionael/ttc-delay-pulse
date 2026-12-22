@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 145
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 133
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 123
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 86
+    },
+    {
+      "delays": 2,
+      "group": "Operations",
+      "label": "Unsatisfactory vehicle cleanliness",
+      "minutes": 56
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 49
+    },
+    {
+      "delays": 1,
+      "group": "Operations",
+      "label": "Operator violated signal",
+      "minutes": 46
+    },
+    {
+      "delays": 0,
+      "group": "Operations",
+      "label": "Operator overspeed",
+      "minutes": 43
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 25,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 61,
+      "percent": null
+    }
+  },
+  "delays": 35,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "id": "chester",
+  "incidents": 379,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 1106,
+  "minutes_raw": 1106,
+  "monthly": [
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 29,
+      "month": "2025-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 66,
+      "month": "2025-02"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 39,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 48,
+      "month": "2025-05"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2025-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-07"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 103,
+      "month": "2025-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 34,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 57,
+      "month": "2025-11"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 50,
+      "month": "2025-12"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 46,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 21,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 21,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 97,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 23,
+      "month": "2026-05"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 98,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 27,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 37,
+      "month": "2026-08"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 33,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 21,
+      "month": "2026-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 82,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Chester",
+  "worst_hour": 21
+}

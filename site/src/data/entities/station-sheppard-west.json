@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 6,
+      "group": "Weather and outside events",
+      "label": "Weather related",
+      "minutes": 437
+    },
+    {
+      "delays": 15,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 329
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 168
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 157
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Priority one \u2013 train in contact with a person",
+      "minutes": 150
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 135
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Brakes",
+      "minutes": 93
+    },
+    {
+      "delays": 1,
+      "group": "Other",
+      "label": "Transportation \u2013 other",
+      "minutes": 92
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 4,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -12,
+      "percent": null
+    }
+  },
+  "delays": 67,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "sheppard-west",
+  "incidents": 704,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 2805,
+  "minutes_raw": 3405,
+  "monthly": [
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 141,
+      "month": "2025-01"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 573,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 60,
+      "month": "2025-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 90,
+      "month": "2025-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 35,
+      "month": "2025-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 73,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 44,
+      "month": "2025-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 102,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 74,
+      "month": "2025-11"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 243,
+      "month": "2025-12"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 181,
+      "month": "2026-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 94,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 36,
+      "month": "2026-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 117,
+      "month": "2026-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 154,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 180,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 50,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 141,
+      "month": "2026-09"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 90,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 78,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Sheppard West",
+  "worst_hour": 1
+}

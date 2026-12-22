@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 35,
+      "group": "Operations",
+      "label": "On diversion",
+      "minutes": 4609
+    },
+    {
+      "delays": 7,
+      "group": "Weather and outside events",
+      "label": "Weather related",
+      "minutes": 1009
+    },
+    {
+      "delays": 32,
+      "group": "Operations",
+      "label": "Used as shuttle bus",
+      "minutes": 345
+    },
+    {
+      "delays": 20,
+      "group": "People and safety",
+      "label": "TTC collision \u2013 property damage",
+      "minutes": 202
+    },
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Collision or personal injury \u2013 TTC not involved",
+      "minutes": 140
+    },
+    {
+      "delays": 11,
+      "group": "Equipment",
+      "label": "Equipment \u2013 other",
+      "minutes": 112
+    },
+    {
+      "delays": 11,
+      "group": "Operations",
+      "label": "Other \u2013 switch violation",
+      "minutes": 110
+    },
+    {
+      "delays": 8,
+      "group": "Operations",
+      "label": "No operator available",
+      "minutes": 87
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 20,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -112,
+      "percent": null
+    }
+  },
+  "delays": 187,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      3,
+      0,
+      2,
+      0,
+      2,
+      1,
+      0,
+      1,
+      3,
+      3,
+      2,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      3,
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      6,
+      2,
+      3,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      2,
+      5,
+      0,
+      1,
+      0,
+      2,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      2,
+      3,
+      1,
+      0,
+      0,
+      4,
+      0,
+      3,
+      0,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      3,
+      1,
+      0,
+      2,
+      1,
+      1,
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      3,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      4,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      1,
+      3,
+      1
+    ]
+  ],
+  "id": "87",
+  "incidents": 209,
+  "kind": "route",
+  "lines": [],
+  "minutes": 7307,
+  "minutes_raw": 9354,
+  "monthly": [
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 450,
+      "month": "2025-01"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 652,
+      "month": "2025-02"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 63,
+      "month": "2025-03"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 360,
+      "month": "2025-04"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 124,
+      "month": "2025-05"
+    },
+    {
+      "delays": 15,
+      "full": true,
+      "minutes": 1336,
+      "month": "2025-06"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 208,
+      "month": "2025-07"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 273,
+      "month": "2025-08"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 50,
+      "month": "2025-09"
+    },
+    {
+      "delays": 11,
+      "full": true,
+      "minutes": 218,
+      "month": "2025-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 40,
+      "month": "2025-11"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 193,
+      "month": "2025-12"
+    },
+    {
+      "delays": 17,
+      "full": true,
+      "minutes": 1546,
+      "month": "2026-01"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 880,
+      "month": "2026-02"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 70,
+      "month": "2026-03"
+    },
+    {
+      "delays": 14,
+      "full": true,
+      "minutes": 147,
+      "month": "2026-04"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 80,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 20,
+      "month": "2026-07"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 230,
+      "month": "2026-08"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 80,
+      "month": "2026-09"
+    },
+    {
+      "delays": 9,
+      "full": true,
+      "minutes": 172,
+      "month": "2026-10"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 60,
+      "month": "2026-11"
+    }
+  ],
+  "name": "87 Cosburn",
+  "worst_hour": 9
+}

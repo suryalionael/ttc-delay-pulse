@@ -1,0 +1,168 @@
+{
+  "causes": null,
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 9,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 49,
+      "percent": null
+    }
+  },
+  "delays": 28,
+  "enough_data": false,
+  "former_name": null,
+  "heatmap": null,
+  "id": "north-york-centre",
+  "incidents": 407,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 1514,
+  "minutes_raw": 1514,
+  "monthly": [
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-01"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 35,
+      "month": "2025-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 60,
+      "month": "2025-03"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 41,
+      "month": "2025-04"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 27,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 20,
+      "month": "2025-06"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 30,
+      "month": "2025-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 159,
+      "month": "2025-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 68,
+      "month": "2025-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 45,
+      "month": "2025-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 50,
+      "month": "2025-11"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 36,
+      "month": "2025-12"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 73,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 52,
+      "month": "2026-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 90,
+      "month": "2026-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 222,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 57,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 104,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 28,
+      "month": "2026-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 96,
+      "month": "2026-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 10,
+      "month": "2026-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-11"
+    }
+  ],
+  "name": "North York Centre",
+  "worst_hour": null
+}

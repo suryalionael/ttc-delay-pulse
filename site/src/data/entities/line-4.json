@@ -1,0 +1,398 @@
+{
+  "causes": [
+    {
+      "delays": 4,
+      "group": "Unlisted",
+      "label": "Unlisted code (PUTO)",
+      "minutes": 460
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 439
+    },
+    {
+      "delays": 6,
+      "group": "Operations",
+      "label": "Operator violated signal",
+      "minutes": 383
+    },
+    {
+      "delays": 6,
+      "group": "Track and signals",
+      "label": "Track switch failure \u2013 S/E/C related",
+      "minutes": 381
+    },
+    {
+      "delays": 9,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 343
+    },
+    {
+      "delays": 9,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 329
+    },
+    {
+      "delays": 5,
+      "group": "Track and signals",
+      "label": "Signals \u2013 train stops",
+      "minutes": 295
+    },
+    {
+      "delays": 7,
+      "group": "Other",
+      "label": "Transportation \u2013 other",
+      "minutes": 277
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -213,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -141,
+      "percent": null
+    }
+  },
+  "delays": 102,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      4,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      3,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "id": "4",
+  "incidents": 2112,
+  "kind": "line",
+  "lines": [],
+  "minutes": 5610,
+  "minutes_raw": 5610,
+  "monthly": [
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 204,
+      "month": "2025-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 222,
+      "month": "2025-02"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 124,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 277,
+      "month": "2025-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 237,
+      "month": "2025-05"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 278,
+      "month": "2025-06"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 370,
+      "month": "2025-07"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 309,
+      "month": "2025-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 290,
+      "month": "2025-09"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 294,
+      "month": "2025-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 390,
+      "month": "2025-11"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 120,
+      "month": "2025-12"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 206,
+      "month": "2026-01"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 251,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 148,
+      "month": "2026-03"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 518,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 172,
+      "month": "2026-05"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 240,
+      "month": "2026-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 175,
+      "month": "2026-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 129,
+      "month": "2026-08"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 161,
+      "month": "2026-09"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 318,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 177,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Line 4 Sheppard",
+  "worst_hour": 12
+}

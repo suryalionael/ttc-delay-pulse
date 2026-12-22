@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 0,
+      "group": "Operations",
+      "label": "Unsatisfactory vehicle cleanliness",
+      "minutes": 414
+    },
+    {
+      "delays": 1,
+      "group": "Other",
+      "label": "Transportation \u2013 other (employee, non-chargeable)",
+      "minutes": 402
+    },
+    {
+      "delays": 2,
+      "group": "Weather and outside events",
+      "label": "Ice or snow problem",
+      "minutes": 342
+    },
+    {
+      "delays": 1,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 233
+    },
+    {
+      "delays": 0,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 228
+    },
+    {
+      "delays": 4,
+      "group": "Other",
+      "label": "Transportation \u2013 other",
+      "minutes": 185
+    },
+    {
+      "delays": 1,
+      "group": "Operations",
+      "label": "Operator not in position",
+      "minutes": 173
+    },
+    {
+      "delays": 3,
+      "group": "Track and signals",
+      "label": "Signal or related component failure",
+      "minutes": 167
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 11,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": 38,
+      "percent": null
+    }
+  },
+  "delays": 64,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      4,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "id": "kipling",
+  "incidents": 2153,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 4950,
+  "minutes_raw": 5091,
+  "monthly": [
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 237,
+      "month": "2025-01"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 301,
+      "month": "2025-02"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 445,
+      "month": "2025-03"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 145,
+      "month": "2025-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 89,
+      "month": "2025-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 68,
+      "month": "2025-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 197,
+      "month": "2025-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 127,
+      "month": "2025-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 109,
+      "month": "2025-09"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 199,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 182,
+      "month": "2025-11"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 207,
+      "month": "2025-12"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 562,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 117,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 230,
+      "month": "2026-03"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 395,
+      "month": "2026-04"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 209,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 196,
+      "month": "2026-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 229,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 141,
+      "month": "2026-08"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 217,
+      "month": "2026-09"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 155,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 193,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Kipling",
+  "worst_hour": 17
+}

@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 2,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 299
+    },
+    {
+      "delays": 6,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 280
+    },
+    {
+      "delays": 1,
+      "group": "Track and signals",
+      "label": "Traction power or related component failure",
+      "minutes": 181
+    },
+    {
+      "delays": 2,
+      "group": "People and safety",
+      "label": "Priority one \u2013 train in contact with a person",
+      "minutes": 169
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Security \u2013 other",
+      "minutes": 166
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 159
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 155
+    },
+    {
+      "delays": 8,
+      "group": "People and safety",
+      "label": "Unauthorized person at track level",
+      "minutes": 148
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": 94,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -220,
+      "percent": null
+    }
+  },
+  "delays": 61,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "broadview",
+  "incidents": 869,
+  "kind": "station",
+  "lines": [
+    "2"
+  ],
+  "minutes": 2587,
+  "minutes_raw": 2587,
+  "monthly": [
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 122,
+      "month": "2025-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 64,
+      "month": "2025-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 47,
+      "month": "2025-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 62,
+      "month": "2025-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 112,
+      "month": "2025-05"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 107,
+      "month": "2025-06"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 74,
+      "month": "2025-07"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 30,
+      "month": "2025-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 232,
+      "month": "2025-09"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 31,
+      "month": "2025-10"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 57,
+      "month": "2025-11"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 81,
+      "month": "2025-12"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 49,
+      "month": "2026-01"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 99,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 234,
+      "month": "2026-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 179,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 42,
+      "month": "2026-05"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 47,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-07"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 257,
+      "month": "2026-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 76,
+      "month": "2026-09"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 371,
+      "month": "2026-10"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 151,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Broadview",
+  "worst_hour": 19
+}

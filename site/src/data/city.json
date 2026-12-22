@@ -1,0 +1,530 @@
+{
+  "bus": {
+    "causes": [
+      {
+        "delays": 7986,
+        "group": "Operations",
+        "label": "On diversion",
+        "minutes": 864023
+      },
+      {
+        "delays": 14262,
+        "group": "Equipment",
+        "label": "Equipment \u2013 other",
+        "minutes": 262021
+      },
+      {
+        "delays": 7812,
+        "group": "Operations",
+        "label": "No operator available",
+        "minutes": 147881
+      },
+      {
+        "delays": 6216,
+        "group": "Operations",
+        "label": "Used as shuttle bus",
+        "minutes": 113137
+      },
+      {
+        "delays": 4636,
+        "group": "Operations",
+        "label": "Other \u2013 switch violation",
+        "minutes": 97592
+      },
+      {
+        "delays": 4986,
+        "group": "People and safety",
+        "label": "TTC collision \u2013 property damage",
+        "minutes": 95084
+      },
+      {
+        "delays": 3491,
+        "group": "Equipment",
+        "label": "Doors",
+        "minutes": 64432
+      },
+      {
+        "delays": 2559,
+        "group": "Operations",
+        "label": "Unsatisfactory cleanliness",
+        "minutes": 51045
+      }
+    ],
+    "monthly": [
+      {
+        "delays": 2717,
+        "full": true,
+        "minutes": 70214,
+        "month": "2025-01"
+      },
+      {
+        "delays": 3707,
+        "full": true,
+        "minutes": 103737,
+        "month": "2025-02"
+      },
+      {
+        "delays": 3256,
+        "full": true,
+        "minutes": 89952,
+        "month": "2025-03"
+      },
+      {
+        "delays": 3154,
+        "full": true,
+        "minutes": 95357,
+        "month": "2025-04"
+      },
+      {
+        "delays": 3514,
+        "full": true,
+        "minutes": 100272,
+        "month": "2025-05"
+      },
+      {
+        "delays": 3962,
+        "full": true,
+        "minutes": 107592,
+        "month": "2025-06"
+      },
+      {
+        "delays": 3758,
+        "full": true,
+        "minutes": 104077,
+        "month": "2025-07"
+      },
+      {
+        "delays": 3884,
+        "full": true,
+        "minutes": 108245,
+        "month": "2025-08"
+      },
+      {
+        "delays": 3582,
+        "full": true,
+        "minutes": 97241,
+        "month": "2025-09"
+      },
+      {
+        "delays": 3578,
+        "full": true,
+        "minutes": 97790,
+        "month": "2025-10"
+      },
+      {
+        "delays": 3907,
+        "full": true,
+        "minutes": 102068,
+        "month": "2025-11"
+      },
+      {
+        "delays": 4134,
+        "full": true,
+        "minutes": 113604,
+        "month": "2025-12"
+      },
+      {
+        "delays": 4347,
+        "full": true,
+        "minutes": 129149,
+        "month": "2026-01"
+      },
+      {
+        "delays": 3462,
+        "full": true,
+        "minutes": 98683,
+        "month": "2026-02"
+      },
+      {
+        "delays": 3788,
+        "full": true,
+        "minutes": 94838,
+        "month": "2026-03"
+      },
+      {
+        "delays": 3501,
+        "full": true,
+        "minutes": 87900,
+        "month": "2026-04"
+      },
+      {
+        "delays": 3436,
+        "full": true,
+        "minutes": 97764,
+        "month": "2026-05"
+      },
+      {
+        "delays": 3236,
+        "full": true,
+        "minutes": 94352,
+        "month": "2026-06"
+      },
+      {
+        "delays": 3138,
+        "full": true,
+        "minutes": 97493,
+        "month": "2026-07"
+      },
+      {
+        "delays": 3146,
+        "full": true,
+        "minutes": 95925,
+        "month": "2026-08"
+      },
+      {
+        "delays": 3547,
+        "full": true,
+        "minutes": 123202,
+        "month": "2026-09"
+      },
+      {
+        "delays": 3722,
+        "full": true,
+        "minutes": 111213,
+        "month": "2026-10"
+      },
+      {
+        "delays": 3504,
+        "full": true,
+        "minutes": 106428,
+        "month": "2026-11"
+      }
+    ],
+    "ranking": [
+      {
+        "delays": 2328,
+        "id": "52",
+        "kind": "route",
+        "minutes": 55703,
+        "name": "52 Lawrence West"
+      },
+      {
+        "delays": 1002,
+        "id": "97",
+        "kind": "route",
+        "minutes": 48418,
+        "name": "97 Yonge"
+      },
+      {
+        "delays": 1047,
+        "id": "29",
+        "kind": "route",
+        "minutes": 47029,
+        "name": "29 Dufferin"
+      },
+      {
+        "delays": 1755,
+        "id": "102",
+        "kind": "route",
+        "minutes": 44855,
+        "name": "102 Markham Road"
+      },
+      {
+        "delays": 1107,
+        "id": "37",
+        "kind": "route",
+        "minutes": 39121,
+        "name": "37 Islington"
+      },
+      {
+        "delays": 1462,
+        "id": "54",
+        "kind": "route",
+        "minutes": 33412,
+        "name": "54 Lawrence East"
+      },
+      {
+        "delays": 1587,
+        "id": "939",
+        "kind": "route",
+        "minutes": 33208,
+        "name": "939 Finch Express"
+      },
+      {
+        "delays": 1411,
+        "id": "96",
+        "kind": "route",
+        "minutes": 32590,
+        "name": "96 Wilson"
+      },
+      {
+        "delays": 957,
+        "id": "63",
+        "kind": "route",
+        "minutes": 31133,
+        "name": "63 Ossington"
+      },
+      {
+        "delays": 1611,
+        "id": "32",
+        "kind": "route",
+        "minutes": 30478,
+        "name": "32 Eglinton West"
+      }
+    ]
+  },
+  "subway": {
+    "causes": [
+      {
+        "delays": 304,
+        "group": "People and safety",
+        "label": "Disorderly patron",
+        "minutes": 13440
+      },
+      {
+        "delays": 337,
+        "group": "People and safety",
+        "label": "Ill or injured customer on train \u2013 medical aid refused",
+        "minutes": 10016
+      },
+      {
+        "delays": 290,
+        "group": "People and safety",
+        "label": "Unauthorized person at track level",
+        "minutes": 7341
+      },
+      {
+        "delays": 240,
+        "group": "People and safety",
+        "label": "Security \u2013 other",
+        "minutes": 7124
+      },
+      {
+        "delays": 248,
+        "group": "People and safety",
+        "label": "Ill or injured customer on train \u2013 transported",
+        "minutes": 6510
+      },
+      {
+        "delays": 19,
+        "group": "Equipment",
+        "label": "Passenger assistance alarm \u2013 no trouble found",
+        "minutes": 6032
+      },
+      {
+        "delays": 69,
+        "group": "Equipment",
+        "label": "Train door monitoring (OPTO, communications)",
+        "minutes": 5987
+      },
+      {
+        "delays": 112,
+        "group": "Track and signals",
+        "label": "Work zone problem \u2013 track",
+        "minutes": 4260
+      }
+    ],
+    "monthly": [
+      {
+        "delays": 149,
+        "full": true,
+        "minutes": 6321,
+        "month": "2025-01"
+      },
+      {
+        "delays": 168,
+        "full": true,
+        "minutes": 7659,
+        "month": "2025-02"
+      },
+      {
+        "delays": 155,
+        "full": true,
+        "minutes": 6305,
+        "month": "2025-03"
+      },
+      {
+        "delays": 141,
+        "full": true,
+        "minutes": 6055,
+        "month": "2025-04"
+      },
+      {
+        "delays": 126,
+        "full": true,
+        "minutes": 5432,
+        "month": "2025-05"
+      },
+      {
+        "delays": 143,
+        "full": true,
+        "minutes": 5117,
+        "month": "2025-06"
+      },
+      {
+        "delays": 134,
+        "full": true,
+        "minutes": 5597,
+        "month": "2025-07"
+      },
+      {
+        "delays": 112,
+        "full": true,
+        "minutes": 5127,
+        "month": "2025-08"
+      },
+      {
+        "delays": 91,
+        "full": true,
+        "minutes": 4193,
+        "month": "2025-09"
+      },
+      {
+        "delays": 142,
+        "full": true,
+        "minutes": 5150,
+        "month": "2025-10"
+      },
+      {
+        "delays": 126,
+        "full": true,
+        "minutes": 5999,
+        "month": "2025-11"
+      },
+      {
+        "delays": 164,
+        "full": true,
+        "minutes": 6453,
+        "month": "2025-12"
+      },
+      {
+        "delays": 187,
+        "full": true,
+        "minutes": 10023,
+        "month": "2026-01"
+      },
+      {
+        "delays": 145,
+        "full": true,
+        "minutes": 5816,
+        "month": "2026-02"
+      },
+      {
+        "delays": 132,
+        "full": true,
+        "minutes": 5789,
+        "month": "2026-03"
+      },
+      {
+        "delays": 131,
+        "full": true,
+        "minutes": 7015,
+        "month": "2026-04"
+      },
+      {
+        "delays": 115,
+        "full": true,
+        "minutes": 5617,
+        "month": "2026-05"
+      },
+      {
+        "delays": 115,
+        "full": true,
+        "minutes": 5571,
+        "month": "2026-06"
+      },
+      {
+        "delays": 87,
+        "full": true,
+        "minutes": 4782,
+        "month": "2026-07"
+      },
+      {
+        "delays": 90,
+        "full": true,
+        "minutes": 4147,
+        "month": "2026-08"
+      },
+      {
+        "delays": 93,
+        "full": true,
+        "minutes": 4607,
+        "month": "2026-09"
+      },
+      {
+        "delays": 105,
+        "full": true,
+        "minutes": 5164,
+        "month": "2026-10"
+      },
+      {
+        "delays": 113,
+        "full": true,
+        "minutes": 5029,
+        "month": "2026-11"
+      }
+    ],
+    "ranking": [
+      {
+        "delays": 94,
+        "id": "bloor-yonge",
+        "kind": "station",
+        "minutes": 6197,
+        "name": "Bloor-Yonge"
+      },
+      {
+        "delays": 64,
+        "id": "kipling",
+        "kind": "station",
+        "minutes": 4950,
+        "name": "Kipling"
+      },
+      {
+        "delays": 69,
+        "id": "kennedy",
+        "kind": "station",
+        "minutes": 4618,
+        "name": "Kennedy"
+      },
+      {
+        "delays": 98,
+        "id": "st-george",
+        "kind": "station",
+        "minutes": 4211,
+        "name": "St George"
+      },
+      {
+        "delays": 47,
+        "id": "finch",
+        "kind": "station",
+        "minutes": 3954,
+        "name": "Finch"
+      },
+      {
+        "delays": 90,
+        "id": "eglinton",
+        "kind": "station",
+        "minutes": 3885,
+        "name": "Eglinton"
+      },
+      {
+        "delays": 75,
+        "id": "sheppard-yonge",
+        "kind": "station",
+        "minutes": 3728,
+        "name": "Sheppard-Yonge"
+      },
+      {
+        "delays": 82,
+        "id": "wilson",
+        "kind": "station",
+        "minutes": 3477,
+        "name": "Wilson"
+      },
+      {
+        "delays": 65,
+        "id": "victoria-park",
+        "kind": "station",
+        "minutes": 2936,
+        "name": "Victoria Park"
+      },
+      {
+        "delays": 67,
+        "id": "sheppard-west",
+        "kind": "station",
+        "minutes": 2805,
+        "name": "Sheppard West"
+      }
+    ]
+  }
+}

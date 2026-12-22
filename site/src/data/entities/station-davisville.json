@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 323
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 232
+    },
+    {
+      "delays": 0,
+      "group": "Equipment",
+      "label": "Passenger assistance alarm \u2013 no trouble found",
+      "minutes": 183
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 147
+    },
+    {
+      "delays": 8,
+      "group": "Track and signals",
+      "label": "Rail problem",
+      "minutes": 109
+    },
+    {
+      "delays": 4,
+      "group": "Equipment",
+      "label": "Work vehicle",
+      "minutes": 108
+    },
+    {
+      "delays": 5,
+      "group": "People and safety",
+      "label": "Fire or smoke, Plan B \u2013 source inside TTC (track level)",
+      "minutes": 102
+    },
+    {
+      "delays": 3,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 transported",
+      "minutes": 101
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -72,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -16,
+      "percent": null
+    }
+  },
+  "delays": 65,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "id": "davisville",
+  "incidents": 742,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 2619,
+  "minutes_raw": 2619,
+  "monthly": [
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 84,
+      "month": "2025-01"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 150,
+      "month": "2025-02"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 180,
+      "month": "2025-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 93,
+      "month": "2025-04"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 116,
+      "month": "2025-05"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 226,
+      "month": "2025-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 89,
+      "month": "2025-07"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 92,
+      "month": "2025-08"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 157,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 188,
+      "month": "2025-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 135,
+      "month": "2025-11"
+    },
+    {
+      "delays": 6,
+      "full": true,
+      "minutes": 157,
+      "month": "2025-12"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 189,
+      "month": "2026-01"
+    },
+    {
+      "delays": 0,
+      "full": true,
+      "minutes": 73,
+      "month": "2026-02"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 59,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 70,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 56,
+      "month": "2026-05"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 110,
+      "month": "2026-06"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 127,
+      "month": "2026-07"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 50,
+      "month": "2026-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 76,
+      "month": "2026-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 79,
+      "month": "2026-10"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 63,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Davisville",
+  "worst_hour": 8
+}

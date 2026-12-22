@@ -1,0 +1,400 @@
+{
+  "causes": [
+    {
+      "delays": 9,
+      "group": "Track and signals",
+      "label": "Work zone problem \u2013 track",
+      "minutes": 303
+    },
+    {
+      "delays": 2,
+      "group": "Weather and outside events",
+      "label": "Weather related",
+      "minutes": 260
+    },
+    {
+      "delays": 8,
+      "group": "People and safety",
+      "label": "Disorderly patron",
+      "minutes": 227
+    },
+    {
+      "delays": 2,
+      "group": "Equipment",
+      "label": "Train door monitoring (OPTO, communications)",
+      "minutes": 169
+    },
+    {
+      "delays": 9,
+      "group": "Track and signals",
+      "label": "Rail problem",
+      "minutes": 168
+    },
+    {
+      "delays": 7,
+      "group": "People and safety",
+      "label": "Ill or injured customer on train \u2013 medical aid refused",
+      "minutes": 150
+    },
+    {
+      "delays": 4,
+      "group": "Track and signals",
+      "label": "Signals axle counter block failure",
+      "minutes": 141
+    },
+    {
+      "delays": 2,
+      "group": "Track and signals",
+      "label": "Track switch failure \u2013 S/E/C related",
+      "minutes": 141
+    }
+  ],
+  "change": {
+    "month": "2026-11",
+    "vs_last_year": {
+      "minutes": -72,
+      "percent": null
+    },
+    "vs_previous": {
+      "minutes": -44,
+      "percent": null
+    }
+  },
+  "delays": 82,
+  "enough_data": true,
+  "former_name": null,
+  "heatmap": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      4,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "id": "wilson",
+  "incidents": 1026,
+  "kind": "station",
+  "lines": [
+    "1"
+  ],
+  "minutes": 3477,
+  "minutes_raw": 3477,
+  "monthly": [
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 135,
+      "month": "2025-01"
+    },
+    {
+      "delays": 10,
+      "full": true,
+      "minutes": 526,
+      "month": "2025-02"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 115,
+      "month": "2025-03"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 194,
+      "month": "2025-04"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 127,
+      "month": "2025-05"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 119,
+      "month": "2025-06"
+    },
+    {
+      "delays": 8,
+      "full": true,
+      "minutes": 218,
+      "month": "2025-07"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 99,
+      "month": "2025-08"
+    },
+    {
+      "delays": 3,
+      "full": true,
+      "minutes": 145,
+      "month": "2025-09"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 118,
+      "month": "2025-10"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 162,
+      "month": "2025-11"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 232,
+      "month": "2025-12"
+    },
+    {
+      "delays": 7,
+      "full": true,
+      "minutes": 294,
+      "month": "2026-01"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 135,
+      "month": "2026-02"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 126,
+      "month": "2026-03"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 81,
+      "month": "2026-04"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 107,
+      "month": "2026-05"
+    },
+    {
+      "delays": 5,
+      "full": true,
+      "minutes": 106,
+      "month": "2026-06"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 76,
+      "month": "2026-07"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 83,
+      "month": "2026-08"
+    },
+    {
+      "delays": 1,
+      "full": true,
+      "minutes": 55,
+      "month": "2026-09"
+    },
+    {
+      "delays": 4,
+      "full": true,
+      "minutes": 134,
+      "month": "2026-10"
+    },
+    {
+      "delays": 2,
+      "full": true,
+      "minutes": 90,
+      "month": "2026-11"
+    }
+  ],
+  "name": "Wilson",
+  "worst_hour": 6
+}
