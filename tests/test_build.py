@@ -197,8 +197,26 @@ def test_build_writes_meta_index_city_and_entities(tmp_path):
     assert station["lines"] == ["1", "2"]
     assert station["minutes"] == 300
     assert station["minutes_raw"] == 900
+    assert "odds" not in station
     line = read_json(out / "entities" / "line-1.json")
     assert line["name"] == "Line 1 Yonge-University"
+    assert set(line["odds"]) == {"overall", "by_weekday_hour"}
+    assert 0 <= line["odds"]["overall"] <= 1
+    assert line["odds"]["by_weekday_hour"] is None
+    assert route["odds"]["by_weekday_hour"] is None
+
+    model = read_json(out / "model.json")
+    assert set(model) == {"subway", "bus"}
+    for mode in ("subway", "bus"):
+        assert set(model[mode]) == {
+            "winner",
+            "brier",
+            "calibration",
+            "train_months",
+            "test_months",
+        }
+        assert model[mode]["winner"] in {"overall", "average", "logistic"}
+        assert set(model[mode]["brier"]) == {"overall", "average", "logistic"}
 
 
 def test_pages_are_three_lines_seventy_stations_and_qualifying_routes(tmp_path):
@@ -230,7 +248,7 @@ def test_build_twice_is_byte_identical(tmp_path):
     first = snapshot(out_a)
     second = snapshot(out_b)
     assert first == second
-    assert len(first) == 77
+    assert len(first) == 78
 
     build(raw, out_a)
     assert snapshot(out_a) == first

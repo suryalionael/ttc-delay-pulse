@@ -4,12 +4,13 @@ import json
 import shutil
 import sys
 import tempfile
+from dataclasses import asdict
 from datetime import date
 from pathlib import Path
 
 import duckdb
 
-from pipeline import checks, clean, config, summarise
+from pipeline import checks, clean, config, predict, summarise
 from pipeline.checks import DataCheckError
 
 LINES = ("1", "2", "4")
@@ -136,6 +137,13 @@ def build(raw_dir: Path, out_dir: Path, *, today: date | None = None) -> dict:
             "SELECT min(date), max(date) FROM incidents"
         ).fetchone()
         full = summarise.full_months(con)
+        models = {
+            mode: predict.evaluate(con, mode) for mode in ("subway", "bus")
+        }
+        odds = {
+            mode: predict.publish(con, mode, models[mode].winner)
+            for mode in ("subway", "bus")
+        }
         sources = _read_sources(raw_dir)
         last_refreshed = sources.get("last_refreshed") or {}
 
@@ -163,6 +171,11 @@ def build(raw_dir: Path, out_dir: Path, *, today: date | None = None) -> dict:
         entities: list[dict] = []
         for kind, entity_id in pages:
             entity = summarise.entity(con, kind, entity_id)
+            if kind in ("line", "route"):
+                mode = "subway" if kind == "line" else "bus"
+                entity["odds"] = odds[mode].get(
+                    entity_id, {"overall": 0.0, "by_weekday_hour": None}
+                )
             entities.append(entity)
 
         index = sorted(
@@ -179,6 +192,10 @@ def build(raw_dir: Path, out_dir: Path, *, today: date | None = None) -> dict:
         _write_json(tmp_dir / "meta.json", meta)
         _write_json(tmp_dir / "index.json", index)
         _write_json(tmp_dir / "city.json", city)
+        _write_json(
+            tmp_dir / "model.json",
+            {mode: asdict(models[mode]) for mode in ("subway", "bus")},
+        )
         for entity in entities:
             _write_json(
                 tmp_dir / "entities" / f"{entity['kind']}-{entity['id']}.json", entity
