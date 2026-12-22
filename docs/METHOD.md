@@ -48,7 +48,62 @@ Patterns by hour, weekday and cause need at least 30 delays. Below that, the pag
 
 ## Results
 
-Not available yet. Added by plan task T04.
+Run on the real download (`2025-01-01` to `2026-11-30`, latest full month `2026-11`, 23 full months).
+
+- **Training months:** `2025-01` to `2026-05` (17 full months). Models learned only from these.
+- **Test months:** `2026-06` to `2026-11` (6 full months), never used for learning.
+- **Rows in the test grid:** 11,295 subway line-hours and 655,189 bus route-hours.
+- **Entities with 100+ delay hours in training:** lines 1 and 2 on subway (line 4 has fewer); 146 of 245 bus routes.
+
+### Brier scores (lower is better)
+
+| Mode | Overall rate | Historical average | Logistic regression | Winner |
+|---|---|---|---|---|
+| Subway | 0.0467 | 0.0470 | 0.0466 | Overall rate |
+| Bus | 0.0270 | 0.0270 | 0.0269 | Overall rate |
+
+The 1% rule was applied to unrounded scores; the table shows 4 decimals.
+
+- Subway: logistic regression improved on the overall rate by 0.14% and the historical average was 0.62% worse. Neither cleared the 1% bar.
+- Bus: logistic regression improved on the overall rate by 0.45% and the historical average by 0.04%. Neither cleared the 1% bar.
+
+The overall rate wins for both modes, so the published `odds` in every line and route file carry only `overall`; `by_weekday_hour` is `null` everywhere. Hours on Line 4 and quiet routes are covered by the same rule.
+
+### Calibration of the published (overall rate) chances
+
+Test hours sorted by predicted chance and split into 10 equal-sized groups.
+
+Subway:
+
+| Group | Hours | Predicted | Observed |
+|---|---|---|---|
+| 1 | 1,129 | 0.0064 | 0.0053 |
+| 2 | 1,130 | 0.0064 | 0.0053 |
+| 3 | 1,129 | 0.0064 | 0.0071 |
+| 4 | 1,130 | 0.0591 | 0.0593 |
+| 5 | 1,129 | 0.0855 | 0.0593 |
+| 6 | 1,130 | 0.0855 | 0.0628 |
+| 7 | 1,129 | 0.0927 | 0.0877 |
+| 8 | 1,130 | 0.1071 | 0.0655 |
+| 9 | 1,129 | 0.1071 | 0.0682 |
+| 10 | 1,130 | 0.1071 | 0.0752 |
+
+Bus:
+
+| Group | Hours | Predicted | Observed |
+|---|---|---|---|
+| 1 | 65,518 | 0.0046 | 0.0071 |
+| 2 | 65,519 | 0.0110 | 0.0105 |
+| 3 | 65,519 | 0.0154 | 0.0119 |
+| 4 | 65,519 | 0.0192 | 0.0178 |
+| 5 | 65,519 | 0.0231 | 0.0182 |
+| 6 | 65,519 | 0.0270 | 0.0264 |
+| 7 | 65,519 | 0.0331 | 0.0316 |
+| 8 | 65,519 | 0.0415 | 0.0353 |
+| 9 | 65,519 | 0.0559 | 0.0505 |
+| 10 | 65,519 | 0.0822 | 0.0724 |
+
+The overall rate is close to what happened over most of the range, slightly overstating the chance for the busiest subway hours and the busiest bus routes. The full numbers are in `site/src/data/model.json`.
 
 ## What this cannot tell you
 
