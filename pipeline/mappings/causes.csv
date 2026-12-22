@@ -1,0 +1,187 @@
+mode,code,label,group
+subway,EUAC,Air conditioning problem,Equipment
+subway,EUAL,Alternating current problem,Equipment
+subway,EUATC,Automatic train control equipment (RC&S),Equipment
+subway,EUBK,Brakes,Equipment
+subway,EUBO,Car body,Equipment
+subway,EUCA,Compressed air system,Equipment
+subway,EUCC,Cam control,Equipment
+subway,EUCD,Consequential delay from the same fault (RC&S),Equipment
+subway,EUCH,Chopper control,Equipment
+subway,EUCO,Couplers,Equipment
+subway,EUDO,Door problem – faulty equipment,Equipment
+subway,EUECD,ECD / line mechanic related,Equipment
+subway,EUHV,High voltage,Equipment
+subway,EULT,Lighting system,Equipment
+subway,EULV,Low voltage,Equipment
+subway,EUME,Maintenance error (RC&S) – no equipment fault,Equipment
+subway,EUNEA,No equipment available,Equipment
+subway,EUNT,Equipment problem – no fault found,Equipment
+subway,EUO,RC&S – other,Other
+subway,EUOE,Operator error (RC&S),Operations
+subway,EUOPO,"Door monitoring (OPTO, RC&S)",Equipment
+subway,EUPI,T-1 propulsion system,Equipment
+subway,EUSC,Speed control equipment,Equipment
+subway,EUTL,Trainline system,Equipment
+subway,EUTM,Traction motors,Equipment
+subway,EUTR,Trucks,Equipment
+subway,EUTRD,Toronto Rocket cab doors,Equipment
+subway,EUVA,Warning/alarm and passenger security system,Equipment
+subway,EUVE,Work vehicle,Equipment
+subway,EUYRD,Yard or carhouse problem,Equipment
+subway,MUATC,ATC project,Track and signals
+subway,MUCL,Divisional clerk related,Operations
+subway,MUCP,Planned closure,Operations
+subway,MUCSA,No collector available – ESA related,Operations
+subway,MUCU,Unplanned closure,Operations
+subway,MUD,Door problem – passenger related,Equipment
+subway,MUDD,Door problem – debris related,Equipment
+subway,MUEC,Engineering and construction related,Operations
+subway,MUESA,No operator or crew available – ESA related,Operations
+subway,MUFM,Force majeure – weather or major event (over 90 minutes),Weather and outside events
+subway,MUFS,"Fire or smoke, Plan B – source outside TTC",People and safety
+subway,MUGD,Other general subway line delay,Other
+subway,MUI,Ill or injured customer on train – transported,People and safety
+subway,MUIE,Injured employee,People and safety
+subway,MUIR,Ill or injured customer on train – medical aid refused,People and safety
+subway,MUIRS,Ill or injured customer in station – medical aid refused,People and safety
+subway,MUIS,Ill or injured customer in station – transported,People and safety
+subway,MULD,Labour dispute,Operations
+subway,MUNCA,No collector available – not ESA related,Operations
+subway,MUNOA,No operator available – not ESA related,Operations
+subway,MUO,Other,Other
+subway,MUODC,Overhead door contacted,Equipment
+subway,MUPAA,Passenger assistance alarm – no trouble found,Equipment
+subway,MUPF,External power failure,Weather and outside events
+subway,MUPLA,"Fire or smoke, Plan A",People and safety
+subway,MUPLB,"Fire or smoke, Plan B – source inside TTC (track level)",People and safety
+subway,MUPLC,"Fire or smoke, Plan C",People and safety
+subway,MUPR1,Priority one – train in contact with a person,People and safety
+subway,MUSAN,Unsatisfactory vehicle cleanliness,Operations
+subway,MUSC,Speed control (SI),Equipment
+subway,MUTD,Training department related,Operations
+subway,MUTO,"Transportation – other (employee, non-chargeable)",Other
+subway,MUWEA,Weather related,Weather and outside events
+subway,MUWR,Work refusal,Operations
+subway,PUATC,Automatic train control signals – other,Track and signals
+subway,PUCBI,Central logic controller failure,Track and signals
+subway,PUCSC,Signal control,Track and signals
+subway,PUCSS,Central office signalling system (CSS),Track and signals
+subway,PUDCS,Data communications system failure,Track and signals
+subway,PUEME,Electrical – maintenance error,Equipment
+subway,PUEO,Electrical – other,Equipment
+subway,PUEWZ,Electrical – work zone problem,Equipment
+subway,PUMEL,Escalator or elevator incident – transported or medical aid declined,People and safety
+subway,PUMO,Plant maintenance – other,Equipment
+subway,PUMST,Stairway incident – transported or medical aid declined,People and safety
+subway,PUOPO,"Train door monitoring (OPTO, communications)",Equipment
+subway,PUSAC,Signals axle counter block failure,Track and signals
+subway,PUSBE,Beacon failure,Track and signals
+subway,PUSCA,SCADA related,Track and signals
+subway,PUSCR,Subway car radio fault,Track and signals
+subway,PUSEA,Emergency alarm station problem,Track and signals
+subway,PUSI,Signal or related component failure,Track and signals
+subway,PUSIO,Smart IO failure,Track and signals
+subway,PUSIS,Signals track weather-related issue,Weather and outside events
+subway,PUSLC,Signals line controller failure,Track and signals
+subway,PUSNT,Signal problem – no trouble found,Track and signals
+subway,PUSO,Signals – other,Track and signals
+subway,PUSRA,Subway radio system problem,Track and signals
+subway,PUSSW,Track switch failure – S/E/C related,Track and signals
+subway,PUSTC,Signals – track circuit problem,Track and signals
+subway,PUSTP,Traction power or related component failure,Track and signals
+subway,PUSTS,Signals – train stops,Track and signals
+subway,PUSWZ,Work zone problem – signals,Track and signals
+subway,PUSZC,Signals zone controller failure,Track and signals
+subway,PUT0,Track and structure – other,Track and signals
+subway,PUTCD,Track and structure – contractor problem,Track and signals
+subway,PUTD,Debris at track level – controllable,Track and signals
+subway,PUTDN,Debris at track level – not controllable,Track and signals
+subway,PUTIJ,Insulated joint problem,Track and signals
+subway,PUTIS,Ice or snow problem,Weather and outside events
+subway,PUTNT,Track and structure problem – no trouble found,Track and signals
+subway,PUTOE,"Track and structure – operator problem (violations, overshoots)",Operations
+subway,PUTR,Rail problem,Track and signals
+subway,PUTS,Structure problem,Track and signals
+subway,PUTSC,Signals/track control problem,Track and signals
+subway,PUTSM,Track switch failure – track and structure related,Track and signals
+subway,PUTTC,Track circuit problem – defective bolts or bonding,Track and signals
+subway,PUTTP,Traction power rail problem,Track and signals
+subway,PUTWZ,Work zone problem – track,Track and signals
+subway,SUAE,Assault – employee involved,People and safety
+subway,SUAP,Assault – patron involved,People and safety
+subway,SUBT,Bomb threat,People and safety
+subway,SUCOL,Collector booth hold-up alarm activated,People and safety
+subway,SUDP,Disorderly patron,People and safety
+subway,SUEAS,Emergency alarm system activated – no trouble found,People and safety
+subway,SUG,Graffiti or scratchiti,Other
+subway,SUO,Security – other,People and safety
+subway,SUPOL,Held by police – not TTC related,People and safety
+subway,SUROB,Robbery,People and safety
+subway,SUSA,Sexual assault,People and safety
+subway,SUSP,Suspicious package,People and safety
+subway,SUUT,Unauthorized person at track level,People and safety
+subway,TUATC,Automatic train control – operator related,Operations
+subway,TUCC,Transit control related – tower controller error,Operations
+subway,TUDOE,Doors opened in error,Operations
+subway,TUKEY,Two drum switch keys in train,Operations
+subway,TUML,Mainline storage,Operations
+subway,TUMVS,Operator violated signal,Operations
+subway,TUNCA,No collector available,Operations
+subway,TUNIP,Operator not in position,Operations
+subway,TUNOA,No operator available,Operations
+subway,TUO,Transportation – other,Other
+subway,TUOPO,OPTO operator related,Operations
+subway,TUOS,Operator overshot platform,Operations
+subway,TUS,Unable to maintain schedule,Operations
+subway,TUSC,Operator overspeed,Operations
+subway,TUSET,Controls improperly blown down,Operations
+subway,TUST,Storm trains,Weather and outside events
+subway,TUSUP,Supervisory error,Operations
+subway,TUUR,Unauthorized train reversal by operator,Operations
+bus,EFB,Car body,Equipment
+bus,EFCAN,Trip cancellation,Operations
+bus,EFD,Doors,Equipment
+bus,EFDB,Disc brakes,Equipment
+bus,EFHV,High voltage,Equipment
+bus,EFHVA,"Heating, ventilation and air conditioning",Equipment
+bus,EFLV,Low voltage,Equipment
+bus,EFO,Equipment – other,Equipment
+bus,EFP,Propulsion,Equipment
+bus,EFRA,Ramp problem,Equipment
+bus,EFT,Trucks,Equipment
+bus,EFTB,Track brakes,Equipment
+bus,MFCN,Cleaning,Operations
+bus,MFDV,On diversion,Operations
+bus,MFESA,No operator available – ESA related,Operations
+bus,MFFD,Fare dispute,Operations
+bus,MFLD,Labour dispute,Operations
+bus,MFO,Other,Other
+bus,MFPI,Collision or personal injury – TTC not involved,People and safety
+bus,MFPR,Held by parades or marches,Weather and outside events
+bus,MFS,Fire or smoke,People and safety
+bus,MFSAN,Unsatisfactory cleanliness,Operations
+bus,MFSH,Used as shuttle bus,Operations
+bus,MFTO,Ill operator or other non-chargeable operator issue,Operations
+bus,MFUI,Ill customer – transported,People and safety
+bus,MFUIR,Ill customer – transport declined,People and safety
+bus,MFUS,Unable to maintain schedule,Operations
+bus,MFVIS,Vision issues,Other
+bus,MFWEA,Weather related,Weather and outside events
+bus,PFO,Other,Other
+bus,PFPD,TTC collision – property damage,People and safety
+bus,SFAE,Assault – employee,People and safety
+bus,SFAP,Assault – patron,People and safety
+bus,SFBT,Bomb threat,People and safety
+bus,SFDP,Disorderly patron,People and safety
+bus,SFO,Security – other,People and safety
+bus,SFPOL,Held due to police investigation,People and safety
+bus,SFSA,Sexual assault,People and safety
+bus,SFSP,Suspicious package,People and safety
+bus,TFCNO,No operator available,Operations
+bus,TFLF,Late entering service – first vehicle,Operations
+bus,TFLL,Late vehicle – route,Operations
+bus,TFO,Other – switch violation,Operations
+bus,TFOI,On-board injury,People and safety
+bus,TFPD,TTC collision – property damage,People and safety
+bus,TFPI,TTC collision – personal injury,People and safety
