@@ -113,6 +113,8 @@ def _download_file(client: httpx.Client, resource_id: str, destination: Path) ->
 
 
 def download_all(out: Path, client: httpx.Client) -> None:
+    # Read dates first: if the City updates mid-download, the next run will download again.
+    refreshed = last_refreshed(client)
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out, prefix=".fetch-") as tmp:
         tmp_dir = Path(tmp)
@@ -128,7 +130,6 @@ def download_all(out: Path, client: httpx.Client) -> None:
             entries[key] = {"resource_id": resource_id, "rows": rows, "sha256": sha256}
             staged.append((temp_file, out / f"{key}.csv"))
 
-        refreshed = last_refreshed(client)
         sources = {**entries, "last_refreshed": refreshed}
         sources_file = tmp_dir / "sources.json"
         sources_file.write_text(json.dumps(sources, indent=2, sort_keys=True) + "\n")
