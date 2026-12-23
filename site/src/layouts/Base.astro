@@ -34,7 +34,9 @@ const canonical = new URL(path, Astro.site).href;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={new URL("/og.jpg", Astro.site).href} />
+    <meta property="og:image:alt" content="TTC Delay Pulse: when does your commute run late?" />
+    <meta name="twitter:card" content="summary_large_image" />
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>

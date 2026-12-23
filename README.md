@@ -2,17 +2,22 @@
 
 **When does your TTC line, station or bus route run late, and why?**
 
-A free public site built on City of Toronto open data. Pick a subway line, subway station or bus route to see its worst hours, most common causes, monthly trend and delay odds. It is designed to update itself when the City publishes a new month.
+A free public site built on City of Toronto open data. Pick a subway line, subway station or bus route to see its worst hours, most common causes, monthly trend and chance of delay. It updates itself when the City publishes a new month.
 
-> **Status: in development.** The design and plan are finished. The pipeline and site are not built yet, so there is no live link.
+**[ttc-delay-pulse.vercel.app](https://ttc-delay-pulse.vercel.app)**
 
-## What it will show
+[![Test](https://github.com/suryalionael/ttc-delay-pulse/actions/workflows/test.yml/badge.svg)](https://github.com/suryalionael/ttc-delay-pulse/actions/workflows/test.yml)
+[![Refresh data](https://github.com/suryalionael/ttc-delay-pulse/actions/workflows/refresh.yml/badge.svg)](https://github.com/suryalionael/ttc-delay-pulse/actions/workflows/refresh.yml)
+
+![The Line 1 page, with delay counts by weekday and hour](docs/images/line-1.jpg)
+
+## What it shows
 
 - **Your commute first:** search for a line, station or route, each with its own shareable page
 - **When:** delays by hour and weekday
 - **Why:** the most common causes, in plain English
 - **Trend:** change from last month and from the same month last year
-- **Odds:** the chance of a reported 10+ minute delay in a given hour, tested on later months
+- **Odds:** the chance of a reported 10+ minute delay in a typical hour. Knowing the hour and weekday did not improve predictions on later months, so the site shows one figure per line or route
 - **City view:** the worst subway stations and bus routes, ranked separately
 
 ## How it works
@@ -41,14 +46,13 @@ The first version starts in January 2025. On December 22, 2026 that was 53,411 s
 
 More in [data notes](docs/DATA.md) and [method](docs/METHOD.md).
 
-## Progress
+## Run it
 
-- [ ] Download and clean the data
-- [ ] Summaries and rankings
-- [ ] Delay odds, tested on later months
-- [ ] Site
-- [ ] Automatic refresh
-- [ ] Findings
+```bash
+uv sync && uv run pytest
+uv run python -m pipeline.refresh --raw data/raw --data site/src/data
+cd site && npm ci && npm test && npm run dev
+```
 
 ## Documentation
 
@@ -60,12 +64,12 @@ More in [data notes](docs/DATA.md) and [method](docs/METHOD.md).
 | [Method](docs/METHOD.md) | How each number is calculated |
 | [Operations](docs/OPERATIONS.md) | How updates run and what to do when one fails |
 | [Decisions](docs/DECISIONS.md) | What was decided and why |
-| [Findings](docs/FINDINGS.md) | The main results, once available |
+| [Findings](docs/FINDINGS.md) | Three results, with what each does not prove |
 | [AGENTS](AGENTS.md), [CLAUDE](CLAUDE.md), [OPENCODE](OPENCODE.md) | Rules for the AI tools used to build this |
 
-## How it is being built
+## How it was built
 
-I set the scope and approve the results. Claude writes the plan and reviews the work, and OpenCode writes most of the code. Published numbers are checked against the raw data separately from the pipeline.
+I set the scope and approve the results. Claude wrote the plan and the site and reviewed the work. OpenCode wrote the data pipeline and the automatic refresh. Published numbers are checked against the raw data separately from the pipeline.
 
 ## Related work
 
