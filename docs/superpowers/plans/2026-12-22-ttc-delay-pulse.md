@@ -321,7 +321,7 @@ expect(summarySentence(quietRoute)).toBe("There are not enough reported delays o
 `line1` is a fixture with `worst_hour: 6`. `pages.test.ts` reads the built HTML and asserts: every item in `index.json` has a page; every page has one `h1`, a unique title and a description; every heatmap has a table equivalent; a page with too little data shows the message and no chart; station pages have no odds; no page contains "live", "real-time" or "your trip will be late".
 
 - [ ] **Step 2: Run the tests.** Expected: FAIL.
-- [ ] **Step 3: Implement.** Order on each page: sentence, heatmap, causes, trend, odds. Charts are HTML and inline SVG with no chart library. The odds picker has an hour and a weekday and starts on Monday at 8 a.m. Partial months are marked. The method page takes its numbers from `meta.json` and `model.json`.
+- [ ] **Step 3: Implement.** Order on each page: sentence, heatmap, causes, trend, odds. Charts are HTML and inline SVG with no chart library. Odds: T04 found that the overall rate wins, so `by_weekday_hour` is null everywhere. Show the overall chance and say that knowing the hour did not improve predictions on later months. If a future refresh publishes hourly odds, show the picker (hour and weekday, starting on Monday at 8 a.m.). Partial months are marked. The method page takes its numbers from `meta.json` and `model.json`.
 - [ ] **Step 4: Run tests, typecheck and build.** Expected: PASS. Commit.
 
 **Review gate:** Claude checks phone and desktop, light and dark, keyboard-only use, 200% zoom, and three pages' numbers against the raw CSV.

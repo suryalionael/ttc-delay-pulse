@@ -53,7 +53,7 @@
   - success (decrease / improvement): oklch(0.42 0.11 155) | #2f7d5b
   - warning: oklch(0.62 0.13 70) | #b07a2e
   - error: oklch(0.53 0.17 25) | #b53a28
-- Heatmap scale (5 steps, monochrome brick intensity): h1 oklch(0.955 0.014 80), h2 oklch(0.90 0.028 55), h3 oklch(0.84 0.055 40), h4 oklch(0.72 0.105 32) with accent-fg text, h5 oklch(0.57 0.155 28) with accent-fg text; zero cells use bg with muted text
+- Heatmap scale (5 steps, monochrome brick intensity): h1 oklch(0.955 0.014 80), h2 oklch(0.90 0.028 55), h3 oklch(0.84 0.055 40), h4 oklch(0.72 0.105 32), h5 oklch(0.57 0.155 28) with accent-fg text; steps 1-4 use fg text (4.5:1 or better), only step 5 uses accent-fg text; zero cells use bg with muted text
 
 ## Spacing, radius, shadow
 
@@ -98,7 +98,8 @@
 - Base bg: oklch(0.17 0.008 60) near-black | fg: oklch(0.95 0.006 85) off-white
 - Surface: oklch(0.24 0.010 60) | border: oklch(0.34 0.012 70) | muted: oklch(0.68 0.010 70)
 - Accent (dark): oklch(0.68 0.14 32) desaturated lighter brick | accent-fg: oklch(0.17 0.008 60)
-- Heatmap steps step down in lightness from the base, with dark text on the lightest and off-white text on the darkest; never a pure-black background or glowing shadows
+- Success (dark): oklch(0.72 0.12 155)
+- Heatmap (dark): --heat-1 to --heat-5 get lighter and more saturated as counts rise, all with fg (off-white) text at 4.5:1 or better; never a pure-black background or glowing shadows
 
 ## Accessibility
 
@@ -130,6 +131,7 @@
   --heat-3: oklch(0.84 0.055 40);
   --heat-4: oklch(0.72 0.105 32);
   --heat-5: oklch(0.57 0.155 28);
+  --heat-5-text: var(--accent-fg);
   --radius: 2px;
   --duration-instant: 100ms;
   --duration-fast: 150ms;
@@ -146,6 +148,14 @@
     --border: oklch(0.34 0.012 70);
     --accent: oklch(0.68 0.14 32);
     --accent-fg: oklch(0.17 0.008 60);
+    --success: oklch(0.72 0.12 155);
+    --error: oklch(0.70 0.15 25);
+    --heat-1: oklch(0.24 0.014 60);
+    --heat-2: oklch(0.30 0.04 45);
+    --heat-3: oklch(0.37 0.07 38);
+    --heat-4: oklch(0.45 0.10 32);
+    --heat-5: oklch(0.53 0.14 28);
+    --heat-5-text: var(--fg);
   }
 }
 ```
@@ -164,3 +174,4 @@
 ## Changelog
 
 - 2026-12-22: approved mockup of home and Line 1 on desktop and phone; tokens, heatmap scale and dark mode fixed here.
+- 2026-12-23: heatmap step 4 now uses dark text (light text was 2.5:1); dark-mode heatmap, success and error colours defined; all measured.

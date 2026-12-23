@@ -16,3 +16,5 @@ Newest last. Add a line whenever scope, a method or a limit changes.
 | 10 | 2026-12-22 | Astro and TypeScript for the site | Static, fast, already used in `student-cost-map-canada` |
 | 11 | 2026-12-22 | Show both "data updated" and "last checked", with one automatic commit a day | Visitors can see the site is still being maintained; it also stops GitHub pausing the schedule |
 | 12 | 2026-12-22 | Leave out streetcars and LRT for now | Separate files; keeps the first version focused |
+| 13 | 2026-12-23 | Show one overall chance per line or route, not hourly odds | Hourly methods did not beat the overall rate on later months |
+| 14 | 2026-12-23 | Owner asked for the build to run through to launch without stopping at the preview | The review checks still apply |
