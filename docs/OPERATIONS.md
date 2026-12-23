@@ -1,17 +1,17 @@
 # Operations
 
-How the site stays up to date. This becomes active after plan task T07.
+How the site stays up to date. The daily check runs from `.github/workflows/refresh.yml`.
 
 ## Normal month
 
 1. GitHub Actions checks the City's `last_refreshed` dates once a day.
-2. If nothing changed, it commits only today's check date to `site/src/data/status.json`, and the site shows it.
-3. If something changed, it downloads, cleans, checks, summarises and tests.
-4. If everything passes, it commits the new JSON to `main` and Vercel rebuilds the site.
+2. If the dates have not moved, it updates only today's check date in `site/src/data/status.json`, and the site shows it.
+3. If the dates moved, it downloads, rebuilds and runs the checks and tests. When the rebuilt content is the same, it updates only `meta.json`'s `last_refreshed` and `updated_on` fields and the check date. The commit reads `chore: checked YYYY-MM-DD`.
+4. When the content changed and everything passes, it commits the new JSON to `main` with `data: update to YYYY-MM`, and Vercel rebuilds the site.
 
 ## When a run fails
 
-The live site stays as it was, including its last check date, and a GitHub issue titled "Data refresh failed" opens with a link to the log.
+The live site stays as it was, including its last check date. A GitHub issue titled "Data refresh failed" opens with a link to the log, or the run adds a comment to the open one.
 
 | Message | Likely cause | What to do |
 |---|---|---|
@@ -25,9 +25,15 @@ Never publish by lowering a limit without recording why in `docs/DECISIONS.md`.
 
 ## Run it by hand
 
-On GitHub: Actions, then "Refresh data", then "Run workflow".
+On GitHub: Actions, then "Refresh data", then "Run workflow". Tick `force` to download and rebuild even if the City's dates have not changed.
 
 Locally:
+
+```bash
+uv run python -m pipeline.refresh --raw data/raw --data site/src/data
+```
+
+Add `--force` to download and rebuild even if the dates have not moved. To run only the download and build:
 
 ```bash
 uv run python -m pipeline.fetch --out data/raw
