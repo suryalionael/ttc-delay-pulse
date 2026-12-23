@@ -1,0 +1,86 @@
+---
+import "@fontsource-variable/fraunces/opsz.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/ibm-plex-sans/latin-600.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
+import "../styles/global.css";
+import { meta, status } from "../lib/data";
+import { formatDate, formatMonth } from "../lib/format";
+
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+
+const { title, description, noindex = false } = Astro.props;
+const path = Astro.url.pathname.replace(/\.html$/, "").replace(/^\/index$/, "/");
+const canonical = new URL(path, Astro.site).href;
+---
+
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TTC Delay Pulse" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    {noindex && <meta name="robots" content="noindex" />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap masthead">
+      <a class="brand" href="/">TTC Delay Pulse</a>
+      <p class="label">
+        <span>Data to {formatMonth(meta.latest_full_month)}</span>
+        <span>Updated monthly</span>
+      </p>
+    </header>
+    <main id="main" class="wrap" tabindex="-1"><slot /></main>
+    <footer class="wrap">
+      <dl>
+        <div><dt class="label">Data updated</dt><dd>{formatDate(meta.updated_on)}</dd></div>
+        <div><dt class="label">Last checked</dt><dd>{formatDate(status.last_checked)}</dd></div>
+      </dl>
+      <p>
+        <a href="/method">How the numbers are made</a>
+        <a href="https://github.com/suryalionael/ttc-delay-pulse">Code on GitHub</a>
+      </p>
+      <p class="note">
+        Contains information licensed under the
+        <a href="https://open.toronto.ca/open-data-licence/">Open Government Licence – Toronto</a>.
+        This project is independent and is not affiliated with the TTC or the City of Toronto.
+      </p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .masthead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1.5rem;
+    padding-block: 1rem 0.75rem;
+  }
+  .masthead::after { content: ""; flex-basis: 100%; border-bottom: 1px solid var(--fg); }
+  .brand { font: 600 1.375rem/1.2 var(--font-display); text-decoration: none; padding-block: 0.25rem; }
+  .masthead .label { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+  main { padding-block: 2rem 3rem; }
+  main:focus { outline: none; }
+  footer { display: grid; gap: 1rem; padding-block: 1.25rem 3rem; }
+  footer::before { content: ""; border-top: 1px solid var(--fg); }
+  footer dl, footer p:not(.note) { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+  footer p:not(.note) a { padding-block: 0.25rem; }
+</style>

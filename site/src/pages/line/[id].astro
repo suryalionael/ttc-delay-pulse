@@ -1,0 +1,13 @@
+---
+import type { Entity } from "../../lib/data";
+import { entityPaths } from "../../lib/data";
+import EntityPage from "../../components/EntityPage.astro";
+
+export const getStaticPaths = () => entityPaths("line");
+
+interface Props {
+  entity: Entity;
+}
+---
+
+<EntityPage entity={Astro.props.entity} />

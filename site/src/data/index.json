@@ -78,10 +78,10 @@
   },
   {
     "delays": 157,
-    "former_name": null,
+    "former_name": "York University Heights",
     "id": "107",
     "kind": "route",
-    "name": "107 York University He"
+    "name": "107 Alness-Chesswood"
   },
   {
     "delays": 559,
@@ -389,7 +389,7 @@
     "former_name": null,
     "id": "165",
     "kind": "route",
-    "name": "165 Weston Road North"
+    "name": "165 Weston Rd North"
   },
   {
     "delays": 62,
@@ -487,7 +487,7 @@
     "former_name": null,
     "id": "201",
     "kind": "route",
-    "name": "201 Bluffer'S Park"
+    "name": "201 Bluffer's Park"
   },
   {
     "delays": 117,
@@ -578,7 +578,7 @@
     "former_name": null,
     "id": "302",
     "kind": "route",
-    "name": "302 Kingston Road-Mcco"
+    "name": "302 Kingston Road-McCowan"
   },
   {
     "delays": 89,
@@ -802,7 +802,7 @@
     "former_name": null,
     "id": "40",
     "kind": "route",
-    "name": "40 Junction-Dundas Wes"
+    "name": "40 Junction-Dundas West"
   },
   {
     "delays": 1059,
@@ -1219,31 +1219,31 @@
   },
   {
     "delays": 502,
-    "former_name": null,
+    "former_name": "Kennedy-Scarborough",
     "id": "903",
     "kind": "route",
-    "name": "903 Kennedy Scarboroug"
+    "name": "903 Kennedy-Progress Express"
   },
   {
     "delays": 840,
-    "former_name": null,
+    "former_name": "Sheppard-Kennedy Express",
     "id": "904",
     "kind": "route",
-    "name": "904 Sheppard-Kennedy E"
+    "name": "904 Don Mills-Scarborough Express"
   },
   {
     "delays": 414,
     "former_name": null,
     "id": "905",
     "kind": "route",
-    "name": "905 Eglinton East Expr"
+    "name": "905 Eglinton East Express"
   },
   {
     "delays": 115,
     "former_name": null,
     "id": "906",
     "kind": "route",
-    "name": "906 Airport-Humber Col"
+    "name": "906 Airport-Humber College Express"
   },
   {
     "delays": 276,
@@ -1264,7 +1264,7 @@
     "former_name": null,
     "id": "924",
     "kind": "route",
-    "name": "924 Victoria Park Expr"
+    "name": "924 Victoria Park Express"
   },
   {
     "delays": 561,
@@ -1334,7 +1334,7 @@
     "former_name": null,
     "id": "944",
     "kind": "route",
-    "name": "944 Kipling South Expr"
+    "name": "944 Kipling South Express"
   },
   {
     "delays": 194,
@@ -1355,21 +1355,21 @@
     "former_name": null,
     "id": "952",
     "kind": "route",
-    "name": "952 Lawrence West Expr"
+    "name": "952 Lawrence West Express"
   },
   {
     "delays": 105,
     "former_name": null,
     "id": "953",
     "kind": "route",
-    "name": "953 Steeles East Expre"
+    "name": "953 Steeles East Express"
   },
   {
     "delays": 193,
     "former_name": null,
     "id": "954",
     "kind": "route",
-    "name": "954 Lawrence East Expr"
+    "name": "954 Lawrence East Express"
   },
   {
     "delays": 1411,
@@ -1383,7 +1383,7 @@
     "former_name": null,
     "id": "960",
     "kind": "route",
-    "name": "960 Steeles West Expre"
+    "name": "960 Steeles West Express"
   },
   {
     "delays": 125,
@@ -1411,21 +1411,21 @@
     "former_name": null,
     "id": "984",
     "kind": "route",
-    "name": "984 Sheppard West Expr"
+    "name": "984 Sheppard West Express"
   },
   {
     "delays": 271,
     "former_name": null,
     "id": "985",
     "kind": "route",
-    "name": "985 Sheppard East Expr"
+    "name": "985 Sheppard East Express"
   },
   {
     "delays": 147,
     "former_name": null,
     "id": "986",
     "kind": "route",
-    "name": "986 Scarborough Expres"
+    "name": "986 Scarborough Express"
   },
   {
     "delays": 343,

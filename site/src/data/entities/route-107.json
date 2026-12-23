@@ -62,7 +62,7 @@
   },
   "delays": 157,
   "enough_data": true,
-  "former_name": null,
+  "former_name": "York University Heights",
   "heatmap": [
     [
       0,
@@ -393,7 +393,7 @@
       "month": "2026-11"
     }
   ],
-  "name": "107 York University He",
+  "name": "107 Alness-Chesswood",
   "odds": {
     "by_weekday_hour": null,
     "overall": 0.0119

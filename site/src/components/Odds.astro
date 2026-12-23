@@ -1,0 +1,52 @@
+---
+import type { Kind, Odds } from "../lib/data";
+import { WEEKDAYS, formatHour, formatOdds, formatPercent } from "../lib/format";
+
+interface Props {
+  odds: Odds;
+  kind: Kind;
+}
+const { odds, kind } = Astro.props;
+const place = kind === "line" ? "this line" : "this route";
+const grid = odds.by_weekday_hour;
+const describe = (p: number | null | undefined) =>
+  p == null ? "Outside service hours" : `${formatOdds(p)} (${formatPercent(p)})`;
+const words = grid?.map((row) => row.map(describe));
+---
+
+<p>
+  In a typical service hour, the chance of at least one reported 10+ minute delay starting on {place} is
+  <strong>{formatOdds(odds.overall)}</strong> ({formatPercent(odds.overall)}).
+</p>
+{words ? (
+  <div class="picker" data-odds={JSON.stringify(words)}>
+    <label>Day <select name="day">{WEEKDAYS.map((day, i) => <option value={i} selected={i === 0}>{day}</option>)}</select></label>
+    <label>Hour <select name="hour">{Array.from({ length: 24 }, (_, h) => <option value={h} selected={h === 8}>{formatHour(h)}</option>)}</select></label>
+    <output>{words[0]?.[8]}</output>
+  </div>
+) : (
+  <p class="note">
+    We tested whether knowing the hour and weekday improves this. On later months it did not, so we show one figure.
+    <a href="/method#odds">See the test</a>.
+  </p>
+)}
+
+<script>
+  const picker = document.querySelector<HTMLElement>("[data-odds]");
+  if (picker) {
+    const words = JSON.parse(picker.dataset.odds ?? "[]") as string[][];
+    const [day, hour] = picker.querySelectorAll("select");
+    const output = picker.querySelector("output");
+    picker.addEventListener("change", () => {
+      if (day && hour && output) output.textContent = words[Number(day.value)]?.[Number(hour.value)] ?? "";
+    });
+  }
+</script>
+
+<style>
+  strong { color: var(--accent); }
+  p + p { margin-top: 0.5rem; }
+  .picker { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: 1rem; }
+  select { height: 2.75rem; padding-inline: 0.5rem; border: 1px solid var(--fg); border-radius: var(--radius); background: var(--bg); color: var(--fg); font: inherit; }
+  output { font-weight: 600; }
+</style>
