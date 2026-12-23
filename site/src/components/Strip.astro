@@ -1,0 +1,41 @@
+---
+import { index } from "../lib/data";
+import { fifths } from "../lib/heat";
+import { formatNumber } from "../lib/format";
+import { LINES, linesAt } from "../lib/lines";
+
+interface Props {
+  line: string;
+}
+const { line } = Astro.props;
+const stations = new Map(index.filter((i) => i.kind === "station").map((i) => [i.id, i]));
+const level = fifths([...stations.values()].map((s) => s.delays));
+const also = (id: string) => linesAt(id).filter((other) => other !== line).map((other) => `Line ${other}`).join(", ");
+const stops = (LINES[line] ?? []).flatMap((id) => stations.get(id) ?? []);
+---
+
+<div class="scroll" role="region" tabindex="0" aria-label={`Stations on Line ${line}, scrollable`}>
+  <ol style={`--n:${stops.length}`}>
+    {stops.map((s) => (
+      <li>
+        <a href={`/station/${s.id}`}>
+          <span class="name">{s.name}{also(s.id) && <b> + {also(s.id)}</b>}</span>
+          <span class={`cell l${level(s.delays)}${also(s.id) ? " change" : ""}`}><span class="sr-only">: </span>{formatNumber(s.delays)}<span class="sr-only"> delays</span></span>
+        </a>
+      </li>
+    ))}
+  </ol>
+</div>
+
+<style>
+  .scroll { overflow-x: auto; padding-bottom: 0.75rem; }
+  ol { --s: max(2.25rem, min(3rem, calc(var(--u) * 28 / var(--n)))); display: flex; width: max-content; margin-left: -3px; padding: 11rem 6rem 3px 3px; }
+  @container (min-width: 960px) { ol { --s: min(3rem, calc((var(--u) * 28 - 6.5rem) / var(--n))); } }
+  li { width: var(--s); }
+  a { position: relative; display: block; text-decoration: none; }
+  .cell { display: grid; place-items: center; height: 3rem; font-size: 0.8125rem; font-weight: 600; box-shadow: inset 0 0 0 1px var(--line); }
+  .name { position: absolute; bottom: 3.375rem; left: 50%; transform: rotate(-52deg); transform-origin: 0 100%; white-space: nowrap; font-size: 0.875rem; line-height: 1; font-weight: 500; }
+  .change { box-shadow: inset 0 0 0 3px var(--fg), inset 0 0 0 5px var(--bg); }
+  a:hover .name, a:focus-visible .name { font-weight: 800; }
+  a:hover .cell { outline: 3px solid var(--fg); position: relative; z-index: 1; }
+</style>

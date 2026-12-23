@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T20:11:30Z",
+  "title": "Design System: TTC Delay Pulse",
+  "extensions": {
+    "colorMeta": {
+      "field": {
+        "role": "primary",
+        "displayName": "Safety Orange",
+        "canonical": "#ff5a1f",
+        "tonalRamp": [
+          "oklch(15% 0.084 38)",
+          "oklch(26% 0.137 38)",
+          "oklch(38% 0.190 38)",
+          "oklch(49% 0.211 38)",
+          "oklch(61% 0.211 38)",
+          "oklch(72% 0.169 38)",
+          "oklch(84% 0.105 38)",
+          "oklch(95% 0.053 38)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Warm Grey",
+        "canonical": "#595552",
+        "tonalRamp": [
+          "oklch(15% 0.003 60)",
+          "oklch(26% 0.005 60)",
+          "oklch(38% 0.006 60)",
+          "oklch(49% 0.007 60)",
+          "oklch(61% 0.007 60)",
+          "oklch(72% 0.006 60)",
+          "oklch(84% 0.004 60)",
+          "oklch(95% 0.002 60)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d9d5d2",
+        "tonalRamp": [
+          "oklch(15% 0.002 60)",
+          "oklch(26% 0.004 60)",
+          "oklch(38% 0.005 60)",
+          "oklch(49% 0.006 60)",
+          "oklch(61% 0.006 60)",
+          "oklch(72% 0.005 60)",
+          "oklch(84% 0.003 60)",
+          "oklch(95% 0.002 60)"
+        ]
+      },
+      "link": {
+        "role": "link",
+        "displayName": "Burnt Orange",
+        "canonical": "#b83205",
+        "tonalRamp": [
+          "oklch(15% 0.071 36)",
+          "oklch(26% 0.115 36)",
+          "oklch(38% 0.159 36)",
+          "oklch(49% 0.177 36)",
+          "oklch(61% 0.177 36)",
+          "oklch(72% 0.141 36)",
+          "oklch(84% 0.088 36)",
+          "oklch(95% 0.044 36)"
+        ]
+      },
+      "heat-0": {
+        "role": "data",
+        "displayName": "Heat 0",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "heat-1": {
+        "role": "data",
+        "displayName": "Heat 1",
+        "canonical": "#ffeae2",
+        "tonalRamp": [
+          "oklch(15% 0.010 42)",
+          "oklch(26% 0.017 42)",
+          "oklch(38% 0.023 42)",
+          "oklch(49% 0.025 42)",
+          "oklch(61% 0.025 42)",
+          "oklch(72% 0.020 42)",
+          "oklch(84% 0.013 42)",
+          "oklch(95% 0.006 42)"
+        ]
+      },
+      "heat-2": {
+        "role": "data",
+        "displayName": "Heat 2",
+        "canonical": "#ffcab4",
+        "tonalRamp": [
+          "oklch(15% 0.027 44)",
+          "oklch(26% 0.044 44)",
+          "oklch(38% 0.061 44)",
+          "oklch(49% 0.068 44)",
+          "oklch(61% 0.068 44)",
+          "oklch(72% 0.054 44)",
+          "oklch(84% 0.034 44)",
+          "oklch(95% 0.017 44)"
+        ]
+      },
+      "heat-3": {
+        "role": "data",
+        "displayName": "Heat 3",
+        "canonical": "#ffa17c",
+        "tonalRamp": [
+          "oklch(15% 0.049 42)",
+          "oklch(26% 0.080 42)",
+          "oklch(38% 0.111 42)",
+          "oklch(49% 0.123 42)",
+          "oklch(61% 0.123 42)",
+          "oklch(72% 0.099 42)",
+          "oklch(84% 0.062 42)",
+          "oklch(95% 0.031 42)"
+        ]
+      },
+      "heat-4": {
+        "role": "data",
+        "displayName": "Heat 4",
+        "canonical": "#c23a08",
+        "tonalRamp": [
+          "oklch(15% 0.072 37)",
+          "oklch(26% 0.117 37)",
+          "oklch(38% 0.162 37)",
+          "oklch(49% 0.180 37)",
+          "oklch(61% 0.180 37)",
+          "oklch(72% 0.144 37)",
+          "oklch(84% 0.090 37)",
+          "oklch(95% 0.045 37)"
+        ]
+      },
+      "heat-5": {
+        "role": "data",
+        "displayName": "Heat 5",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "heat-0-text": {
+        "role": "data",
+        "displayName": "Heat 0 text",
+        "canonical": "#6b6663",
+        "tonalRamp": [
+          "oklch(15% 0.003 53)",
+          "oklch(26% 0.005 53)",
+          "oklch(38% 0.007 53)",
+          "oklch(49% 0.008 53)",
+          "oklch(61% 0.008 53)",
+          "oklch(72% 0.006 53)",
+          "oklch(84% 0.004 53)",
+          "oklch(95% 0.002 53)"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Paper (dark)",
+        "canonical": "#1c1b1a",
+        "tonalRamp": [
+          "oklch(15% 0.001 0)",
+          "oklch(26% 0.002 0)",
+          "oklch(38% 0.002 0)",
+          "oklch(49% 0.002 0)",
+          "oklch(61% 0.002 0)",
+          "oklch(72% 0.002 0)",
+          "oklch(84% 0.001 0)",
+          "oklch(95% 0.001 0)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#f5f2f0",
+        "tonalRamp": [
+          "oklch(15% 0.002 56)",
+          "oklch(26% 0.003 56)",
+          "oklch(38% 0.004 56)",
+          "oklch(49% 0.004 56)",
+          "oklch(61% 0.004 56)",
+          "oklch(72% 0.003 56)",
+          "oklch(84% 0.002 56)",
+          "oklch(95% 0.001 56)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Warm Grey (dark)",
+        "canonical": "#b0aaa6",
+        "tonalRamp": [
+          "oklch(15% 0.004 56)",
+          "oklch(26% 0.006 56)",
+          "oklch(38% 0.008 56)",
+          "oklch(49% 0.009 56)",
+          "oklch(61% 0.009 56)",
+          "oklch(72% 0.007 56)",
+          "oklch(84% 0.004 56)",
+          "oklch(95% 0.002 56)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "#403c39",
+        "tonalRamp": [
+          "oklch(15% 0.003 59)",
+          "oklch(26% 0.005 59)",
+          "oklch(38% 0.007 59)",
+          "oklch(49% 0.008 59)",
+          "oklch(61% 0.008 59)",
+          "oklch(72% 0.006 59)",
+          "oklch(84% 0.004 59)",
+          "oklch(95% 0.002 59)"
+        ]
+      },
+      "dark-link": {
+        "role": "link",
+        "displayName": "Burnt Orange (dark)",
+        "canonical": "#ff8a5e",
+        "tonalRamp": [
+          "oklch(15% 0.062 41)",
+          "oklch(26% 0.100 41)",
+          "oklch(38% 0.138 41)",
+          "oklch(49% 0.154 41)",
+          "oklch(61% 0.154 41)",
+          "oklch(72% 0.123 41)",
+          "oklch(84% 0.077 41)",
+          "oklch(95% 0.038 41)"
+        ]
+      },
+      "dark-heat-0": {
+        "role": "data",
+        "displayName": "Heat 0 (dark)",
+        "canonical": "#1c1b1a",
+        "tonalRamp": [
+          "oklch(15% 0.001 0)",
+          "oklch(26% 0.002 0)",
+          "oklch(38% 0.002 0)",
+          "oklch(49% 0.002 0)",
+          "oklch(61% 0.002 0)",
+          "oklch(72% 0.002 0)",
+          "oklch(84% 0.001 0)",
+          "oklch(95% 0.001 0)"
+        ]
+      },
+      "dark-heat-1": {
+        "role": "data",
+        "displayName": "Heat 1 (dark)",
+        "canonical": "#33221b",
+        "tonalRamp": [
+          "oklch(15% 0.012 43)",
+          "oklch(26% 0.019 43)",
+          "oklch(38% 0.026 43)",
+          "oklch(49% 0.029 43)",
+          "oklch(61% 0.029 43)",
+          "oklch(72% 0.023 43)",
+          "oklch(84% 0.015 43)",
+          "oklch(95% 0.007 43)"
+        ]
+      },
+      "dark-heat-2": {
+        "role": "data",
+        "displayName": "Heat 2 (dark)",
+        "canonical": "#55291a",
+        "tonalRamp": [
+          "oklch(15% 0.028 39)",
+          "oklch(26% 0.045 39)",
+          "oklch(38% 0.063 39)",
+          "oklch(49% 0.070 39)",
+          "oklch(61% 0.070 39)",
+          "oklch(72% 0.056 39)",
+          "oklch(84% 0.035 39)",
+          "oklch(95% 0.017 39)"
+        ]
+      },
+      "dark-heat-3": {
+        "role": "data",
+        "displayName": "Heat 3 (dark)",
+        "canonical": "#863311",
+        "tonalRamp": [
+          "oklch(15% 0.049 40)",
+          "oklch(26% 0.080 40)",
+          "oklch(38% 0.110 40)",
+          "oklch(49% 0.122 40)",
+          "oklch(61% 0.122 40)",
+          "oklch(72% 0.098 40)",
+          "oklch(84% 0.061 40)",
+          "oklch(95% 0.031 40)"
+        ]
+      },
+      "dark-heat-4": {
+        "role": "data",
+        "displayName": "Heat 4 (dark)",
+        "canonical": "#ff5a1f",
+        "tonalRamp": [
+          "oklch(15% 0.084 38)",
+          "oklch(26% 0.137 38)",
+          "oklch(38% 0.190 38)",
+          "oklch(49% 0.211 38)",
+          "oklch(61% 0.211 38)",
+          "oklch(72% 0.169 38)",
+          "oklch(84% 0.105 38)",
+          "oklch(95% 0.053 38)"
+        ]
+      },
+      "dark-heat-5": {
+        "role": "data",
+        "displayName": "Heat 5 (dark)",
+        "canonical": "#ffe3d8",
+        "tonalRamp": [
+          "oklch(15% 0.014 43)",
+          "oklch(26% 0.022 43)",
+          "oklch(38% 0.031 43)",
+          "oklch(49% 0.034 43)",
+          "oklch(61% 0.034 43)",
+          "oklch(72% 0.027 43)",
+          "oklch(84% 0.017 43)",
+          "oklch(95% 0.009 43)"
+        ]
+      },
+      "dark-heat-0-text": {
+        "role": "data",
+        "displayName": "Heat 0 text (dark)",
+        "canonical": "#a39d99",
+        "tonalRamp": [
+          "oklch(15% 0.004 56)",
+          "oklch(26% 0.006 56)",
+          "oklch(38% 0.008 56)",
+          "oklch(49% 0.009 56)",
+          "oklch(61% 0.009 56)",
+          "oklch(72% 0.007 56)",
+          "oklch(84% 0.005 56)",
+          "oklch(95% 0.002 56)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home headline only."
+      },
+      "answer": {
+        "displayName": "Answer",
+        "purpose": "The one-sentence answer on each page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "page-name": {
+        "displayName": "Page name",
+        "purpose": "The h1 on line, station and route pages, the brand and the footer date."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subheadings, next links and chart shares."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 65ch at most."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Sources, limits and legends."
+      },
+      "cell": {
+        "displayName": "Cell",
+        "purpose": "Counts in the week chart."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cell-edge",
+        "value": "inset 0 0 0 1px var(--line)",
+        "purpose": "Hairline around a station square. A border, not depth."
+      },
+      {
+        "name": "interchange-map",
+        "value": "0 0 0 3px var(--fg), inset 0 0 0 2px var(--bg)",
+        "purpose": "Double outline for an interchange on the map."
+      },
+      {
+        "name": "interchange-strip",
+        "value": "inset 0 0 0 3px var(--fg), inset 0 0 0 5px var(--bg)",
+        "purpose": "The same double outline inside a strip cell."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for the giant letters."
+      },
+      {
+        "name": "cell-build",
+        "value": "260ms, delay 0 to 320ms by cell order",
+        "purpose": "Each letter cell scales up from 0 when the search changes. Off for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mid",
+        "value": "600px"
+      },
+      {
+        "name": "wide",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Giant Letters",
+      "kind": "custom",
+      "description": "The route number built from grid cells on the orange field. Hidden from screen readers; real text repeats it.",
+      "html": "<div class=\"ds-field\"><svg class=\"ds-giant\" viewBox=\"0 0 11 7\" aria-hidden=\"true\"><path d=\"M0 0H5V1H1V3H4L5 4V6L4 7H1L0 6V5H1V6H4V4H0ZM7 0H10L11 1V3L10 4H7V6H11V7H6V4L7 3H10V1H7V2H6V1Z\"/></svg><p class=\"ds-name\">Route 52</p></div>",
+      "css": ".ds-field { padding: 24px; background-color: #ff5a1f; color: #141414; background-image: linear-gradient(rgb(20 20 20 / 0.16) 1px, transparent 1px), linear-gradient(90deg, rgb(20 20 20 / 0.16) 1px, transparent 1px); background-size: 24px 24px; font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; } .ds-giant { display: block; width: 264px; max-width: 100%; fill: currentColor; } .ds-name { margin: 24px 0 0; font-weight: 800; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.01em; }"
+    },
+    {
+      "name": "Search Box",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Main search on home. The header version is 2.75rem tall with a 2px border.",
+      "html": "<label class=\"ds-search\">Find your line, station or bus route<input type=\"text\" placeholder=\"Try Finch, Line 1 or 52\"></label>",
+      "css": ".ds-search { display: block; max-width: 36rem; padding: 16px; background: #ff5a1f; color: #141414; font-weight: 700; font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; } .ds-search input { display: block; box-sizing: border-box; width: 100%; height: 3.5rem; margin-top: 0.5rem; padding: 0 1rem; border: 3px solid #141414; border-radius: 0; background: #fff; color: #141414; font: 500 1.25rem/1 \"Schibsted Grotesk Variable\", sans-serif; caret-color: #ff5a1f; } .ds-search input::placeholder { color: #595552; opacity: 1; } .ds-search input:focus-visible { outline: 3px solid #141414; outline-offset: 2px; }"
+    },
+    {
+      "name": "Sort Buttons",
+      "kind": "button",
+      "refersTo": "sort-button",
+      "description": "Two joined buttons that reorder the bus tiles.",
+      "html": "<div class=\"ds-sort\"><button type=\"button\" aria-pressed=\"true\">By number</button><button type=\"button\" aria-pressed=\"false\">Most delays first</button></div>",
+      "css": ".ds-sort { display: flex; } .ds-sort button { min-height: 2.75rem; padding: 0 1rem; border: 2px solid var(--fg); border-radius: 0; background: var(--bg); color: var(--fg); font: 700 1rem/1 \"Schibsted Grotesk Variable\", sans-serif; cursor: pointer; } .ds-sort button + button { border-left: 0; } .ds-sort button:hover { background: var(--h1); } .ds-sort button[aria-pressed=\"true\"], .ds-sort button:active { background: var(--fg); color: var(--bg); } .ds-sort button:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }"
+    },
+    {
+      "name": "Heat Cells",
+      "kind": "custom",
+      "refersTo": "heat-cell",
+      "description": "Counts printed on the heat scale. The scale reverses in the dark body.",
+      "html": "<div class=\"ds-cells\"><span class=\"ds-l0\">0</span><span class=\"ds-l1\">4</span><span class=\"ds-l2\">11</span><span class=\"ds-l3\">17</span><span class=\"ds-l4\">25</span><span class=\"ds-l5\">34</span></div>",
+      "css": ".ds-cells { display: flex; color: var(--fg); font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; font-size: 1rem; font-weight: 500; line-height: 1; } .ds-cells span { display: grid; place-items: center; width: 48px; height: 48px; } .ds-l0 { background: var(--h0); color: var(--h0-text); } .ds-l1 { background: var(--h1); } .ds-l2 { background: var(--h2); } .ds-l3 { background: var(--h3); } .ds-l4 { background: var(--h4); color: var(--h4-text); } .ds-l5 { background: var(--h5); color: var(--h5-text); }"
+    },
+    {
+      "name": "Legend",
+      "kind": "custom",
+      "description": "Sits beside every heat scale.",
+      "html": "<p class=\"ds-legend\"><span>Fewest</span><span class=\"ds-steps\" aria-hidden=\"true\"><i class=\"ds-l1\"></i><i class=\"ds-l2\"></i><i class=\"ds-l3\"></i><i class=\"ds-l4\"></i><i class=\"ds-l5\"></i></span><span>Most delays</span></p>",
+      "css": ".ds-legend { display: flex; align-items: center; gap: 0.625rem; margin: 0; color: var(--fg); font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; font-size: 0.875rem; } .ds-steps { display: flex; } .ds-steps i { width: 1.25rem; height: 1.25rem; } .ds-l0 { background: var(--h0); color: var(--h0-text); } .ds-l1 { background: var(--h1); } .ds-l2 { background: var(--h2); } .ds-l3 { background: var(--h3); } .ds-l4 { background: var(--h4); color: var(--h4-text); } .ds-l5 { background: var(--h5); color: var(--h5-text); }"
+    },
+    {
+      "name": "Route Tile",
+      "kind": "chip",
+      "refersTo": "route-tile",
+      "description": "One bus route. The label carries its name and count, because the tile prints only the number.",
+      "html": "<div class=\"ds-wall\"><a href=\"#\" class=\"ds-tile ds-l2\" aria-label=\"Example route, low count\">7</a><a href=\"#\" class=\"ds-tile ds-l4\" aria-label=\"Example route, high count\">52</a><a href=\"#\" class=\"ds-tile ds-l5\" aria-label=\"Example route, highest group\">102</a></div>",
+      "css": ".ds-wall { display: grid; grid-template-columns: repeat(3, 94px); gap: 2px; font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; } .ds-tile { display: grid; place-items: center; height: 48px; color: var(--fg); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; text-decoration: none; } .ds-l0 { background: var(--h0); color: var(--h0-text); } .ds-l1 { background: var(--h1); } .ds-l2 { background: var(--h2); } .ds-l3 { background: var(--h3); } .ds-l4 { background: var(--h4); color: var(--h4-text); } .ds-l5 { background: var(--h5); color: var(--h5-text); } .ds-tile:hover, .ds-tile:focus-visible { position: relative; z-index: 1; outline: 3px solid var(--fg); outline-offset: 2px; }"
+    },
+    {
+      "name": "Station Square",
+      "kind": "custom",
+      "refersTo": "heat-cell",
+      "description": "A stop on the map or a strip. An interchange has a double outline.",
+      "html": "<div class=\"ds-stops\"><a href=\"#\" class=\"ds-stop ds-l2\">41</a><a href=\"#\" class=\"ds-stop ds-change ds-l5\">97</a></div>",
+      "css": ".ds-stops { display: flex; gap: 12px; padding: 6px; font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; } .ds-stop { display: grid; place-items: center; width: 41px; height: 41px; color: var(--fg); font-size: 0.8125rem; font-weight: 700; text-decoration: none; box-shadow: inset 0 0 0 1px var(--line); } .ds-change { box-shadow: 0 0 0 3px var(--fg), inset 0 0 0 2px var(--bg); } .ds-l0 { background: var(--h0); color: var(--h0-text); } .ds-l1 { background: var(--h1); } .ds-l2 { background: var(--h2); } .ds-l3 { background: var(--h3); } .ds-l4 { background: var(--h4); color: var(--h4-text); } .ds-l5 { background: var(--h5); color: var(--h5-text); } .ds-stop:hover, .ds-stop:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }"
+    },
+    {
+      "name": "Cause Bar",
+      "kind": "custom",
+      "description": "A cause, its share and a bar scaled to the biggest cause.",
+      "html": "<div class=\"ds-cause\"><span>Example cause<i></i></span><b>24%</b></div>",
+      "css": ".ds-cause { display: grid; grid-template-columns: 1fr auto; gap: 0.875rem; max-width: 28rem; color: var(--fg); font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; font-size: 1rem; font-weight: 500; line-height: 1.35; } .ds-cause i { display: block; width: 80%; height: 0.875rem; margin-top: 0.375rem; background: var(--bar); } .ds-cause b { font-weight: 800; font-size: 1.125rem; }"
+    },
+    {
+      "name": "Next Link",
+      "kind": "nav",
+      "refersTo": "next-link",
+      "description": "Goes to the next stop or route number.",
+      "html": "<a href=\"#\" class=\"ds-next\">Next stop <svg class=\"ds-arrow\" viewBox=\"0 0 7 7\" aria-hidden=\"true\"><path d=\"M0 3h4.6L2.6 1 3.6 0 7 3.5 3.6 7l-1-1 2-2H0z\"/></svg></a>",
+      "css": ".ds-next { display: flex; align-items: center; justify-content: end; gap: 0.75rem; box-sizing: border-box; width: 18rem; min-height: 4.5rem; padding: 0.75rem 1rem; background: var(--h1); color: var(--fg); font-family: \"Schibsted Grotesk Variable\", \"Helvetica Neue\", Arial, sans-serif; font-weight: 800; font-size: 1.125rem; line-height: 1.2; text-decoration: none; } .ds-next:hover, .ds-next:active { background: var(--mark); color: var(--on-mark); } .ds-next:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; } .ds-arrow { width: 1.25rem; height: 1.25rem; flex: none; fill: currentColor; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "One Square",
+    "overview": "One square builds the site. The giant route number, the week chart and the lines on the orange field all use the same grid square. The subway map and the bus tiles repeat that square at their own sizes.\n\nEvery page opens on flat safety orange with a visible grid. The page name is drawn huge in black cells, next to one plain sentence that answers the question. Below the field the page turns plain: white, black text, orange data. There are no cards, icons or photos.\n\nThe look is bold but the job is practical. A rider should find their route in seconds and read a real number, not guess from a colour.",
+    "keyCharacteristics": [
+      "One square unit, `--u`, behind the letters, the week chart and the field grid.",
+      "Orange, black and white, plus tints of the orange for data.",
+      "One typeface, Schibsted Grotesk: 800 for headings, 700 for controls, 400 to 500 for reading.",
+      "Square corners. Flat surfaces.",
+      "One moving thing: the giant letters rebuild as you search."
+    ],
+    "rules": [
+      {
+        "name": "The Orange Stays Rule",
+        "body": "The field is the same orange with black ink in light and dark mode. `.field` resets the mark and heat colours for this reason.",
+        "section": "colors"
+      },
+      {
+        "name": "The Legend Rule",
+        "body": "The heat scale reverses in the dark body: the most delays become the palest cell. So every heat scale has a legend beside it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed Number Rule",
+        "body": "Numbers are always printed in count cells. Colour is never the only signal. Bus tiles print the route number, so their counts must stay in the label, the readout and the list by name.",
+        "section": "colors"
+      },
+      {
+        "name": "The Said Twice Rule",
+        "body": "Giant letters are `aria-hidden`, because the h1 repeats the name. On home, the preview link repeats it in text.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Unit Rule",
+        "body": "On the field, set widths in `--u` so edges meet the grid. The one exception is the phone week chart: its cells are 1.5 units wide and 30px tall, to keep the counts readable.",
+        "section": "layout"
+      },
+      {
+        "name": "The Not To Scale Rule",
+        "body": "The network map gives each station one square. It is not to scale and says so. Below 960px, one strip per line replaces it. Only the strips scroll sideways, inside their own box.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "**Do** size new things on the field in `--u`.",
+      "**Do** put a legend next to every heat scale, and test it in dark mode.",
+      "**Do** print the number, and give every chart a table or text version.",
+      "**Do** repeat the name in real text wherever giant letters appear.",
+      "**Do** keep text on cells at 4.5:1 or better, on hover too.",
+      "**Do** write \"reported delay\" and \"updated monthly\".",
+      "**Do** turn off all motion for people who ask for reduced motion."
+    ],
+    "donts": [
+      "**Don't** use the TTC logo, official line colours or anything that looks like an official TTC site.",
+      "**Don't** rank, average or compare subway and bus together. Show them side by side, each with its own scale.",
+      "**Don't** darken the orange field in dark mode.",
+      "**Don't** use Safety Orange for text on white. Use Burnt Orange (`--link`).",
+      "**Don't** add cards, rounded corners, drop shadows or a second typeface.",
+      "**Don't** animate the giant letters on page load.",
+      "**Don't** present the subway map as a true map.",
+      "**Don't** write \"live\" or \"real-time\"."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "20f491ada00b67ee8270c7aef248ac3314fac0de67e3d18fe0f4bfeb1898db7d"
+  }
+}

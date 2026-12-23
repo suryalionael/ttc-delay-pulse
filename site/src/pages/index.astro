@@ -1,42 +1,139 @@
 ---
 import Causes from "../components/Causes.astro";
+import Legend from "../components/Legend.astro";
+import Network from "../components/Network.astro";
 import Search from "../components/Search.astro";
+import Strip from "../components/Strip.astro";
 import Trend from "../components/Trend.astro";
 import Base from "../layouts/Base.astro";
-import type { Kind, Mode } from "../lib/data";
-import { city, index, itemsOf, meta } from "../lib/data";
+import type { Mode } from "../lib/data";
+import { allEntities, city, itemsOf, meta } from "../lib/data";
 import { formatMonth, formatNumber } from "../lib/format";
+import { svg } from "../lib/glyphs";
+import { fifths } from "../lib/heat";
+import { peakHours } from "../lib/peaks";
 import { entityUrl } from "../lib/search";
+import { summarySentence } from "../lib/sentence";
 
-const picks: [Kind, string][] = [
-  ["line", "1"], ["line", "2"], ["station", "bloor-yonge"],
-  ["station", "finch"], ["route", "52"], ["route", "102"],
-];
-const popular = picks.flatMap(([kind, id]) => index.find((i) => i.kind === kind && i.id === id) ?? []);
 const since = formatMonth(meta.data_from.slice(0, 7));
 const modes: { mode: Mode; title: string; unit: string; subject: string }[] = [
   { mode: "subway", title: "Subway", unit: "Station", subject: "on the subway" },
   { mode: "bus", title: "Bus", unit: "Route", subject: "on buses" },
 ];
 const total = (mode: Mode) => city[mode].monthly.reduce((sum, m) => sum + m.minutes, 0);
-const groups: [Kind, string][] = [["line", "Subway lines"], ["station", "Stations"], ["route", "Bus routes"]];
+const routes = itemsOf("route");
+const level = fifths(routes.map((r) => r.delays));
+const entities = allEntities();
+const example = entities.find((e) => e.kind === "route" && e.id === city.bus.ranking[0]?.id);
+// What the big preview needs to describe any page without a network call.
+const hours = Object.fromEntries(entities.map((e) => [`${e.kind}-${e.id}`, e.enough_data ? peakHours(e.heatmap) : []]));
 ---
 
 <Base
   title="TTC Delay Pulse: when does your commute run late?"
   description="Pick a TTC subway line, station or bus route to see when delays are reported, why, and whether it is getting better. Built from City of Toronto open data, updated monthly."
+  search={false}
 >
-  <h1>When does your commute run late?</h1>
-  <p class="intro">Pick a subway line, station or bus route to see when delays are reported, what causes them and whether things are getting better.</p>
-  <Search />
-  <ul class="picks" aria-label="Popular pages">
-    {popular.map((item) => <li><a href={entityUrl(item)}>{item.name}</a></li>)}
-  </ul>
+  <div class="front" slot="hero">
+    <div class="ask">
+      <h1>When does your commute run late?</h1>
+      <Search />
+      <p>Or browse <a href="#subway">every subway station</a> and <a href="#buses">all {routes.length} bus routes</a>.</p>
+    </div>
+    {example && (
+      <a class="preview" href={entityUrl(example)}>
+        <span class="art" set:html={svg(example.id, 14, 7, "giant wide") + svg(example.id, 11, 7, "giant mid") + svg(example.id, 12, 5, "giant narrow")} />
+        <strong>{example.name}</strong>
+        <span class="line">{summarySentence(example, peakHours(example.heatmap))}</span>
+      </a>
+    )}
+    <script type="application/json" id="hours" set:html={JSON.stringify(hours)} />
+  </div>
+
+  <section class="section first" id="subway">
+    <div class="top">
+      <h2>Find your station</h2>
+      <p class="note">Each square is a station. The number is how many delays of 10+ minutes were reported there since {since}. Interchanges, outlined twice, count both lines. Not to scale.</p>
+      <Legend low="Fewest" high="Most delays" />
+    </div>
+    <div class="map"><Network /></div>
+    <div class="strips">
+    {itemsOf("line").map((line) => (
+      <div class:list={["line-row", { long: line.id !== "2" }]}>
+        <h3><a href={entityUrl(line)}>{line.name}</a></h3>
+        <Strip line={line.id} />
+      </div>
+    ))}
+    </div>
+  </section>
+
+  <section class="section" id="buses">
+    <div class="top">
+      <h2>Find your bus</h2>
+      <p class="note">All {routes.length} routes with their own page. Colour splits them into five equal groups by reported delays. Routes with fewer than 30 reported incidents have no page.</p>
+      <div class="tools">
+        <Legend low="Fewest" high="Most delays" />
+        <div class="sort" role="group" aria-label="Order the bus routes" hidden>
+          <button type="button" aria-pressed="true" data-by="id">By number</button>
+          <button type="button" aria-pressed="false" data-by="delays">Most delays first</button>
+        </div>
+      </div>
+      <p class="touch"><a href="#by-name">See names and counts as a list</a></p>
+    </div>
+    <div class="point">
+    <p class="readout" aria-hidden="true"><b>Point at a route</b> to see its name and count.</p>
+    <ul class="wall">
+      {routes.map((r) => (
+        <li data-id={r.id} data-delays={r.delays}>
+          <a href={entityUrl(r)} class={`l${level(r.delays)}`} aria-label={`${r.name}, ${formatNumber(r.delays)} delays`} data-name={r.name} data-count={formatNumber(r.delays)}>{r.id}</a>
+        </li>
+      ))}
+    </ul>
+    </div>
+    <details id="by-name">
+      <summary>Bus routes by name, with counts</summary>
+      <ul class="names">{routes.map((r) => <li><a href={entityUrl(r)}>{r.name}</a><span>{formatNumber(r.delays)}</span></li>)}</ul>
+    </details>
+  </section>
 
   <section class="section">
-    <h2>Most delay minutes since {since}</h2>
-    <p class="note">Subway and bus are reported differently, so they are never compared. Busier places have more trains and buses to delay. Each incident counts for at most 300 minutes.</p>
+    <div class="top">
+      <h2>What causes the most delay</h2>
+      <p class="note">Subway and bus are reported differently, so they are never compared or combined. Share is the part of all delay minutes.</p>
+    </div>
     <div class="pair">
+      {modes.map(({ mode, title, subject }) => (
+        <div>
+          <h3>{title}</h3>
+          <Causes causes={city[mode].causes} total={total(mode)} caption={`Causes with the most delay minutes ${subject}`} brief />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="top">
+      <h2>Is it getting better?</h2>
+      <p class="note">Delay minutes each month. Each chart has its own scale.</p>
+    </div>
+    <div class="pair">
+      {modes.map(({ mode, title, subject }) => (
+        <div>
+          <h3>{title}</h3>
+          <Trend months={city[mode].monthly} subject={subject} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="top">
+      <h2>The ten with the most delay minutes</h2>
+      <p class="note">Since {since}. Busier places have more trains and buses to delay. Each incident counts for at most 300 minutes.</p>
+    </div>
+    <details>
+    <summary>Show both lists</summary>
+    <div class="pair lists">
       {modes.map(({ mode, title, unit }) => (
         <div>
           <h3>{title}</h3>
@@ -56,53 +153,111 @@ const groups: [Kind, string][] = [["line", "Subway lines"], ["station", "Station
         </div>
       ))}
     </div>
-  </section>
-
-  <section class="section">
-    <h2>What causes the most delay</h2>
-    <div class="pair">
-      {modes.map(({ mode, title, subject }) => (
-        <div>
-          <h3>{title}</h3>
-          <Causes causes={city[mode].causes} total={total(mode)} caption={`Causes with the most delay minutes ${subject}`} />
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>Delay minutes by month</h2>
-    <p class="note">Each chart has its own scale.</p>
-    <div class="pair">
-      {modes.map(({ mode, title, subject }) => (
-        <div>
-          <h3>{title}</h3>
-          <Trend months={city[mode].monthly} subject={subject} />
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <section class="section" id="all-pages">
-    <h2>Every line, station and route</h2>
-    {groups.map(([kind, title]) => (
-      <details open={kind === "line"}>
-        <summary>{title} ({itemsOf(kind).length})</summary>
-        <ul class="all">
-          {itemsOf(kind).map((item) => <li><a href={entityUrl(item)}>{item.name}</a></li>)}
-        </ul>
-      </details>
-    ))}
-    <p class="note">Bus routes with fewer than 30 reported incidents do not have a page.</p>
+    </details>
   </section>
 </Base>
 
+<script>
+  import type { IndexItem } from "../lib/data";
+  import { svg } from "../lib/glyphs";
+  import { entityUrl } from "../lib/search";
+  import { summarySentence } from "../lib/sentence";
+
+  // The giant letters rebuild to match whatever is typed in the search box.
+  const preview = document.querySelector<HTMLAnchorElement>(".preview");
+  const [art, name, line] = preview?.children ?? [];
+  const hours = JSON.parse(document.querySelector("#hours")?.textContent ?? "{}") as Record<string, number[]>;
+  let shown = "";
+  document.addEventListener("preview", (event) => {
+    const item = (event as CustomEvent<IndexItem>).detail;
+    const key = `${item.kind}-${item.id}`;
+    if (!preview || !art || !name || !line || key === shown) return;
+    shown = key;
+    const text = item.kind === "station" ? item.name : item.id;
+    art.innerHTML = svg(text, 14, 7, "giant wide", true) + svg(text, 11, 7, "giant mid", true) + svg(text, 12, 5, "giant narrow", true);
+    name.textContent = item.name;
+    line.textContent = summarySentence(item, hours[key] ?? []);
+    preview.href = entityUrl(item);
+  });
+
+  // Open the list when someone follows the link to it.
+  const list = document.querySelector<HTMLDetailsElement>("#by-name");
+  document.querySelector(".touch a")?.addEventListener("click", () => list?.setAttribute("open", ""));
+
+  const wall = document.querySelector<HTMLElement>(".wall");
+  const sort = document.querySelector<HTMLElement>(".sort");
+  const readout = document.querySelector<HTMLElement>(".readout");
+  if (wall && sort && readout) {
+    sort.hidden = false;
+    sort.addEventListener("click", (event) => {
+      const button = (event.target as HTMLElement).closest("button");
+      if (!button) return;
+      sort.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+      const value = (li: Element) => Number((li as HTMLElement).dataset[button.dataset.by ?? "id"]);
+      const way = button.dataset.by === "delays" ? -1 : 1;
+      wall.append(...[...wall.children].sort((a, b) => way * (value(a) - value(b))));
+    });
+    const tell = (event: Event) => {
+      const link = (event.target as HTMLElement).closest("a");
+      if (!link) return;
+      const bold = document.createElement("b");
+      bold.textContent = link.dataset.name ?? "";
+      readout.replaceChildren(bold, ` ${link.dataset.count} reported delays`);
+    };
+    wall.addEventListener("pointerover", tell);
+    wall.addEventListener("focusin", tell);
+  }
+</script>
+
 <style>
-  .intro { margin-block: 0.875rem 1.5rem; font-size: 1.125rem; }
-  .picks { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-  .picks a { display: flex; align-items: center; min-height: 2.75rem; padding-inline: 0.875rem; border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.9375rem; text-decoration: none; }
-  .picks a:hover { border-color: var(--accent); }
-  .pair > div { margin-top: 1rem; }
-  .all { columns: 15rem; column-gap: 2rem; }
-  .all a { display: block; padding-block: 0.375rem; }
+  .front { display: grid; gap: 2rem; }
+  .ask { display: grid; gap: 1.25rem; align-content: start; }
+  h1 { font-size: clamp(2.5rem, 5.4cqw, 4.5rem); line-height: 0.98; letter-spacing: -0.035em; }
+  .preview { display: grid; align-content: start; gap: 0.25rem; text-decoration: none; }
+  .art { display: block; margin-bottom: 1rem; }
+  .preview strong { font-weight: 800; font-size: 1.375rem; line-height: 1.2; }
+  .preview .line { font-size: 1.125rem; line-height: 1.35; max-width: 34ch; }
+  .preview:hover strong { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.2em; }
+  .art :global(path[style]) { transform-box: fill-box; transform-origin: center; animation: cell 260ms var(--ease-out) backwards; animation-delay: calc(var(--i) * 320ms); }
+  @keyframes cell { from { transform: scale(0); } }
+
+  .first { margin-top: 3.5rem; }
+  .line-row + .line-row { margin-top: 1.5rem; }
+  .line-row h3 { font-size: 1.375rem; margin-bottom: -2.5rem; position: relative; z-index: 1; width: fit-content; }
+  .long h3 { margin-bottom: 0; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 2rem; }
+  .sort { display: flex; }
+  .sort[hidden] { display: none; }
+  .sort button { min-height: 2.75rem; padding: 0 1rem; border: 2px solid var(--fg); border-radius: 0; background: var(--bg); color: var(--fg); font: 700 1rem/1 var(--font); cursor: pointer; }
+  .sort button + button { border-left: 0; }
+  .sort button:hover { background: var(--h1); }
+  .sort button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+  .map { display: none; }
+  .readout { display: none; position: sticky; top: 0; z-index: 2; padding-block: 0.625rem; background: var(--bg); font-size: 1.375rem; line-height: 1.3; }
+  @media (hover: hover) { .readout { display: block; } .touch { display: none; } }
+  .wall { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; }
+  .wall a { display: grid; place-items: center; height: 2.75rem; font-weight: 800; font-size: 1.125rem; letter-spacing: -0.02em; text-decoration: none; }
+  .wall a:hover, .wall a:focus-visible { position: relative; z-index: 1; outline: 3px solid var(--fg); outline-offset: 2px; }
+  .wall .l1:hover, .wall .l2:hover, .wall .l3:hover { color: inherit; }
+  .wall .l4:hover { color: var(--h4-text); }
+  .wall .l5:hover { color: var(--h5-text); }
+  #by-name { margin-top: 1rem; }
+  .lists { margin-top: 1rem; }
+  .names { columns: 15rem; column-gap: 2rem; }
+  .names li { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.375rem; break-inside: avoid; }
+  .names span { font-weight: 700; }
+  @container (min-width: 600px) {
+    .front { grid-template-columns: calc(var(--u) * 11) calc(var(--u) * 11); gap: var(--u); }
+    .wall { grid-template-columns: repeat(12, 1fr); }
+  }
+  @container (min-width: 960px) {
+    .front { grid-template-columns: calc(var(--u) * 13) calc(var(--u) * 14); min-height: calc(var(--u) * 10); }
+    .strips { display: none; }
+    .map { display: block; }
+    .first { position: relative; }
+    .first .top { position: absolute; z-index: 1; width: calc(var(--u) * 8); }
+    .ask { gap: 1.75rem; }
+    .wall { grid-template-columns: repeat(14, 1fr); }
+    .wall a { height: var(--u); font-size: 1.5rem; }
+  }
 </style>

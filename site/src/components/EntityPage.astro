@@ -1,13 +1,18 @@
 ---
 import type { Entity } from "../lib/data";
-import { meta } from "../lib/data";
+import { index, itemsOf, meta } from "../lib/data";
 import { formatChange, formatMonth, formatNumber, shiftMonth } from "../lib/format";
+import { LINES } from "../lib/lines";
+import { peakHours } from "../lib/peaks";
+import { entityUrl } from "../lib/search";
 import { placePhrase, summarySentence } from "../lib/sentence";
 import Base from "../layouts/Base.astro";
 import Causes from "./Causes.astro";
+import Giant from "./Giant.astro";
 import Heatmap from "./Heatmap.astro";
+import Legend from "./Legend.astro";
 import Odds from "./Odds.astro";
-import Search from "./Search.astro";
+import Strip from "./Strip.astro";
 import Trend from "./Trend.astro";
 
 interface Props {
@@ -15,27 +20,53 @@ interface Props {
 }
 const { entity: e } = Astro.props;
 const place = placePhrase(e);
+const peaks = e.enough_data ? peakHours(e.heatmap) : [];
+const summary = summarySentence(e, peaks);
 const since = formatMonth(meta.data_from.slice(0, 7));
 const heading = e.kind === "station" ? `${e.name} station` : /^\d+$/.test(e.name) ? `Route ${e.name}` : e.name;
 const month = e.change.month;
 const title = `${e.kind === "route" ? `Route ${e.name}` : heading} delays | TTC Delay Pulse`;
-const description = `${summarySentence(e)} ${formatNumber(e.delays)} reported delays of 10 minutes or more since ${since}.`;
+const description = `${summary}${summary.endsWith(".") ? "" : "."} ${formatNumber(e.delays)} reported delays of 10 minutes or more since ${since}.`;
+const ARROW = "M0 3h4.6L2.6 1 3.6 0 7 3.5 3.6 7l-1-1 2-2H0z";
+const giant = e.kind === "station" ? e.name : e.id;
+
+const around = (label: string, list: { id: string; name: string; kind: Entity["kind"] }[]) => {
+  const at = list.findIndex((item) => item.id === e.id);
+  return { label, before: list[at - 1], after: list[at + 1] };
+};
+const stations = new Map(index.filter((i) => i.kind === "station").map((i) => [i.id, i]));
+const neighbours =
+  e.kind === "station"
+    ? e.lines.map((line) => around(`On Line ${line}`, (LINES[line] ?? []).flatMap((id) => stations.get(id) ?? [])))
+    : e.kind === "route"
+      ? [around("Nearby route numbers", itemsOf("route"))]
+      : [];
 ---
 
 <Base title={title} description={description}>
-  <Search compact />
-  <div class="head">
-    <p class="label">
-      {e.kind === "line" && "Subway line"}
-      {e.kind === "route" && "Bus route"}
-      {e.kind === "station" && (
-        <>Subway station on {e.lines.map((line, i) => <>{i > 0 && " and "}<a href={`/line/${line}`}>Line {line}</a></>)}</>
-      )}
-    </p>
-    <h1>{heading}</h1>
-    {e.former_name && <p class="note">Formerly {e.former_name}</p>}
-    <p class="lede">{summarySentence(e)}</p>
-  </div>
+  <Fragment slot="hero">
+    <div class="head">
+      <Giant text={giant} wide={e.kind === "station" ? [14, 7] : [17, 7]} narrow={e.kind === "station" ? [12, 6] : [12, 5]} />
+      <div class="words">
+        <h1>{heading}</h1>
+        {e.kind === "station" && (
+          <p>On {e.lines.map((line, i) => <>{i > 0 && " and "}<a href={`/line/${line}`}>Line {line}</a></>)}{e.former_name && `. Formerly ${e.former_name}.`}</p>
+        )}
+        {e.kind !== "station" && e.former_name && <p>Formerly {e.former_name}</p>}
+        <p class="say">{summary}</p>
+      </div>
+    </div>
+    {e.enough_data && e.heatmap && (
+      <section class="week">
+        <h2 class="sr-only">When delays start</h2>
+        <Heatmap counts={e.heatmap} subject={place} peaks={peaks} />
+        <div class="key">
+          <Legend low="Fewer delays" high="More delays" />
+          <p>Each number counts reported delays of 10+ minutes starting in that hour since {since}. Hours after midnight belong to the day shown.</p>
+        </div>
+      </section>
+    )}
+  </Fragment>
 
   <dl class="totals">
     <div><dt>Delays of 10+ minutes</dt><dd>{formatNumber(e.delays)}</dd></div>
@@ -47,54 +78,90 @@ const description = `${summarySentence(e)} ${formatNumber(e.delays)} reported de
     {e.minutes_raw !== e.minutes && ` Without that limit the total is ${formatNumber(e.minutes_raw)}.`}
   </p>
 
-  {e.enough_data && e.heatmap && (
+  {e.kind === "line" && (
     <section class="section">
-      <h2>When delays start</h2>
-      <Heatmap counts={e.heatmap} subject={place} since={since} />
+      <div class="top"><h2>Stop by stop</h2><p class="note">Delays of 10+ minutes reported at each station. Pick one to open it. Interchanges, outlined twice, count both lines.</p><Legend low="Fewest" high="Most delays" /></div>
+      <Strip line={e.id} />
     </section>
   )}
 
   {e.enough_data && e.causes && (
-    <section class="section">
-      <h2>What causes them</h2>
-      <Causes causes={e.causes} total={e.minutes} caption={`Causes with the most delay minutes ${place}`} />
-      <p class="note">Ranked by delay minutes. “Delays” counts only those of 10+ minutes, so a cause with many short incidents can show few delays and still add up.</p>
+    <section class="section split">
+      <div class="top">
+        <h2>What causes them</h2>
+        <p class="note">Ranked by delay minutes. “Delays” counts only those of 10+ minutes, so a cause with many short incidents can show few.</p>
+      </div>
+      <div><Causes causes={e.causes} total={e.minutes} caption={`Causes with the most delay minutes ${place}`} /></div>
     </section>
   )}
 
-  <section class="section">
-    <h2>Month by month</h2>
-    {month && (
-      <dl class="changes">
-        <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -1))}</dt><dd>{formatChange(e.change.vs_previous)}</dd></div>
-        <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -12))}</dt><dd>{formatChange(e.change.vs_last_year)}</dd></div>
-      </dl>
-    )}
-    <Trend months={e.monthly} subject={place} />
+  <section class="section split">
+    <div class="top">
+      <h2>Is it getting better?</h2>
+      {month && (
+        <dl class="changes">
+          <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -1))}</dt><dd>{formatChange(e.change.vs_previous)}</dd></div>
+          <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -12))}</dt><dd>{formatChange(e.change.vs_last_year)}</dd></div>
+        </dl>
+      )}
+    </div>
+    <div><h3 class="chart">Delay minutes each month</h3><Trend months={e.monthly} subject={place} /></div>
   </section>
 
-  <section class="section">
-    <h2>Chance of a delay</h2>
-    {e.odds ? (
-      <Odds odds={e.odds} kind={e.kind} />
-    ) : (
-      <p>
-        We only calculate this for whole lines and routes. See
-        {e.lines.map((line, i) => <>{i > 0 && " or "}<a href={`/line/${line}`}>Line {line}</a></>)}.
-      </p>
-    )}
-  </section>
+  {e.odds && (
+    <section class="section split">
+      <div class="top"><h2>Chance of a delay</h2></div>
+      <div><Odds odds={e.odds} kind={e.kind} /></div>
+    </section>
+  )}
+
+  {neighbours.length > 0 && (
+    <nav class="section next" aria-label="Nearby pages">
+      {neighbours.map(({ label, before, after }) => (
+        <div>
+          <h2>{label}</h2>
+          <div class="ways">
+            {before ? <a href={entityUrl(before)}><svg class="arrow" viewBox="0 0 7 7" aria-hidden="true"><path d={ARROW} transform="matrix(-1 0 0 1 7 0)" /></svg> {before.name}</a> : <span></span>}
+            {after && <a class="after" href={entityUrl(after)}>{after.name} <svg class="arrow" viewBox="0 0 7 7" aria-hidden="true"><path d={ARROW} /></svg></a>}
+          </div>
+        </div>
+      ))}
+    </nav>
+  )}
 </Base>
 
 <style>
-  .head { margin-top: 2rem; }
-  .head h1 { margin-top: 0.25rem; }
-  .lede { margin-top: 0.875rem; font: 400 clamp(1.25rem, 2.6vw, 1.625rem)/1.3 var(--font-display); }
-  .totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.5rem; margin-block: 1.5rem 0.5rem; border-block: 1px solid var(--border); }
-  .totals div { display: flex; flex-direction: column; justify-content: space-between; padding-block: 0.75rem; }
-  .totals dt, .changes dt { color: var(--muted); font-size: 0.875rem; line-height: 1.35; }
-  .totals dd { font: 500 clamp(1.25rem, 4vw, 1.75rem)/1.2 var(--font-mono); font-variant-numeric: tabular-nums; }
-  .changes { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; }
-  .changes dd { font-weight: 600; }
-  .section .note { margin-top: 0.5rem; }
+  .head { display: grid; gap: 1.25rem; }
+  .words { display: grid; gap: 0.375rem; align-content: start; }
+  h1 { font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.01em; }
+  .words .say { margin-top: 0.375rem; }
+  .week { margin-top: 1.5rem; }
+  .key { display: grid; gap: 0.5rem; margin-top: 0.875rem; font-size: 0.875rem; }
+  .totals { display: grid; gap: 1rem; margin-top: 2.5rem; margin-bottom: 1rem; }
+  .totals div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 3px solid var(--fg); padding-bottom: 0.5rem; }
+  .totals dt { font-weight: 500; }
+  .totals dd { font-weight: 800; font-size: 1.75rem; line-height: 1; letter-spacing: -0.02em; }
+  .changes { display: grid; gap: 1rem; margin-top: 0.5rem; }
+  .changes dt { color: var(--muted); font-size: 0.875rem; }
+  .changes dd { font-weight: 800; font-size: 1.125rem; line-height: 1.3; }
+  .chart { margin-bottom: 0.75rem; }
+  .next { display: grid; gap: 2rem; }
+  .next h2 { font-size: 1.125rem; margin-bottom: 0.75rem; letter-spacing: 0; }
+  .ways { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+  .ways a { display: flex; align-items: center; gap: 0.75rem; min-height: 4.5rem; padding: 0.75rem 1rem; background: var(--h1); font-weight: 800; font-size: 1.125rem; line-height: 1.2; text-decoration: none; }
+  .ways a:hover { background: var(--mark); color: var(--on-mark); }
+  .arrow { width: 1.25rem; height: 1.25rem; flex: none; fill: currentColor; }
+  .after { justify-content: end; text-align: right; }
+  @container (min-width: 600px) {
+    .head { grid-template-columns: auto minmax(0, 1fr); gap: var(--u); }
+  }
+  @container (min-width: 960px) {
+    .head { min-height: calc(var(--u) * 7); }
+    .week { margin-top: 0; padding-top: 0; }
+    .key { grid-template-columns: auto 1fr; gap: 2rem; align-items: center; margin-left: calc(var(--u) * 4); }
+    .key p { max-width: none; }
+    .totals { grid-template-columns: repeat(3, 1fr); gap: calc(var(--u) * 1); margin-top: 3.5rem; }
+    .totals dd { font-size: 2.25rem; }
+    .next { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: var(--u); }
+  }
 </style>

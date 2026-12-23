@@ -1,0 +1,15 @@
+---
+interface Props {
+  low: string;
+  high: string;
+}
+const { low, high } = Astro.props;
+---
+
+<p class="legend"><span>{low}</span><span class="cells" aria-hidden="true">{[1, 2, 3, 4, 5].map((n) => <i class={`l${n}`} />)}</span><span>{high}</span></p>
+
+<style>
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.625rem; font-size: 0.875rem; }
+  .cells { display: flex; }
+  i { width: 1.25rem; height: 1.25rem; }
+</style>

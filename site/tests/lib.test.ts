@@ -3,6 +3,7 @@ import type { Entity } from "../src/lib/data";
 import { getEntity, index } from "../src/lib/data";
 import { formatChange, formatDate, formatHour, formatMonth, formatOdds, shiftMonth } from "../src/lib/format";
 import { entityUrl, search } from "../src/lib/search";
+import { peakHours } from "../src/lib/peaks";
 import { summarySentence } from "../src/lib/sentence";
 
 const ids = (query: string) => search(index, query).map((i) => i.id);
@@ -61,12 +62,22 @@ describe("summary sentence", () => {
   const line1: Entity = { ...getEntity("line", "1"), worst_hour: 6 };
 
   it("names the busiest hour", () => {
-    expect(summarySentence(line1)).toBe("Reported delays on Line 1 most often start between 6 a.m. and 7 a.m.");
-    expect(summarySentence({ ...line1, worst_hour: 23 })).toContain("between 11 p.m. and 12 a.m.");
+    expect(summarySentence(line1, peakHours(line1.heatmap))).toBe("Reported delays on Line 1 most often start between 6 a.m. and 7 a.m.");
+    expect(summarySentence(line1, [23])).toContain("between 11 p.m. and 12 a.m.");
+  });
+
+  it("names ties instead of picking the first hour", () => {
+    expect(peakHours([[0, 2, 1, 2]])).toEqual([1, 3]);
+    expect(summarySentence(line1, [2, 22])).toBe("Reported delays on Line 1 most often start in two hours that tie: 2 a.m. and 10 p.m.");
+    expect(summarySentence(line1, [2, 5, 22])).toBe("Reported delays on Line 1 have no single busiest hour: 3 hours tie");
+    for (const { kind, id } of index) {
+      const e = getEntity(kind, id);
+      if (e.enough_data) expect(peakHours(e.heatmap), e.name).toContain(e.worst_hour);
+    }
   });
 
   it("says when there is too little data", () => {
-    expect(summarySentence({ ...line1, kind: "route", enough_data: false, worst_hour: null })).toBe(
+    expect(summarySentence({ ...line1, kind: "route" }, [])).toBe(
       "There are not enough reported delays on this route to show a pattern.",
     );
   });

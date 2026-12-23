@@ -1,14 +1,16 @@
 ---
-import Search from "../components/Search.astro";
+import Giant from "../components/Giant.astro";
 import Base from "../layouts/Base.astro";
 ---
 
 <Base title="Page not found | TTC Delay Pulse" description="This page does not exist." noindex>
-  <h1>There is no page here</h1>
-  <p class="gap">The route may have too few reports to have its own page. Search for another, or <a href="/">go to the home page</a>.</p>
-  <Search />
+  <Fragment slot="hero">
+    <Giant text="404" wide={[28, 7]} narrow={[12, 7]} />
+    <h1 class="say gap">There is no page here</h1>
+    <p>The route may have too few reports to have its own page. Search for another above, or <a href="/">go to the home page</a>.</p>
+  </Fragment>
 </Base>
 
 <style>
-  .gap { margin-block: 0.75rem 1.5rem; }
+  .gap { margin-block: 1.5rem 0.75rem; }
 </style>

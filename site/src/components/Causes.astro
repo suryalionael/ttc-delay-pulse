@@ -6,31 +6,54 @@ interface Props {
   causes: Cause[];
   total: number;
   caption: string;
+  /** Show only shares, with the counts one click away. */
+  brief?: boolean;
 }
-const { causes, total, caption } = Astro.props;
+const { causes, total, caption, brief = false } = Astro.props;
+const share = (cause: Cause) => (total ? cause.minutes / total : 0);
+const top = Math.max(...causes.map(share), 0.001);
 ---
 
-<table class="figures">
+<table class="causes">
   <caption class="sr-only">{caption}</caption>
   <thead>
-    <tr>
-      <th scope="col">Cause</th>
-      <th scope="col">Delays</th>
-      <th scope="col">Minutes</th>
-      <th scope="col">Share</th>
-    </tr>
+    <tr><th scope="col">Cause</th><th scope="col">Share</th>{!brief && <><th scope="col">Minutes</th><th scope="col">Delays</th></>}</tr>
   </thead>
   <tbody>
     {causes.map((cause) => (
       <tr>
-        <th scope="row">{cause.label}</th>
-        <td>{formatNumber(cause.delays)}</td>
-        <td>{formatNumber(cause.minutes)}</td>
-        <td>{formatPercent(total ? cause.minutes / total : 0, 0)}</td>
+        <th scope="row">{cause.label}<span class="bar" style={`--share:${((share(cause) / top) * 100).toFixed(1)}%`}></span></th>
+        <td class="share">{formatPercent(share(cause), 0)}</td>
+        {!brief && <><td>{formatNumber(cause.minutes)}</td><td>{formatNumber(cause.delays)}</td></>}
       </tr>
     ))}
   </tbody>
 </table>
+{brief && (
+  <details>
+    <summary>Minutes and delays for each cause</summary>
+    <table class="figures">
+      <caption class="sr-only">{caption}, with counts</caption>
+      <thead><tr><th scope="col">Cause</th><th scope="col">Minutes</th><th scope="col">10+ min delays</th></tr></thead>
+      <tbody>{causes.map((cause) => <tr><th scope="row">{cause.label}</th><td>{formatNumber(cause.minutes)}</td><td>{formatNumber(cause.delays)}</td></tr>)}</tbody>
+    </table>
+  </details>
+)}
 {causes.some((cause) => cause.label.startsWith("Unlisted code")) && (
   <p class="note">“Unlisted code” means the City’s own code list does not explain it, so we do not guess.</p>
 )}
+
+<style>
+  .causes thead th { padding-bottom: 0.25rem; color: var(--muted); font-size: 0.875rem; line-height: 1.25; vertical-align: bottom; }
+  .causes thead th + th, .causes td { padding-left: 0.875rem; text-align: right; }
+  .causes tbody th, .causes td { padding-block: 0.5rem; vertical-align: top; line-height: 1.35; }
+  .causes tbody th { width: 100%; }
+  .bar { display: block; width: var(--share); min-width: 2px; height: 0.875rem; margin-top: 0.375rem; background: var(--bar); }
+  .causes .share { font-weight: 800; font-size: 1.125rem; line-height: 1.2; }
+  details { margin-top: 0.75rem; }
+  .note { margin-top: 0.75rem; }
+  @container (max-width: 380px) {
+    .causes thead th + th, .causes td { padding-left: 0.5rem; }
+    tbody th { overflow-wrap: anywhere; }
+  }
+</style>

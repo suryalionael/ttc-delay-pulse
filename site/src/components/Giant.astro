@@ -1,0 +1,13 @@
+---
+import { svg } from "../lib/glyphs";
+
+interface Props {
+  text: string;
+  /** Largest size on a wide screen, in grid squares. */
+  wide: [number, number];
+  narrow?: [number, number];
+}
+const { text, wide, narrow = [12, 7] } = Astro.props;
+---
+
+<Fragment set:html={svg(text, ...wide, "giant wide") + svg(text, 11, 7, "giant mid") + svg(text, ...narrow, "giant narrow")} />

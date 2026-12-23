@@ -1,57 +1,58 @@
 ---
 import { WEEKDAYS, formatHour } from "../lib/format";
+import { stepOfMax } from "../lib/heat";
 
 interface Props {
   counts: number[][];
   subject: string;
-  since: string;
+  /** Every hour that shares the most delays. */
+  peaks: number[];
 }
-const { counts, subject, since } = Astro.props;
-// Start at 5 a.m. so a service day reads left to right.
+const { counts, subject, peaks } = Astro.props;
+// Start at 5 a.m. so a service day reads in order.
 const hours = Array.from({ length: 24 }, (_, i) => (i + 5) % 24);
 const max = Math.max(...counts.flat(), 1);
-const level = (n: number) => (n === 0 ? 0 : Math.ceil((n / max) * 5));
 const short = (h: number) => `${h % 12 || 12}${h < 12 ? "a" : "p"}`;
 ---
 
-<div class="frame" tabindex="0" role="region" aria-label={`Delays by weekday and hour ${subject}, scrollable`}>
-  <table>
-    <caption class="sr-only">Number of reported delays that started in each hour, {subject}</caption>
-    <thead>
-      <tr>
-        <td></td>
-        {hours.map((h) => (
-          <th scope="col"><span aria-hidden="true">{short(h)}</span><span class="sr-only">{formatHour(h)}</span></th>
-        ))}
-      </tr>
-    </thead>
-    <tbody>
-      {counts.map((row, day) => (
-        <tr>
-          <th scope="row"><abbr title={WEEKDAYS[day]}>{WEEKDAYS[day]?.slice(0, 3)}</abbr></th>
-          {hours.map((h) => <td class={`l${level(row[h] ?? 0)}`}>{row[h] ?? 0}</td>)}
-        </tr>
+<!-- The explicit roles keep this a table for screen readers while CSS lays it out as a grid. -->
+<table role="table">
+  <caption class="sr-only">Number of reported delays that started in each hour, {subject}</caption>
+  <thead role="rowgroup">
+    <tr role="row">
+      <td role="cell"></td>
+      {hours.map((h) => (
+        <th role="columnheader" scope="col" class:list={{ worst: peaks.includes(h) }}><span aria-hidden="true">{short(h)}</span><span class="sr-only">{formatHour(h)}{peaks.includes(h) && (peaks.length > 1 ? ", tied for the most delays" : ", the most delays")}</span></th>
       ))}
-    </tbody>
-  </table>
-</div>
-<p class="note">
-  Each number is how many 10+ minute delays were reported starting in that hour since {since}.
-  Stronger red means more, compared with this page’s busiest hour. Hours after midnight belong to the calendar day shown.
-</p>
+    </tr>
+  </thead>
+  <tbody role="rowgroup">
+    {counts.map((row, day) => (
+      <tr role="row">
+        <th role="rowheader" scope="row"><span aria-hidden="true"><span class="abbr">{WEEKDAYS[day]?.slice(0, 3)}</span><span class="full">{WEEKDAYS[day]}</span></span><span class="sr-only">{WEEKDAYS[day]}</span></th>
+        {hours.map((h) => <td class={`l${stepOfMax(row[h] ?? 0, max)}`} role="cell">{row[h] ?? 0}</td>)}
+      </tr>
+    ))}
+  </tbody>
+</table>
 
 <style>
-  .frame { position: relative; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
-  table { min-width: 52rem; table-layout: fixed; font: 400 0.75rem/1 var(--font-mono); font-variant-numeric: tabular-nums; }
-  th, td { height: 2.125rem; padding: 0; border: 1px solid var(--bg); text-align: center; }
-  thead th, thead td { height: 1.75rem; color: var(--muted); font-weight: 400; }
-  tbody th, thead td { position: sticky; left: 0; z-index: 1; width: 3rem; background: var(--bg); border-right: 1px solid var(--border); }
-  abbr { text-decoration: none; }
-  .l0 { color: var(--muted); }
-  .l1 { background: var(--heat-1); }
-  .l2 { background: var(--heat-2); }
-  .l3 { background: var(--heat-3); }
-  .l4 { background: var(--heat-4); }
-  .l5 { background: var(--heat-5); color: var(--heat-5-text); font-weight: 500; }
-  .note { margin-top: 0.5rem; }
+  /* Phones: hours run down and days run across, so nothing scrolls sideways. */
+  table { display: grid; grid-auto-flow: column; grid-template-columns: calc(var(--u) * 1.5) repeat(7, calc(var(--u) * 1.5)); grid-template-rows: repeat(25, 1.875rem); font-size: 0.875rem; line-height: 1; }
+  caption { grid-row: 1; grid-column: 1; }
+  thead, tbody, tr { display: contents; }
+  th, td { display: grid; place-items: center; padding: 0; }
+  th { font-weight: 700; }
+  td { font-weight: 500; }
+  .worst { background: var(--mark); color: var(--on-mark); }
+  .full { display: none; }
+  @container (min-width: 600px) {
+    table { grid-template-columns: calc(var(--u) * 2) repeat(7, calc(var(--u) * 3)); grid-template-rows: repeat(25, var(--u)); font-size: 1rem; }
+  }
+  @container (min-width: 960px) {
+    table { grid-auto-flow: row; grid-template-columns: calc(var(--u) * 4) repeat(24, var(--u)); grid-template-rows: repeat(8, var(--u)); font-size: clamp(0.75rem, 1.15cqw, 1rem); }
+    tbody th { justify-content: start; }
+    .full { display: inline; }
+    .abbr { display: none; }
+  }
 </style>

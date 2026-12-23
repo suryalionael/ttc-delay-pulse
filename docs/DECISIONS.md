@@ -18,3 +18,6 @@ Newest last. Add a line whenever scope, a method or a limit changes.
 | 12 | 2026-12-22 | Leave out streetcars and LRT for now | Separate files; keeps the first version focused |
 | 13 | 2026-12-23 | Show one overall chance per line or route, not hourly odds | Hourly methods did not beat the overall rate on later months |
 | 14 | 2026-12-23 | Owner asked for the build to run through to launch without stopping at the preview | The review checks still apply |
+| 15 | 2026-12-23 | Rebuild the look on one square grid: bright orange, route numbers drawn from the same squares as the chart, and a connected subway map | The first version looked generic, had too much text and too many tables, and was hard to explore. Owner chose this direction from several sketches |
+| 16 | 2026-12-23 | Name every tied hour, or say there is no single busiest hour | 36 of 248 pages have a tie, and the site used to name only the first hour |
+| 17 | 2026-12-23 | One font, Schibsted Grotesk, in place of three | Fewer files and one clear voice; free to use under the OFL |
