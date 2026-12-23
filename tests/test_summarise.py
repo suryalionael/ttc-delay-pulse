@@ -385,6 +385,19 @@ def test_route_name_is_most_common_spelling_in_title_case():
     assert entity["lines"] == []
 
 
+def test_cut_off_route_names_use_the_reviewed_full_name():
+    con = make_con([], spellings=[("107", "107 YORK UNIVERSITY HE", 148)])
+    entity = summarise.entity(con, "route", "107")
+    assert entity["name"] == "107 Alness-Chesswood"
+    assert entity["former_name"] == "York University Heights"
+
+
+def test_route_name_keeps_apostrophes_lowercase():
+    con = make_con([], spellings=[("201", "201 BLUFFER'S PARK", 5), ("70", "70 O'CONNOR", 5)])
+    assert summarise.entity(con, "route", "201")["name"] == "201 Bluffer's Park"
+    assert summarise.entity(con, "route", "70")["name"] == "70 O'Connor"
+
+
 def test_heatmap_worst_hour_and_causes():
     rows = []
     for i in range(15):

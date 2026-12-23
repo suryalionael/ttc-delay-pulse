@@ -62,7 +62,7 @@
   },
   "delays": 840,
   "enough_data": true,
-  "former_name": null,
+  "former_name": "Sheppard-Kennedy Express",
   "heatmap": [
     [
       1,
@@ -393,7 +393,7 @@
       "month": "2026-11"
     }
   ],
-  "name": "904 Sheppard-Kennedy E",
+  "name": "904 Don Mills-Scarborough Express",
   "odds": {
     "by_weekday_hour": null,
     "overall": 0.0501

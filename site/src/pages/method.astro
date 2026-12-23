@@ -1,0 +1,113 @@
+---
+import Base from "../layouts/Base.astro";
+import type { Method, Mode } from "../lib/data";
+import { meta, model } from "../lib/data";
+import { formatDate, formatMonth, formatNumber, formatPercent, plural } from "../lib/format";
+
+const repo = "https://github.com/suryalionael/ttc-delay-pulse";
+const q = meta.quality;
+const modes: [Mode, string][] = [["subway", "Subway"], ["bus", "Bus"]];
+const methods: [Method, string][] = [
+  ["overall", "One overall rate"],
+  ["average", "Average for that hour and weekday"],
+  ["logistic", "Logistic regression"],
+];
+const methodName = Object.fromEntries(methods) as Record<Method, string>;
+const span = (months: string[]) => `${formatMonth(months[0] ?? "")} to ${formatMonth(months.at(-1) ?? "")}`;
+const share = (key: "unlisted_codes" | "unknown_places", mode: Mode) =>
+  `${formatNumber(q[key][mode])} (${formatPercent(q[key][mode] / meta.rows[mode])})`;
+---
+
+<Base
+  title="How the numbers are made | TTC Delay Pulse"
+  description="Where the TTC delay data comes from, how it is cleaned and counted, how the chance of a delay was tested, and what the data cannot tell you."
+>
+  <h1>How the numbers are made</h1>
+  <p class="intro">
+    Everything here comes from the TTC delay reports the City of Toronto publishes each month, from
+    {formatDate(meta.data_from)} to {formatDate(meta.data_to)}. A program checks for new data every day and rebuilds the site when there is some.
+  </p>
+
+  <section class="section">
+    <h2>What we count</h2>
+    <ul class="points">
+      <li><strong>Incident:</strong> one report in the City’s file. Many caused no delay at all.</li>
+      <li><strong>Delay:</strong> an incident of 10 minutes or more.</li>
+      <li><strong>Delay minutes:</strong> the minutes of every incident added up, with each one counted for at most 300. Without that limit, a few storm-day reports would decide the rankings.</li>
+      <li><strong>Pattern:</strong> pages with fewer than 30 delays show totals only, because so few cannot show a reliable pattern.</li>
+    </ul>
+    <p>Subway and bus are never ranked together. Most subway reports are for short stops and most bus reports are for long ones, which suggests the two are recorded differently.</p>
+  </section>
+
+  <section class="section">
+    <h2>How the data is cleaned</h2>
+    <p>Station names are typed by hand, so one station can appear under many spellings. We match them with a fixed, tested list instead of letting a program guess. Stations that changed name, such as Dundas to TMU, are joined into one. Anything we cannot match stays labelled as unknown.</p>
+    <table class="figures">
+      <caption class="sr-only">Data quality counts</caption>
+      <thead><tr><td></td><th scope="col">Subway</th><th scope="col">Bus</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Rows downloaded</th>{modes.map(([m]) => <td>{formatNumber(q.raw_rows[m])}</td>)}</tr>
+        <tr><th scope="row">Exact duplicates removed</th>{modes.map(([m]) => <td>{formatNumber(q.duplicates[m])}</td>)}</tr>
+        <tr><th scope="row">Incidents used</th>{modes.map(([m]) => <td>{formatNumber(meta.rows[m])}</td>)}</tr>
+        <tr><th scope="row">Cause code not in the City’s list</th>{modes.map(([m]) => <td>{share("unlisted_codes", m)}</td>)}</tr>
+        <tr><th scope="row">Subway place not recognised</th><td>{share("unknown_places", "subway")}</td><td>Not used</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section" id="odds">
+    <h2>How the chance of a delay was tested</h2>
+    <p>The question is: in one service hour, what is the chance that at least one 10+ minute delay is reported as starting on this line or route? Hours with no delay count too.</p>
+    <p>We compared three methods. Each learned from earlier months and was then scored on later months it had not seen. The score is the Brier score, where lower is better. A more complex method has to win by at least 1%, otherwise the simpler one is used.</p>
+    <table class="figures">
+      <caption class="sr-only">Brier score of each method, lower is better</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Subway</th><th scope="col">Bus</th></tr></thead>
+      <tbody>
+        {methods.map(([method, name]) => (
+          <tr>
+            <th scope="row">{name}</th>
+            {modes.map(([m]) => <td>{model[m].brier[method].toFixed(4)}{model[m].winner === method && " (used)"}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="note">Learned from {span(model.subway.train_months)}. Tested on {span(model.subway.test_months)}. Used: {modes.map(([m, name]) => `${methodName[model[m].winner].toLowerCase()} for ${name.toLowerCase()}`).join(", ")}.</p>
+
+    <h3>Did the chances match what happened?</h3>
+    <p>Test hours are sorted by predicted chance and split into ten equal groups. The closer the two numbers, the better.</p>
+    <div class="pair">
+      {modes.map(([m, name]) => (
+        <table class="figures">
+          <caption class="label">{name}</caption>
+          <thead><tr><th scope="col">Group</th><th scope="col">Predicted</th><th scope="col">Happened</th></tr></thead>
+          <tbody>
+            {model[m].calibration.map((group, i) => (
+              <tr><th scope="row">{i + 1}</th><td>{formatPercent(group.predicted)}</td><td>{formatPercent(group.observed)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What this cannot tell you</h2>
+    <ul class="points">
+      <li>It is not a live tracker. New data arrives about once a month, so it describes the past, not your next trip.</li>
+      <li>Only reported incidents are included. Trips that ran normally are not, so there is no on-time percentage.</li>
+      <li>There are no passenger counts. A busy station can look worse than a quiet one simply because more trains stop there.</li>
+      <li>Weather, planned closures and exact service hours are not included. Bus service hours are estimated from when each route had reports.</li>
+      <li>The City can correct older reports, so past numbers may change slightly. {plural(q.missing_minutes.bus + q.missing_minutes.subway, "report")} had no delay length.</li>
+    </ul>
+    <p>The full method, the tests and the code are <a href={repo}>on GitHub</a>.</p>
+  </section>
+</Base>
+
+<style>
+  .intro { margin-top: 0.875rem; font-size: 1.125rem; }
+  section p + p, section p + table, section ul + p, section table + p { margin-top: 0.75rem; }
+  h3 { margin-top: 2rem; }
+  .points { display: grid; gap: 0.625rem; max-width: 65ch; }
+  .points { padding-left: 1.125rem; list-style: disc; }
+  .pair { margin-top: 1rem; }
+</style>

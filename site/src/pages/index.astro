@@ -1,0 +1,108 @@
+---
+import Causes from "../components/Causes.astro";
+import Search from "../components/Search.astro";
+import Trend from "../components/Trend.astro";
+import Base from "../layouts/Base.astro";
+import type { Kind, Mode } from "../lib/data";
+import { city, index, itemsOf, meta } from "../lib/data";
+import { formatMonth, formatNumber } from "../lib/format";
+import { entityUrl } from "../lib/search";
+
+const picks: [Kind, string][] = [
+  ["line", "1"], ["line", "2"], ["station", "bloor-yonge"],
+  ["station", "finch"], ["route", "52"], ["route", "102"],
+];
+const popular = picks.flatMap(([kind, id]) => index.find((i) => i.kind === kind && i.id === id) ?? []);
+const since = formatMonth(meta.data_from.slice(0, 7));
+const modes: { mode: Mode; title: string; unit: string; subject: string }[] = [
+  { mode: "subway", title: "Subway", unit: "Station", subject: "on the subway" },
+  { mode: "bus", title: "Bus", unit: "Route", subject: "on buses" },
+];
+const total = (mode: Mode) => city[mode].monthly.reduce((sum, m) => sum + m.minutes, 0);
+const groups: [Kind, string][] = [["line", "Subway lines"], ["station", "Stations"], ["route", "Bus routes"]];
+---
+
+<Base
+  title="TTC Delay Pulse: when does your commute run late?"
+  description="Pick a TTC subway line, station or bus route to see when delays are reported, why, and whether it is getting better. Built from City of Toronto open data, updated monthly."
+>
+  <h1>When does your commute run late?</h1>
+  <p class="intro">Pick a subway line, station or bus route to see when delays are reported, what causes them and whether things are getting better.</p>
+  <Search />
+  <ul class="picks" aria-label="Popular pages">
+    {popular.map((item) => <li><a href={entityUrl(item)}>{item.name}</a></li>)}
+  </ul>
+
+  <section class="section">
+    <h2>Most delay minutes since {since}</h2>
+    <p class="note">Subway and bus are reported differently, so they are never compared. Busier places have more trains and buses to delay. Each incident counts for at most 300 minutes.</p>
+    <div class="pair">
+      {modes.map(({ mode, title, unit }) => (
+        <div>
+          <h3>{title}</h3>
+          <table class="figures">
+            <caption class="sr-only">{title}: ten places with the most delay minutes</caption>
+            <thead><tr><th scope="col">{unit}</th><th scope="col">10+ min delays</th><th scope="col">Minutes</th></tr></thead>
+            <tbody>
+              {city[mode].ranking.slice(0, 10).map((row) => (
+                <tr>
+                  <th scope="row"><a href={entityUrl(row)}>{row.name}</a></th>
+                  <td>{formatNumber(row.delays)}</td>
+                  <td>{formatNumber(row.minutes)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What causes the most delay</h2>
+    <div class="pair">
+      {modes.map(({ mode, title, subject }) => (
+        <div>
+          <h3>{title}</h3>
+          <Causes causes={city[mode].causes} total={total(mode)} caption={`Causes with the most delay minutes ${subject}`} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Delay minutes by month</h2>
+    <p class="note">Each chart has its own scale.</p>
+    <div class="pair">
+      {modes.map(({ mode, title, subject }) => (
+        <div>
+          <h3>{title}</h3>
+          <Trend months={city[mode].monthly} subject={subject} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section" id="all-pages">
+    <h2>Every line, station and route</h2>
+    {groups.map(([kind, title]) => (
+      <details open={kind === "line"}>
+        <summary>{title} ({itemsOf(kind).length})</summary>
+        <ul class="all">
+          {itemsOf(kind).map((item) => <li><a href={entityUrl(item)}>{item.name}</a></li>)}
+        </ul>
+      </details>
+    ))}
+    <p class="note">Bus routes with fewer than 30 reported incidents do not have a page.</p>
+  </section>
+</Base>
+
+<style>
+  .intro { margin-block: 0.875rem 1.5rem; font-size: 1.125rem; }
+  .picks { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .picks a { display: flex; align-items: center; min-height: 2.75rem; padding-inline: 0.875rem; border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.9375rem; text-decoration: none; }
+  .picks a:hover { border-color: var(--accent); }
+  .pair > div { margin-top: 1rem; }
+  .all { columns: 15rem; column-gap: 2rem; }
+  .all a { display: block; padding-block: 0.375rem; }
+</style>

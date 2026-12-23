@@ -1,0 +1,100 @@
+---
+import type { Entity } from "../lib/data";
+import { meta } from "../lib/data";
+import { formatChange, formatMonth, formatNumber, shiftMonth } from "../lib/format";
+import { placePhrase, summarySentence } from "../lib/sentence";
+import Base from "../layouts/Base.astro";
+import Causes from "./Causes.astro";
+import Heatmap from "./Heatmap.astro";
+import Odds from "./Odds.astro";
+import Search from "./Search.astro";
+import Trend from "./Trend.astro";
+
+interface Props {
+  entity: Entity;
+}
+const { entity: e } = Astro.props;
+const place = placePhrase(e);
+const since = formatMonth(meta.data_from.slice(0, 7));
+const heading = e.kind === "station" ? `${e.name} station` : /^\d+$/.test(e.name) ? `Route ${e.name}` : e.name;
+const month = e.change.month;
+const title = `${e.kind === "route" ? `Route ${e.name}` : heading} delays | TTC Delay Pulse`;
+const description = `${summarySentence(e)} ${formatNumber(e.delays)} reported delays of 10 minutes or more since ${since}.`;
+---
+
+<Base title={title} description={description}>
+  <Search compact />
+  <div class="head">
+    <p class="label">
+      {e.kind === "line" && "Subway line"}
+      {e.kind === "route" && "Bus route"}
+      {e.kind === "station" && (
+        <>Subway station on {e.lines.map((line, i) => <>{i > 0 && " and "}<a href={`/line/${line}`}>Line {line}</a></>)}</>
+      )}
+    </p>
+    <h1>{heading}</h1>
+    {e.former_name && <p class="note">Formerly {e.former_name}</p>}
+    <p class="lede">{summarySentence(e)}</p>
+  </div>
+
+  <dl class="totals">
+    <div><dt>Delays of 10+ minutes</dt><dd>{formatNumber(e.delays)}</dd></div>
+    <div><dt>Delay minutes</dt><dd>{formatNumber(e.minutes)}</dd></div>
+    <div><dt>All reported incidents</dt><dd>{formatNumber(e.incidents)}</dd></div>
+  </dl>
+  <p class="note">
+    Since {since}. Delay minutes add up every incident, short ones included, and count each one for at most 300 minutes.
+    {e.minutes_raw !== e.minutes && ` Without that limit the total is ${formatNumber(e.minutes_raw)}.`}
+  </p>
+
+  {e.enough_data && e.heatmap && (
+    <section class="section">
+      <h2>When delays start</h2>
+      <Heatmap counts={e.heatmap} subject={place} since={since} />
+    </section>
+  )}
+
+  {e.enough_data && e.causes && (
+    <section class="section">
+      <h2>What causes them</h2>
+      <Causes causes={e.causes} total={e.minutes} caption={`Causes with the most delay minutes ${place}`} />
+      <p class="note">Ranked by delay minutes. “Delays” counts only those of 10+ minutes, so a cause with many short incidents can show few delays and still add up.</p>
+    </section>
+  )}
+
+  <section class="section">
+    <h2>Month by month</h2>
+    {month && (
+      <dl class="changes">
+        <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -1))}</dt><dd>{formatChange(e.change.vs_previous)}</dd></div>
+        <div><dt>{formatMonth(month)} against {formatMonth(shiftMonth(month, -12))}</dt><dd>{formatChange(e.change.vs_last_year)}</dd></div>
+      </dl>
+    )}
+    <Trend months={e.monthly} subject={place} />
+  </section>
+
+  <section class="section">
+    <h2>Chance of a delay</h2>
+    {e.odds ? (
+      <Odds odds={e.odds} kind={e.kind} />
+    ) : (
+      <p>
+        We only calculate this for whole lines and routes. See
+        {e.lines.map((line, i) => <>{i > 0 && " or "}<a href={`/line/${line}`}>Line {line}</a></>)}.
+      </p>
+    )}
+  </section>
+</Base>
+
+<style>
+  .head { margin-top: 2rem; }
+  .head h1 { margin-top: 0.25rem; }
+  .lede { margin-top: 0.875rem; font: 400 clamp(1.25rem, 2.6vw, 1.625rem)/1.3 var(--font-display); }
+  .totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.5rem; margin-block: 1.5rem 0.5rem; border-block: 1px solid var(--border); }
+  .totals div { display: flex; flex-direction: column; justify-content: space-between; padding-block: 0.75rem; }
+  .totals dt, .changes dt { color: var(--muted); font-size: 0.875rem; line-height: 1.35; }
+  .totals dd { font: 500 clamp(1.25rem, 4vw, 1.75rem)/1.2 var(--font-mono); font-variant-numeric: tabular-nums; }
+  .changes { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; }
+  .changes dd { font-weight: 600; }
+  .section .note { margin-top: 0.5rem; }
+</style>

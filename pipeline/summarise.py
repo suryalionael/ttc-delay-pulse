@@ -1,5 +1,8 @@
+import csv
+import re
 from calendar import monthrange
 from datetime import date
+from pathlib import Path
 from typing import Literal
 
 import duckdb
@@ -76,7 +79,24 @@ def full_months(con: duckdb.DuckDBPyConnection) -> list[str]:
     return result
 
 
+def _load_route_names() -> dict[str, tuple[str, str | None]]:
+    # The City's file cuts route names at 22 characters; these are the full ones.
+    path = Path(__file__).parent / "mappings" / "routes.csv"
+    with path.open(encoding="utf-8", newline="") as f:
+        return {r["id"]: (r["name"], r["former_name"] or None) for r in csv.DictReader(f)}
+
+
+ROUTE_NAMES = _load_route_names()
+
+
+def _title(text: str) -> str:
+    # str.title() turns "BLUFFER'S" into "Bluffer'S".
+    return re.sub(r"'S\b", "'s", text.strip().title())
+
+
 def _route_name(con: duckdb.DuckDBPyConnection, route_id: str) -> str:
+    if route_id in ROUTE_NAMES:
+        return ROUTE_NAMES[route_id][0]
     try:
         row = con.execute(
             "SELECT spelling FROM route_spellings WHERE route_id = ? "
@@ -87,7 +107,7 @@ def _route_name(con: duckdb.DuckDBPyConnection, route_id: str) -> str:
         row = None
     if row is None:
         return route_id
-    return row[0].strip().title()
+    return _title(row[0])
 
 
 def _totals(rows: list[tuple]) -> dict[str, int]:
@@ -211,7 +231,8 @@ def entity(con: duckdb.DuckDBPyConnection, kind: Kind, id: str) -> dict:
         name, former_name = STATION_INFO[id]
         lines = STATION_LINES[id]
     elif kind == "route":
-        name, former_name, lines = _route_name(con, id), None, []
+        name = _route_name(con, id)
+        former_name, lines = ROUTE_NAMES.get(id, (name, None))[1], []
     else:
         raise ValueError(f"unknown kind {kind!r}")
 

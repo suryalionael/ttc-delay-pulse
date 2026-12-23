@@ -62,7 +62,7 @@
   },
   "delays": 502,
   "enough_data": true,
-  "former_name": null,
+  "former_name": "Kennedy-Scarborough",
   "heatmap": [
     [
       2,
@@ -393,7 +393,7 @@
       "month": "2026-11"
     }
   ],
-  "name": "903 Kennedy Scarboroug",
+  "name": "903 Kennedy-Progress Express",
   "odds": {
     "by_weekday_hour": null,
     "overall": 0.0319

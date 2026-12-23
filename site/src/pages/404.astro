@@ -1,0 +1,14 @@
+---
+import Search from "../components/Search.astro";
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Page not found | TTC Delay Pulse" description="This page does not exist." noindex>
+  <h1>There is no page here</h1>
+  <p class="gap">The route may have too few reports to have its own page. Search for another, or <a href="/">go to the home page</a>.</p>
+  <Search />
+</Base>
+
+<style>
+  .gap { margin-block: 0.75rem 1.5rem; }
+</style>

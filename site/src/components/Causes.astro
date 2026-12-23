@@ -1,0 +1,36 @@
+---
+import type { Cause } from "../lib/data";
+import { formatNumber, formatPercent } from "../lib/format";
+
+interface Props {
+  causes: Cause[];
+  total: number;
+  caption: string;
+}
+const { causes, total, caption } = Astro.props;
+---
+
+<table class="figures">
+  <caption class="sr-only">{caption}</caption>
+  <thead>
+    <tr>
+      <th scope="col">Cause</th>
+      <th scope="col">Delays</th>
+      <th scope="col">Minutes</th>
+      <th scope="col">Share</th>
+    </tr>
+  </thead>
+  <tbody>
+    {causes.map((cause) => (
+      <tr>
+        <th scope="row">{cause.label}</th>
+        <td>{formatNumber(cause.delays)}</td>
+        <td>{formatNumber(cause.minutes)}</td>
+        <td>{formatPercent(total ? cause.minutes / total : 0, 0)}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+{causes.some((cause) => cause.label.startsWith("Unlisted code")) && (
+  <p class="note">“Unlisted code” means the City’s own code list does not explain it, so we do not guess.</p>
+)}

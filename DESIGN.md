@@ -74,7 +74,7 @@
 - Button hierarchy: primary filled (fg background, bg text) for search; secondary outlined for popular picks; states hover / active / visible focus / disabled
 - Inputs: labelled search box with 2px fg border, placeholder text, arrow-key / Enter / Escape behaviour and announced result count; a plain list of all pages works with JavaScript off
 - Tables and rankings: text left-aligned, figures right-aligned with tabular-nums, hairline row separators, no zebra fill
-- Heatmap: real <table> with caption and th scope for days and hours, per-cell aria-label giving day, hour and count; text/table equivalent of the chart
+- Heatmap: real <table> with caption and th scope for days and hours, so a screen reader announces day, hour and count from the headers; the table is its own text equivalent
 - Empty / not enough data: "not enough data" below 30 delays, no chart; error state states the failure plainly without claiming fresh data
 - Focus ring: 2px solid accent with 2px offset
 
